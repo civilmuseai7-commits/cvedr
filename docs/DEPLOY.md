@@ -1,1 +1,69 @@
-IyBDVkVEUiDigJQgRGVwbG95CgpFeGFjdCBzdGVwcyB0byBnZXQgdGhlIHNjYWZmb2xkIGxpdmUuIEFsbCBmcmVlIHRpZXJzLCBubyBjcmVkaXQgY2FyZC4KCiMjIDEuIEVuYWJsZSBHaXRIdWIgUGFnZXMKCjEuIE9wZW4gdGhlIHJlcG8gYGNpdmlsbXVzZWFpNy1jb21taXRzL2N2ZWRyYCBvbiBHaXRIdWIuCjIuICoqU2V0dGluZ3Mg4oaSIFBhZ2VzIOKGkiBCdWlsZCBhbmQgZGVwbG95bWVudCDihpIgU291cmNlOiBHaXRIdWIgQWN0aW9ucy4qKgozLiBQdXNoIHRvIGBtYWluYCAob3IgcnVuIHRoZSB3b3JrZmxvdyBtYW51YWxseTogKipBY3Rpb25zIOKGkiBEZXBsb3kgdG8gR2l0SHViIFBhZ2VzIOKGkiBSdW4gd29ya2Zsb3cqKikuCjQuIFRoZSBzaXRlIHdpbGwgYmUgbGl2ZSBhdCBgaHR0cHM6Ly9jaXZpbG11c2VhaTctY29tbWl0cy5naXRodWIuaW8vY3ZlZHIvYC4KNS4gVGhlIHdvcmtmbG93IChgLmdpdGh1Yi93b3JrZmxvd3MvZGVwbG95LnltbGApIHJ1bnMgYG5wbSBjaWAgKyBgbnBtIHJ1biBidWlsZGAgYW5kIGRlcGxveXMgYGRpc3QvYC4KCiMjIDIuIENyZWF0ZSB0aGUgU3VwYWJhc2UgcHJvamVjdAoKU2VlIFtTRVRVUC1TVVBBQkFTRS5tZF0oU0VUVVAtU1VQQUJBU0UubWQpLiBTdW1tYXJ5OgoKMS4gQ3JlYXRlIGEgZnJlZSBwcm9qZWN0IGF0IGh0dHBzOi8vc3VwYWJhc2UuY29tIChubyBjYXJkIHJlcXVpcmVkKS4KMi4gSW4gdGhlIFN1cGFiYXNlIGRhc2hib2FyZCwgb3BlbiB0aGUgKipTUUwgRWRpdG9yKiogYW5kIHJ1biBgc3VwYWJhc2UvbWlncmF0aW9ucy8wMDAxX2luaXQuc3FsYC4KMy4gQ29weSB0aGUgcHJvamVjdCBVUkwgYW5kIGFub24ga2V5IGZyb20gKipTZXR0aW5ncyDihpIgQVBJKiouCjQuIEluIHRoZSBHaXRIdWIgcmVwbywgYWRkIHRoZW0gYXMgcmVwb3NpdG9yeSBzZWNyZXRzICgqKlNldHRpbmdzIOKGkiBTZWNyZXRzIGFuZCB2YXJpYWJsZXMg4oaSIEFjdGlvbnMqKik6CiAgIC0gYFZJVEVfU1VQQUJBU0VfVVJMYCDigJQgZS5nLiBgaHR0cHM6Ly9ZT1VSX1BST0pFQ1RfUkVGLnN1cGFiYXNlLmNvYAogICAtIGBWSVRFX1NVUEFCQVNFX0FOT05fS0VZYCDigJQgdGhlIGFub24vcHVibGljIGtleSAobmV2ZXIgdGhlIHNlcnZpY2Utcm9sZSBrZXkpCjUuIFB1c2ggYSBjb21taXQgKG9yIHJlLXJ1biB0aGUgd29ya2Zsb3cpIHNvIHRoZSBidWlsZCBwaWNrcyB0aGUgc2VjcmV0cyB1cC4KNi4gV2l0aG91dCB0aGVzZSBzZWNyZXRzIHRoZSBzaXRlIHN0aWxsIHdvcmtzIGZ1bGx5IGluIGxvY2FsIG1vZGUgKEluZGV4ZWREQi9sb2NhbFN0b3JhZ2UpOyBTdXBhYmFzZSBvbmx5IGFkZHMgY2xvdWQgc3luYyBhbmQgYWNjb3VudHMuCgojIyAzLiBDcmVhdGUgdGhlIENsb3VkZmxhcmUgV29ya2VyCgpTZWUgW1NFVFVQLVdPUktFUi5tZF0oU0VUVVAtV09SS0VSLm1kKS4gU3VtbWFyeToKCjEuIENyZWF0ZSBhIGZyZWUgQ2xvdWRmbGFyZSBhY2NvdW50IGFuZCBhIFdvcmtlciBuYW1lZCBgY3ZlZHItYWlgIGZyb20gdGhlIGB3b3JrZXIvYCBmb2xkZXIuCjIuIFNldCB0aGUgc2VjcmV0cyAobmV2ZXIgaW4gYW55IGZpbGUpOgogICAtIGBHRU1JTklfQVBJX0tFWWAg4oCUIGZyb20gR29vZ2xlIEFJIFN0dWRpbyAoZnJlZSB0aWVyKQogICAtIGBHUk9RX0FQSV9LRVlgIOKAlCBmcm9tIEdyb3EgY29uc29sZSAoZnJlZSB0aWVyKQoKICAgRXhhY3QgY29tbWFuZHMgKGZyb20gYHdvcmtlci9gKToKCiAgIGBgYGJhc2gKICAgbnB4IHdyYW5nbGVyIHNlY3JldCBwdXQgR0VNSU5JX0FQSV9LRVkKICAgbnB4IHdyYW5nbGVyIHNlY3JldCBwdXQgR1JPUV9BUElfS0VZCiAgIG5weCB3cmFuZ2xlciBzZWNyZXQgbGlzdCAgICMgbmFtZXMgb25seSDigJQgdmFsdWVzIGFyZSBuZXZlciBzaG93bgogICBgYGAKCjMuIERlcGxveS4gVGhlIEFJIGVuZHBvaW50IGlzIGBQT1NUIC9hcGkvYWktcmVwb3J0YC4KNC4gV2l0aG91dCB0aGUgc2VjcmV0cywgdGhlIGVuZHBvaW50IHJldHVybnMgYSBjbGVhciBgbm90X2NvbmZpZ3VyZWRgIEpTT04gKEhUVFAgNTAzKSDigJQgdGhlIHNpdGUgbXVzdCBzdXJmYWNlIHRoYXQgbWVzc2FnZSwgbm90IGNyYXNoLgoKIyMjIEFJIHNlY3Rpb24g4oCUIGhvdyB0aGUgY2hhaW4gcnVucwoKLSBPbmUgV29ya2VyIHJlcXVlc3QgPSBvbmUgQUkgc3RlcC4gVGhlIGNsaWVudCAoYHNyYy9hZG1pbi9haUNsaWVudC50c2AsCiAgYHNlbmRSZXBvcnRUb0FJYCkgcnVucyB3cml0ZSAoR2VtaW5pIGBtb2RlbHMvZ2VtaW5pLTMuNS1mbGFzaC1saXRlYCkg4oaSCiAgcmV2aWV3IChHcm9xIGBvcGVuYWkvZ3B0LW9zcy0xMjBiYCkg4oaSIGNvcnJlY3QgKEdlbWluaSksIHNhdmluZyBwcm9ncmVzcwogIGFmdGVyIGVhY2ggc3RlcCB2aWEgaXRzIGBvblByb2dyZXNzYCBjYWxsYmFjay4KLSBQZXItc3RlcCB3YWl0IGlzIDE4MHM7IG9uIHRpbWVvdXQgdGhlIGNsaWVudCByZXRyaWVzIG9uY2UgYW5kIHJlc3VtZXMKICBmcm9tIHRoZSBmYWlsZWQgc3RlcCB3aXRob3V0IHJlLWNhbGxpbmcgc3VjY2Vzc2Z1bCBzdGVwcy4gVGhlIFdvcmtlcgogIGl0c2VsZiBuZXZlciByZXRyaWVzLgotIE9uIGFueSBmYWlsdXJlIHRoZSBjbGllbnQgcmV0dXJucyBgeyBzdGVwLCByZWFzb24sIGR1cmF0aW9uTXMsIGF0dGVtcHRzIH1gCiAg4oCUIHN1cmZhY2UgYHN0ZXBgICsgYHJlYXNvbmAgaW4gdGhlIFVJLCBuZXZlciBhIHN0YWNrIHRyYWNlLgotIFNlbmQgbW9kZSBpcyBjaG9zZW4gaW4gYWRtaW4gc2V0dGluZ3MgKGBzcmMvYWRtaW4vQWRtaW5TZXR0aW5ncy50c3hgLAogIGFkbWluLW9ubHkpOiBgZGlyZWN0YCAoV29ya2VyLCBwcmltYXJ5KSBvciBgbjhuYCAod2ViaG9vayBmYWxsYmFjayDigJQKICBuOG4gdHJpYWwgZW5kcyB+MjAyNy0wMS0xNCkuIFRoZSBXb3JrZXIgVVJMIGFuZCBuOG4gd2ViaG9vayBVUkwgYXJlCiAgZW50ZXJlZCB0aGVyZSBhZnRlciBkZXBsb3ltZW50OyBBUEkga2V5cyBhcmUgV29ya2VyIHNlY3JldHMgb25seS4KLSBFbXB0eSBzZWN0aW9ucyBpbiBBSSBvdXRwdXQgcmVuZGVyIGFzIGDZhNinINiq2YjYrNivINio2YrYp9mG2KfYqiDZhdiz2KzZhNipINin2YTZitmI2YVgLgotIEhlYWx0aCBjaGVjazogYEdFVCBodHRwczovLzx3b3JrZXI+L2FwaS9oZWFsdGhgIHJldHVybnMKICBgeyJvayI6dHJ1ZSwic2VydmljZSI6ImN2ZWRyLWFpIiwiY29uZmlndXJlZCI6eyJnZW1pbmkiOmJvb2wsImdyb3EiOmJvb2x9fWAuCgojIyA0LiBWZXJpZnkKCi0gT3BlbiB0aGUgUGFnZXMgVVJMOiBob21lIGxvYWRzLCBsYW5ndWFnZSBzd2l0Y2hlciB3b3JrcyAoQXJhYmljIGRlZmF1bHQsIFJUTCksIG5vIGNvbnNvbGUgZXJyb3JzLgotIEd1ZXN0IG1vZGUgc3RhcnRzIEVNUFRZIOKAlCBubyBwcm9qZWN0cywgbm8gcmVwb3J0cy4KLSBgR0VUIGh0dHBzOi8vPHdvcmtlcj4vYXBpL2hlYWx0aGAgcmV0dXJucyBgeyJvayI6dHJ1ZSwuLi59YC4K
+# CVEDR — Deploy
+
+Exact steps to get the scaffold live. All free tiers, no credit card.
+
+## 1. Enable GitHub Pages
+
+1. Open the repo `civilmuseai7-commits/cvedr` on GitHub.
+2. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
+3. Push to `main` (or run the workflow manually: **Actions → Deploy to GitHub Pages → Run workflow**).
+4. The site will be live at `https://civilmuseai7-commits.github.io/cvedr/`.
+5. The workflow (`.github/workflows/deploy.yml`) runs `npm ci` + `npm run build` and deploys `dist/`.
+
+## 2. Create the Supabase project
+
+See [SETUP-SUPABASE.md](SETUP-SUPABASE.md). Summary:
+
+1. Create a free project at https://supabase.com (no card required).
+2. In the Supabase dashboard, open the **SQL Editor** and run `supabase/migrations/0001_init.sql`.
+3. Copy the project URL and anon key from **Settings → API**.
+4. In the GitHub repo, add them as repository secrets (**Settings → Secrets and variables → Actions**):
+   - `VITE_SUPABASE_URL` — e.g. `https://YOUR_PROJECT_REF.supabase.co`
+   - `VITE_SUPABASE_ANON_KEY` — the anon/public key (never the service-role key)
+5. Push a commit (or re-run the workflow) so the build picks the secrets up.
+6. Without these secrets the site still works fully in local mode (IndexedDB/localStorage); Supabase only adds cloud sync and accounts.
+
+## 3. Create the Cloudflare Worker
+
+See [SETUP-WORKER.md](SETUP-WORKER.md). Summary:
+
+1. Create a free Cloudflare account and a Worker named `cvedr-ai` from the `worker/` folder.
+2. Set the secrets (never in any file):
+   - `GEMINI_API_KEY` — from Google AI Studio (free tier)
+   - `GROQ_API_KEY` — from Groq console (free tier)
+
+   Exact commands (from `worker/`):
+
+   ```bash
+   npx wrangler secret put GEMINI_API_KEY
+   npx wrangler secret put GROQ_API_KEY
+   npx wrangler secret list   # names only — values are never shown
+   ```
+
+3. Deploy. The AI endpoint is `POST /api/ai-report`.
+4. Without the secrets, the endpoint returns a clear `not_configured` JSON (HTTP 503) — the site must surface that message, not crash.
+
+### AI section — how the chain runs
+
+- One Worker request = one AI step. The client (`src/admin/aiClient.ts`,
+  `sendReportToAI`) runs write (Gemini `models/gemini-3.5-flash-lite`) →
+  review (Groq `openai/gpt-oss-120b`) → correct (Gemini), saving progress
+  after each step via its `onProgress` callback.
+- Per-step wait is 180s; on timeout the client retries once and resumes
+  from the failed step without re-calling successful steps. The Worker
+  itself never retries.
+- On any failure the client returns `{ step, reason, durationMs, attempts }`
+  — surface `step` + `reason` in the UI, never a stack trace.
+- Send mode is chosen in admin settings (`src/admin/AdminSettings.tsx`,
+  admin-only): `direct` (Worker, primary) or `n8n` (webhook fallback —
+  n8n trial ends ~2027-01-14). The Worker URL and n8n webhook URL are
+  entered there after deployment; API keys are Worker secrets only.
+- Empty sections in AI output render as `لا توجد بيانات مسجلة اليوم`.
+- Health check: `GET https://<worker>/api/health` returns
+  `{"ok":true,"service":"cvedr-ai","configured":{"gemini":bool,"groq":bool}}`.
+
+## 4. Verify
+
+- Open the Pages URL: home loads, language switcher works (Arabic default, RTL), no console errors.
+- Guest mode starts EMPTY — no projects, no reports.
+- `GET https://<worker>/api/health` returns `{"ok":true,...}`.

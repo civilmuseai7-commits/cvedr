@@ -1,1 +1,326 @@
-Ly8gTG9jYWwtZmlyc3Qgc3RvcmUuIERhdGEgaXMga2V5ZWQgYnkgYWNjb3VudElkIOKAlCBwZXItYWNjb3VudCBpc29sYXRpb24gaXMKLy8gYWJzb2x1dGUuIEd1ZXN0IGRhdGEgbGl2ZXMgdW5kZXIgYWNjb3VudElkICdndWVzdCcgYW5kIGlzIHdpcGVkIG9uIGxvZ291dAovLyAvIGV4aXQgYW5kIGFmdGVyIDI0aC4gRXZlcnkgc2F2ZSBwZXJzaXN0cyBsb2NhbGx5IGZpcnN0LCB0aGVuIHRyaWVzIHRoZQovLyBzZXJ2ZXIgdmlhIHRoZSBzeW5jIGVuZ2luZSAoc2VydmVyIGZpcnN0LCBxdWV1ZSBvbmx5IG9uIHJlYWwgZmV0Y2ggZmFpbHVyZSkuCgppbXBvcnQgeyBrdiB9IGZyb20gJy4vaWRiLnRzJwppbXBvcnQgeyBzdWJtaXQsIGRyb3BGcm9tT3V0Ym94LCB0eXBlIFN5bmNTdGF0ZSB9IGZyb20gJy4vc3luYy50cycKaW1wb3J0IHR5cGUgewogIEFueVJlY29yZCwgQm9xSXRlbSwgQ2VydGlmaWNhdGUsIENvbGxlY3Rpb25OYW1lLCBQcm9qZWN0LCBRdW90ZSwKICBSZXBvcnQsIFN0b2NrSXRlbSwKfSBmcm9tICcuL3R5cGVzLnRzJwppbXBvcnQgeyBub3dJU08sIHRvZGF5SVNPLCB1aWQgfSBmcm9tICcuL3R5cGVzLnRzJwoKZXhwb3J0IGNvbnN0IEdVRVNUX0lEID0gJ2d1ZXN0JwpleHBvcnQgY29uc3QgR1VFU1RfVFRMX01TID0gMjQgKiA2MCAqIDYwICogMTAwMAoKZnVuY3Rpb24ga2V5KGFjY291bnRJZDogc3RyaW5nLCBjb2xsZWN0aW9uOiBDb2xsZWN0aW9uTmFtZSk6IHN0cmluZyB7CiAgcmV0dXJuIGAke2FjY291bnRJZH06JHtjb2xsZWN0aW9ufWAKfQoKZnVuY3Rpb24ga2V5TWV0YShhY2NvdW50SWQ6IHN0cmluZyk6IHN0cmluZyB7CiAgcmV0dXJuIGAke2FjY291bnRJZH06bWV0YWAKfQoKZXhwb3J0IGludGVyZmFjZSBTdG9yZVNuYXBzaG90IHsKICBwcm9qZWN0czogUHJvamVjdFtdCiAgcmVwb3J0czogUmVwb3J0W10KICBzdG9jazogU3RvY2tJdGVtW10KICBib3E6IEJvcUl0ZW1bXQogIGNlcnRpZmljYXRlczogQ2VydGlmaWNhdGVbXQogIHF1b3RlczogUXVvdGVbXQp9CgpleHBvcnQgY29uc3QgZW1wdHlTbmFwc2hvdDogU3RvcmVTbmFwc2hvdCA9IHsKICBwcm9qZWN0czogW10sIHJlcG9ydHM6IFtdLCBzdG9jazogW10sIGJvcTogW10sIGNlcnRpZmljYXRlczogW10sIHF1b3RlczogW10sCn0KCnR5cGUgTGlzdGVuZXIgPSAoc25hcDogU3RvcmVTbmFwc2hvdCkgPT4gdm9pZAoKY29uc3QgbGlzdGVuZXJzID0gbmV3IFNldDxMaXN0ZW5lcj4oKQoKZnVuY3Rpb24gZW1pdChzbmFwOiBTdG9yZVNuYXBzaG90KTogdm9pZCB7CiAgbGlzdGVuZXJzLmZvckVhY2goKGZuKSA9PiBmbihzbmFwKSkKfQoKZXhwb3J0IGZ1bmN0aW9uIG9uU3RvcmVDaGFuZ2UoZm46IExpc3RlbmVyKTogKCkgPT4gdm9pZCB7CiAgbGlzdGVuZXJzLmFkZChmbikKICByZXR1cm4gKCkgPT4geyBsaXN0ZW5lcnMuZGVsZXRlKGZuKSB9Cn0KCmFzeW5jIGZ1bmN0aW9uIGxvYWRDb2xsZWN0aW9uPFQgZXh0ZW5kcyBBbnlSZWNvcmQ+KAogIGFjY291bnRJZDogc3RyaW5nLCBjb2xsZWN0aW9uOiBDb2xsZWN0aW9uTmFtZSwKKTogUHJvbWlzZTxUW10+IHsKICByZXR1cm4gKGF3YWl0IGt2LmdldDxUW10+KGtleShhY2NvdW50SWQsIGNvbGxlY3Rpb24pKSkgPz8gW10KfQoKYXN5bmMgZnVuY3Rpb24gc2F2ZUNvbGxlY3Rpb248VCBleHRlbmRzIEFueVJlY29yZD4oCiAgYWNjb3VudElkOiBzdHJpbmcsIGNvbGxlY3Rpb246IENvbGxlY3Rpb25OYW1lLCByb3dzOiBUW10sCik6IFByb21pc2U8dm9pZD4gewogIGF3YWl0IGt2LnNldChrZXkoYWNjb3VudElkLCBjb2xsZWN0aW9uKSwgcm93cykKICBhd2FpdCBrdi5zZXQoa2V5TWV0YShhY2NvdW50SWQpLCB7IHVwZGF0ZWRBdDogbm93SVNPKCkgfSkKfQoKY2xhc3MgU3RvcmUgewogIGFjY291bnRJZDogc3RyaW5nID0gR1VFU1RfSUQKICBzbmFwc2hvdDogU3RvcmVTbmFwc2hvdCA9IHsgLi4uZW1wdHlTbmFwc2hvdCB9CiAgbG9hZGVkID0gZmFsc2UKICBwcml2YXRlIHNhdmVUaW1lcnMgPSBuZXcgTWFwPHN0cmluZywgUmV0dXJuVHlwZTx0eXBlb2Ygc2V0VGltZW91dD4+KCkKICBsYXN0U3luYzogUmVjb3JkPHN0cmluZywgU3luY1N0YXRlPiA9IHt9CgogIGFzeW5jIGluaXQoYWNjb3VudElkOiBzdHJpbmcpOiBQcm9taXNlPFN0b3JlU25hcHNob3Q+IHsKICAgIHRoaXMuYWNjb3VudElkID0gYWNjb3VudElkCiAgICB0aGlzLmxvYWRlZCA9IGZhbHNlCiAgICBpZiAoYWNjb3VudElkID09PSBHVUVTVF9JRCkgewogICAgICBhd2FpdCB0aGlzLndpcGVHdWVzdElmRXhwaXJlZCgpCiAgICB9CiAgICBjb25zdCBbcHJvamVjdHMsIHJlcG9ydHMsIHN0b2NrLCBib3EsIGNlcnRpZmljYXRlcywgcXVvdGVzXSA9IGF3YWl0IFByb21pc2UuYWxsKFsKICAgICAgbG9hZENvbGxlY3Rpb248UHJvamVjdD4oYWNjb3VudElkLCAncHJvamVjdHMnKSwKICAgICAgbG9hZENvbGxlY3Rpb248UmVwb3J0PihhY2NvdW50SWQsICdyZXBvcnRzJyksCiAgICAgIGxvYWRDb2xsZWN0aW9uPFN0b2NrSXRlbT4oYWNjb3VudElkLCAnc3RvY2snKSwKICAgICAgbG9hZENvbGxlY3Rpb248Qm9xSXRlbT4oYWNjb3VudElkLCAnYm9xJyksCiAgICAgIGxvYWRDb2xsZWN0aW9uPENlcnRpZmljYXRlPihhY2NvdW50SWQsICdjZXJ0aWZpY2F0ZXMnKSwKICAgICAgbG9hZENvbGxlY3Rpb248UXVvdGU+KGFjY291bnRJZCwgJ3F1b3RlcycpLAogICAgXSkKICAgIHRoaXMuc25hcHNob3QgPSB7IHByb2plY3RzLCByZXBvcnRzLCBzdG9jaywgYm9xLCBjZXJ0aWZpY2F0ZXMsIHF1b3RlcyB9CiAgICB0aGlzLmxvYWRlZCA9IHRydWUKICAgIGVtaXQodGhpcy5zbmFwc2hvdCkKICAgIHJldHVybiB0aGlzLnNuYXBzaG90CiAgfQoKICAvKiogR3Vlc3QgZGF0YSBvbGRlciB0aGFuIDI0aCBpcyB3aXBlZCAoU1BFQzogZ3Vlc3Qgd2lwZWQgb24gZXhpdCBvciBhZnRlciAyNGgpLiAqLwogIGFzeW5jIHdpcGVHdWVzdElmRXhwaXJlZCgpOiBQcm9taXNlPGJvb2xlYW4+IHsKICAgIGNvbnN0IG1ldGEgPSBhd2FpdCBrdi5nZXQ8eyB1cGRhdGVkQXQ6IHN0cmluZyB9PihrZXlNZXRhKEdVRVNUX0lEKSkKICAgIGlmICghbWV0YSkgcmV0dXJuIGZhbHNlCiAgICBpZiAoRGF0ZS5ub3coKSAtIG5ldyBEYXRlKG1ldGEudXBkYXRlZEF0KS5nZXRUaW1lKCkgPiBHVUVTVF9UVExfTVMpIHsKICAgICAgYXdhaXQgdGhpcy53aXBlQWNjb3VudChHVUVTVF9JRCkKICAgICAgcmV0dXJuIHRydWUKICAgIH0KICAgIHJldHVybiBmYWxzZQogIH0KCiAgYXN5bmMgd2lwZUFjY291bnQoYWNjb3VudElkOiBzdHJpbmcpOiBQcm9taXNlPHZvaWQ+IHsKICAgIGNvbnN0IGNvbGxlY3Rpb25zOiBDb2xsZWN0aW9uTmFtZVtdID0gWydwcm9qZWN0cycsICdyZXBvcnRzJywgJ3N0b2NrJywgJ2JvcScsICdjZXJ0aWZpY2F0ZXMnLCAncXVvdGVzJ10KICAgIGF3YWl0IFByb21pc2UuYWxsKFsKICAgICAgLi4uY29sbGVjdGlvbnMubWFwKChjKSA9PiBrdi5kZWwoa2V5KGFjY291bnRJZCwgYykpKSwKICAgICAga3YuZGVsKGtleU1ldGEoYWNjb3VudElkKSksCiAgICAgIGt2LmRlbChgJHthY2NvdW50SWR9Om91dGJveGApLAogICAgXSkKICAgIGlmICh0aGlzLmFjY291bnRJZCA9PT0gYWNjb3VudElkKSB7CiAgICAgIHRoaXMuc25hcHNob3QgPSB7IC4uLmVtcHR5U25hcHNob3QgfQogICAgICBlbWl0KHRoaXMuc25hcHNob3QpCiAgICB9CiAgfQoKICBwcml2YXRlIGNvbGxlY3Rpb25PZihjb2xsZWN0aW9uOiBDb2xsZWN0aW9uTmFtZSk6IEFueVJlY29yZFtdIHsKICAgIHJldHVybiB0aGlzLnNuYXBzaG90W2NvbGxlY3Rpb25dIGFzIEFueVJlY29yZFtdCiAgfQoKICBwcml2YXRlIGFzeW5jIHBlcnNpc3QoCiAgICBjb2xsZWN0aW9uOiBDb2xsZWN0aW9uTmFtZSwgcm93czogQW55UmVjb3JkW10sIGNoYW5nZWQ6IEFueVJlY29yZCB8IG51bGwsCiAgKTogUHJvbWlzZTx2b2lkPiB7CiAgICBhd2FpdCBzYXZlQ29sbGVjdGlvbih0aGlzLmFjY291bnRJZCwgY29sbGVjdGlvbiwgcm93cykKICAgIGVtaXQodGhpcy5zbmFwc2hvdCkKICAgIGlmIChjaGFuZ2VkKSB7CiAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IHN1Ym1pdCh0aGlzLmFjY291bnRJZCwgY29sbGVjdGlvbiwgY2hhbmdlZCBhcyB1bmtub3duIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+KQogICAgICB0aGlzLmxhc3RTeW5jW2Ake2NvbGxlY3Rpb259OiR7Y2hhbmdlZC5pZH1gXSA9IHJlcy5zdGF0ZQogICAgfQogIH0KCiAgLyoqIERlYm91bmNlZCBhdXRvc2F2ZSBmb3IgZm9ybXMgKGUuZy4gdGhlIGRhaWx5IHJlcG9ydCBlZGl0b3IpLiAqLwogIGF1dG9zYXZlKGNvbGxlY3Rpb246IENvbGxlY3Rpb25OYW1lLCByZWNvcmQ6IEFueVJlY29yZCwgbXMgPSA4MDApOiB2b2lkIHsKICAgIGNvbnN0IHRpbWVyS2V5ID0gYCR7Y29sbGVjdGlvbn06JHtyZWNvcmQuaWR9YAogICAgY29uc3QgZXhpc3RpbmcgPSB0aGlzLnNhdmVUaW1lcnMuZ2V0KHRpbWVyS2V5KQogICAgaWYgKGV4aXN0aW5nKSBjbGVhclRpbWVvdXQoZXhpc3RpbmcpCiAgICB0aGlzLnNhdmVUaW1lcnMuc2V0KHRpbWVyS2V5LCBzZXRUaW1lb3V0KCgpID0+IHsKICAgICAgdm9pZCB0aGlzLnVwc2VydChjb2xsZWN0aW9uLCByZWNvcmQpCiAgICB9LCBtcykpCiAgfQoKICBhc3luYyB1cHNlcnQ8VCBleHRlbmRzIEFueVJlY29yZD4oY29sbGVjdGlvbjogQ29sbGVjdGlvbk5hbWUsIHJlY29yZDogVCk6IFByb21pc2U8VD4gewogICAgY29uc3Qgcm93cyA9IHRoaXMuY29sbGVjdGlvbk9mKGNvbGxlY3Rpb24pIGFzIFRbXQogICAgY29uc3QgaWR4ID0gcm93cy5maW5kSW5kZXgoKHIpID0+IHIuaWQgPT09IHJlY29yZC5pZCkKICAgIGNvbnN0IHN0YW1wZWQgPSB7IC4uLnJlY29yZCwgdXBkYXRlZEF0OiBub3dJU08oKSB9IGFzIFQKICAgIGlmIChpZHggPj0gMCkgcm93c1tpZHhdID0gc3RhbXBlZAogICAgZWxzZSByb3dzLnB1c2goc3RhbXBlZCkKICAgIHRoaXMuc25hcHNob3QgPSB7IC4uLnRoaXMuc25hcHNob3QsIFtjb2xsZWN0aW9uXTogcm93cyB9CiAgICBhd2FpdCB0aGlzLnBlcnNpc3QoY29sbGVjdGlvbiwgcm93cywgc3RhbXBlZCkKICAgIHJldHVybiBzdGFtcGVkCiAgfQoKICBhc3luYyByZW1vdmUoY29sbGVjdGlvbjogQ29sbGVjdGlvbk5hbWUsIGlkOiBzdHJpbmcpOiBQcm9taXNlPHZvaWQ+IHsKICAgIGNvbnN0IHJvd3MgPSB0aGlzLmNvbGxlY3Rpb25PZihjb2xsZWN0aW9uKS5maWx0ZXIoKHIpID0+IHIuaWQgIT09IGlkKQogICAgdGhpcy5zbmFwc2hvdCA9IHsgLi4udGhpcy5zbmFwc2hvdCwgW2NvbGxlY3Rpb25dOiByb3dzIH0KICAgIGF3YWl0IHRoaXMucGVyc2lzdChjb2xsZWN0aW9uLCByb3dzLCBudWxsKQogICAgYXdhaXQgZHJvcEZyb21PdXRib3godGhpcy5hY2NvdW50SWQsIGNvbGxlY3Rpb24sIGlkKQogIH0KCiAgLy8gLS0tLSBQcm9qZWN0cyAtLS0tCiAgcHJvamVjdHMoKTogUHJvamVjdFtdIHsKICAgIHJldHVybiB0aGlzLnNuYXBzaG90LnByb2plY3RzCiAgfQoKICBwcm9qZWN0KGlkOiBzdHJpbmcpOiBQcm9qZWN0IHwgdW5kZWZpbmVkIHsKICAgIHJldHVybiB0aGlzLnNuYXBzaG90LnByb2plY3RzLmZpbmQoKHApID0+IHAuaWQgPT09IGlkKQogIH0KCiAgYXN5bmMgc2F2ZVByb2plY3QocDogUHJvamVjdCk6IFByb21pc2U8UHJvamVjdD4gewogICAgcmV0dXJuIHRoaXMudXBzZXJ0KCdwcm9qZWN0cycsIHApCiAgfQoKICBhc3luYyBkZWxldGVQcm9qZWN0KGlkOiBzdHJpbmcpOiBQcm9taXNlPHZvaWQ+IHsKICAgIC8vIENhc2NhZGU6IHJlcG9ydHMvc3RvY2svQk9RL2NlcnRpZmljYXRlcy9xdW90ZXMgb2YgdGhlIHByb2plY3QgZ28gdG9vLgogICAgY29uc3QgcmVwb3J0cyA9IHRoaXMuc25hcHNob3QucmVwb3J0cy5maWx0ZXIoKHIpID0+IHIucHJvamVjdElkICE9PSBpZCkKICAgIGNvbnN0IHN0b2NrID0gdGhpcy5zbmFwc2hvdC5zdG9jay5maWx0ZXIoKHMpID0+IHMucHJvamVjdElkICE9PSBpZCkKICAgIGNvbnN0IGJvcSA9IHRoaXMuc25hcHNob3QuYm9xLmZpbHRlcigoYikgPT4gYi5wcm9qZWN0SWQgIT09IGlkKQogICAgY29uc3QgY2VydHMgPSB0aGlzLnNuYXBzaG90LmNlcnRpZmljYXRlcy5maWx0ZXIoKGMpID0+IGMucHJvamVjdElkICE9PSBpZCkKICAgIGNvbnN0IHF1b3RlcyA9IHRoaXMuc25hcHNob3QucXVvdGVzLmZpbHRlcigocSkgPT4gcS5wcm9qZWN0SWQgIT09IGlkKQogICAgdGhpcy5zbmFwc2hvdCA9IHsgLi4udGhpcy5zbmFwc2hvdCwgcmVwb3J0cywgc3RvY2ssIGJvcSwgY2VydGlmaWNhdGVzOiBjZXJ0cywgcXVvdGVzIH0KICAgIGF3YWl0IFByb21pc2UuYWxsKFsKICAgICAgc2F2ZUNvbGxlY3Rpb24odGhpcy5hY2NvdW50SWQsICdyZXBvcnRzJywgcmVwb3J0cyksCiAgICAgIHNhdmVDb2xsZWN0aW9uKHRoaXMuYWNjb3VudElkLCAnc3RvY2snLCBzdG9jayksCiAgICAgIHNhdmVDb2xsZWN0aW9uKHRoaXMuYWNjb3VudElkLCAnYm9xJywgYm9xKSwKICAgICAgc2F2ZUNvbGxlY3Rpb24odGhpcy5hY2NvdW50SWQsICdjZXJ0aWZpY2F0ZXMnLCBjZXJ0cyksCiAgICAgIHNhdmVDb2xsZWN0aW9uKHRoaXMuYWNjb3VudElkLCAncXVvdGVzJywgcXVvdGVzKSwKICAgIF0pCiAgICBhd2FpdCB0aGlzLnJlbW92ZSgncHJvamVjdHMnLCBpZCkKICB9CgogIC8vIC0tLS0gUmVwb3J0cyAtLS0tCiAgcmVwb3J0c0Zvcihwcm9qZWN0SWQ6IHN0cmluZyk6IFJlcG9ydFtdIHsKICAgIHJldHVybiB0aGlzLnNuYXBzaG90LnJlcG9ydHMKICAgICAgLmZpbHRlcigocikgPT4gci5wcm9qZWN0SWQgPT09IHByb2plY3RJZCkKICAgICAgLnNvcnQoKGEsIGIpID0+IChhLmRhdGUgPCBiLmRhdGUgPyAxIDogLTEpKQogIH0KCiAgcmVwb3J0KGlkOiBzdHJpbmcpOiBSZXBvcnQgfCB1bmRlZmluZWQgewogICAgcmV0dXJuIHRoaXMuc25hcHNob3QucmVwb3J0cy5maW5kKChyKSA9PiByLmlkID09PSBpZCkKICB9CgogIG5leHRSZXBvcnROdW1iZXIocHJvamVjdElkOiBzdHJpbmcpOiBudW1iZXIgewogICAgY29uc3QgbnVtcyA9IHRoaXMuc25hcHNob3QucmVwb3J0cwogICAgICAuZmlsdGVyKChyKSA9PiByLnByb2plY3RJZCA9PT0gcHJvamVjdElkKQogICAgICAubWFwKChyKSA9PiByLm51bWJlcikKICAgIHJldHVybiBudW1zLmxlbmd0aCA/IE1hdGgubWF4KC4uLm51bXMpICsgMSA6IDEKICB9CgogIGFzeW5jIHNhdmVSZXBvcnQocjogUmVwb3J0KTogUHJvbWlzZTxSZXBvcnQ+IHsKICAgIHJldHVybiB0aGlzLnVwc2VydCgncmVwb3J0cycsIHIpCiAgfQoKICAvKiogQXBwcm92ZWQgLyBmaW5hbCByZXBvcnRzIGFyZSBsb2NrZWQg4oCUIGNvcnJlY3Rpb25zIG9ubHkgYXMgZGF0ZWQgYWRkZW5kYS4gKi8KICBpc0xvY2tlZChyOiBSZXBvcnQpOiBib29sZWFuIHsKICAgIHJldHVybiByLnN0YXR1cyA9PT0gJ2FwcHJvdmVkJwogIH0KCiAgYXN5bmMgYWRkQWRkZW5kdW0ocmVwb3J0SWQ6IHN0cmluZywgYnk6IHN0cmluZywgdGV4dDogc3RyaW5nKTogUHJvbWlzZTxSZXBvcnQgfCBudWxsPiB7CiAgICBjb25zdCByID0gdGhpcy5yZXBvcnQocmVwb3J0SWQpCiAgICBpZiAoIXIpIHJldHVybiBudWxsCiAgICBjb25zdCB1cGRhdGVkOiBSZXBvcnQgPSB7CiAgICAgIC4uLnIsCiAgICAgIGFkZGVuZGE6IFsuLi5yLmFkZGVuZGEsIHsgYXQ6IG5vd0lTTygpLCBieSwgdGV4dCB9XSwKICAgIH0KICAgIHJldHVybiB0aGlzLnVwc2VydCgncmVwb3J0cycsIHVwZGF0ZWQpCiAgfQoKICAvKiogIkR1cGxpY2F0ZSB5ZXN0ZXJkYXkiOiBjb3B5IHRoZSBwcmV2aW91cyBkYXkncyBsYWJvdXIvY3Jld3MgaW50byBhIG5ldyBkcmFmdC4gKi8KICBkdXBsaWNhdGVZZXN0ZXJkYXkocHJvamVjdElkOiBzdHJpbmcsIGRhdGU6IHN0cmluZyk6IFJlcG9ydCB8IG51bGwgewogICAgY29uc3QgcHJldiA9IHRoaXMuc25hcHNob3QucmVwb3J0cwogICAgICAuZmlsdGVyKChyKSA9PiByLnByb2plY3RJZCA9PT0gcHJvamVjdElkICYmIHIuZGF0ZSA8IGRhdGUpCiAgICAgIC5zb3J0KChhLCBiKSA9PiAoYS5kYXRlIDwgYi5kYXRlID8gMSA6IC0xKSlbMF0KICAgIGlmICghcHJldikgcmV0dXJuIG51bGwKICAgIGNvbnN0IGNvcHk6IFJlcG9ydCA9IHsKICAgICAgLi4ucHJldiwKICAgICAgaWQ6IHVpZCgpLAogICAgICBudW1iZXI6IHRoaXMubmV4dFJlcG9ydE51bWJlcihwcm9qZWN0SWQpLAogICAgICBkYXRlLAogICAgICBzdGF0dXM6ICdkcmFmdCcsCiAgICAgIHJlamVjdGlvblJlYXNvbjogJycsCiAgICAgIGFpRHJhZnQ6IGZhbHNlLAogICAgICBjcmVhdGVkQXQ6IG5vd0lTTygpLAogICAgICB1cGRhdGVkQXQ6IG5vd0lTTygpLAogICAgICBhZGRlbmRhOiBbXSwKICAgICAgc2lnbmF0dXJlczogW10sCiAgICAgIGxhYm91cjogcHJldi5sYWJvdXIubWFwKChsKSA9PiAoeyAuLi5sLCBpZDogdWlkKCkgfSkpLAogICAgICBlcXVpcG1lbnQ6IHByZXYuZXF1aXBtZW50Lm1hcCgoZSkgPT4gKHsgLi4uZSwgaWQ6IHVpZCgpIH0pKSwKICAgICAgbWF0ZXJpYWxzOiBbXSwKICAgICAgd29yazogW10sCiAgICAgIGRlbGF5czogW10sCiAgICAgIGluc3BlY3Rpb25zOiBbXSwKICAgICAgcGhvdG9zOiBbXSwKICAgICAgdG9tb3Jyb3dQbGFuOiAnJywKICAgIH0KICAgIHJldHVybiBjb3B5CiAgfQoKICAvLyAtLS0tIFN0b2NrIC8gQk9RIC8gY2VydGlmaWNhdGVzIC8gcXVvdGVzIC0tLS0KICBzdG9ja0Zvcihwcm9qZWN0SWQ6IHN0cmluZyk6IFN0b2NrSXRlbVtdIHsKICAgIHJldHVybiB0aGlzLnNuYXBzaG90LnN0b2NrLmZpbHRlcigocykgPT4gcy5wcm9qZWN0SWQgPT09IHByb2plY3RJZCkKICB9CgogIGFzeW5jIHNhdmVTdG9jayhzOiBTdG9ja0l0ZW0pOiBQcm9taXNlPFN0b2NrSXRlbT4gewogICAgcmV0dXJuIHRoaXMudXBzZXJ0KCdzdG9jaycsIHMpCiAgfQoKICBib3FGb3IocHJvamVjdElkOiBzdHJpbmcpOiBCb3FJdGVtW10gewogICAgcmV0dXJuIHRoaXMuc25hcHNob3QuYm9xLmZpbHRlcigoYikgPT4gYi5wcm9qZWN0SWQgPT09IHByb2plY3RJZCkKICB9CgogIGFzeW5jIHNhdmVCb3EoYjogQm9xSXRlbSk6IFByb21pc2U8Qm9xSXRlbT4gewogICAgcmV0dXJuIHRoaXMudXBzZXJ0KCdib3EnLCBiKQogIH0KCiAgLyoqIFdob2xlLXByb2plY3QgcXVhbnRpdHkgcm9sbC11cDogcGxhbm5lZCB2cyBkb25lIHBlciBCT1EgaXRlbS4gKi8KICBib3FSb2xsdXAocHJvamVjdElkOiBzdHJpbmcpOiB7IHBsYW5uZWQ6IG51bWJlcjsgZG9uZTogbnVtYmVyOyBwZXJjZW50OiBudW1iZXIgfSB7CiAgICBjb25zdCBpdGVtcyA9IHRoaXMuYm9xRm9yKHByb2plY3RJZCkKICAgIGNvbnN0IHBsYW5uZWQgPSBpdGVtcy5yZWR1Y2UoKHMsIGkpID0+IHMgKyBpLnF0eVBsYW5uZWQsIDApCiAgICBjb25zdCBkb25lID0gaXRlbXMucmVkdWNlKChzLCBpKSA9PiBzICsgaS5xdHlEb25lLCAwKQogICAgcmV0dXJuIHsgcGxhbm5lZCwgZG9uZSwgcGVyY2VudDogcGxhbm5lZCA+IDAgPyBNYXRoLnJvdW5kKChkb25lIC8gcGxhbm5lZCkgKiAxMDApIDogMCB9CiAgfQoKICBjZXJ0aWZpY2F0ZXNGb3IocHJvamVjdElkOiBzdHJpbmcpOiBDZXJ0aWZpY2F0ZVtdIHsKICAgIHJldHVybiB0aGlzLnNuYXBzaG90LmNlcnRpZmljYXRlcy5maWx0ZXIoKGMpID0+IGMucHJvamVjdElkID09PSBwcm9qZWN0SWQpCiAgfQoKICBhc3luYyBzYXZlQ2VydGlmaWNhdGUoYzogQ2VydGlmaWNhdGUpOiBQcm9taXNlPENlcnRpZmljYXRlPiB7CiAgICByZXR1cm4gdGhpcy51cHNlcnQoJ2NlcnRpZmljYXRlcycsIGMpCiAgfQoKICBxdW90ZXMoKTogUXVvdGVbXSB7CiAgICByZXR1cm4gdGhpcy5zbmFwc2hvdC5xdW90ZXMKICB9CgogIGFzeW5jIHNhdmVRdW90ZShxOiBRdW90ZSk6IFByb21pc2U8UXVvdGU+IHsKICAgIGNvbnN0IHN1YnRvdGFsID0gcS5pdGVtcy5yZWR1Y2UoKHMsIGkpID0+IHMgKyBpLnF1YW50aXR5ICogaS51bml0UHJpY2UsIDApCiAgICBjb25zdCBwcm9maXRBbW91bnQgPSAoc3VidG90YWwgKiBxLnByb2ZpdFBjdCkgLyAxMDAKICAgIGNvbnN0IHZhdEFtb3VudCA9ICgoc3VidG90YWwgKyBwcm9maXRBbW91bnQpICogcS52YXRSYXRlKSAvIDEwMAogICAgY29uc3Qgc3RhbXBlZDogUXVvdGUgPSB7CiAgICAgIC4uLnEsCiAgICAgIHN1YnRvdGFsLAogICAgICBwcm9maXRBbW91bnQsCiAgICAgIHZhdEFtb3VudCwKICAgICAgdG90YWw6IHN1YnRvdGFsICsgcHJvZml0QW1vdW50ICsgdmF0QW1vdW50LAogICAgfQogICAgcmV0dXJuIHRoaXMudXBzZXJ0KCdxdW90ZXMnLCBzdGFtcGVkKQogIH0KCiAgLyoqIENyZWF0ZSBhIHBheW1lbnQgY2VydGlmaWNhdGUgZnJvbSBhIHF1b3RlIChTUEVDIMKnOCkuICovCiAgY2VydGlmaWNhdGVGcm9tUXVvdGUocTogUXVvdGUsIHByb2plY3RJZDogc3RyaW5nLCBudW1iZXI6IG51bWJlcik6IENlcnRpZmljYXRlIHsKICAgIHJldHVybiB7CiAgICAgIGlkOiB1aWQoKSwKICAgICAgYWNjb3VudElkOiB0aGlzLmFjY291bnRJZCwKICAgICAgcHJvamVjdElkLAogICAgICBudW1iZXIsCiAgICAgIGRhdGU6IHRvZGF5SVNPKCksCiAgICAgIGJvcUl0ZW1JZHM6IFtdLAogICAgICBhbW91bnQ6IHEuc3VidG90YWwgKyBxLnByb2ZpdEFtb3VudCwKICAgICAgdmF0UmF0ZTogcS52YXRSYXRlLAogICAgICB2YXRBbW91bnQ6IHEudmF0QW1vdW50LAogICAgICB0b3RhbDogcS50b3RhbCwKICAgICAgc3RhdHVzOiAnZHJhZnQnLAogICAgICBjcmVhdGVkQXQ6IG5vd0lTTygpLAogICAgfQogIH0KfQoKZXhwb3J0IGNvbnN0IHN0b3JlID0gbmV3IFN0b3JlKCkK
+// Local-first store. Data is keyed by accountId — per-account isolation is
+// absolute. Guest data lives under accountId 'guest' and is wiped on logout
+// / exit and after 24h. Every save persists locally first, then tries the
+// server via the sync engine (server first, queue only on real fetch failure).
+
+import { kv } from './idb.ts'
+import { submit, dropFromOutbox, type SyncState } from './sync.ts'
+import type {
+  AnyRecord, BoqItem, Certificate, CollectionName, Project, Quote,
+  Report, StockItem,
+} from './types.ts'
+import { nowISO, todayISO, uid } from './types.ts'
+
+export const GUEST_ID = 'guest'
+export const GUEST_TTL_MS = 24 * 60 * 60 * 1000
+
+function key(accountId: string, collection: CollectionName): string {
+  return `${accountId}:${collection}`
+}
+
+function keyMeta(accountId: string): string {
+  return `${accountId}:meta`
+}
+
+export interface StoreSnapshot {
+  projects: Project[]
+  reports: Report[]
+  stock: StockItem[]
+  boq: BoqItem[]
+  certificates: Certificate[]
+  quotes: Quote[]
+}
+
+export const emptySnapshot: StoreSnapshot = {
+  projects: [], reports: [], stock: [], boq: [], certificates: [], quotes: [],
+}
+
+type Listener = (snap: StoreSnapshot) => void
+
+const listeners = new Set<Listener>()
+
+function emit(snap: StoreSnapshot): void {
+  listeners.forEach((fn) => fn(snap))
+}
+
+export function onStoreChange(fn: Listener): () => void {
+  listeners.add(fn)
+  return () => { listeners.delete(fn) }
+}
+
+async function loadCollection<T extends AnyRecord>(
+  accountId: string, collection: CollectionName,
+): Promise<T[]> {
+  return (await kv.get<T[]>(key(accountId, collection))) ?? []
+}
+
+async function saveCollection<T extends AnyRecord>(
+  accountId: string, collection: CollectionName, rows: T[],
+): Promise<void> {
+  await kv.set(key(accountId, collection), rows)
+  await kv.set(keyMeta(accountId), { updatedAt: nowISO() })
+}
+
+class Store {
+  accountId: string = GUEST_ID
+  snapshot: StoreSnapshot = { ...emptySnapshot }
+  loaded = false
+  private saveTimers = new Map<string, ReturnType<typeof setTimeout>>()
+  lastSync: Record<string, SyncState> = {}
+
+  async init(accountId: string): Promise<StoreSnapshot> {
+    this.accountId = accountId
+    this.loaded = false
+    if (accountId === GUEST_ID) {
+      await this.wipeGuestIfExpired()
+    }
+    const [projects, reports, stock, boq, certificates, quotes] = await Promise.all([
+      loadCollection<Project>(accountId, 'projects'),
+      loadCollection<Report>(accountId, 'reports'),
+      loadCollection<StockItem>(accountId, 'stock'),
+      loadCollection<BoqItem>(accountId, 'boq'),
+      loadCollection<Certificate>(accountId, 'certificates'),
+      loadCollection<Quote>(accountId, 'quotes'),
+    ])
+    this.snapshot = { projects, reports, stock, boq, certificates, quotes }
+    this.loaded = true
+    emit(this.snapshot)
+    return this.snapshot
+  }
+
+  /** Guest data older than 24h is wiped (SPEC: guest wiped on exit or after 24h). */
+  async wipeGuestIfExpired(): Promise<boolean> {
+    const meta = await kv.get<{ updatedAt: string }>(keyMeta(GUEST_ID))
+    if (!meta) return false
+    if (Date.now() - new Date(meta.updatedAt).getTime() > GUEST_TTL_MS) {
+      await this.wipeAccount(GUEST_ID)
+      return true
+    }
+    return false
+  }
+
+  async wipeAccount(accountId: string): Promise<void> {
+    const collections: CollectionName[] = ['projects', 'reports', 'stock', 'boq', 'certificates', 'quotes']
+    await Promise.all([
+      ...collections.map((c) => kv.del(key(accountId, c))),
+      kv.del(keyMeta(accountId)),
+      kv.del(`${accountId}:outbox`),
+    ])
+    if (this.accountId === accountId) {
+      this.snapshot = { ...emptySnapshot }
+      emit(this.snapshot)
+    }
+  }
+
+  private collectionOf(collection: CollectionName): AnyRecord[] {
+    return this.snapshot[collection] as AnyRecord[]
+  }
+
+  private async persist(
+    collection: CollectionName, rows: AnyRecord[], changed: AnyRecord | null,
+  ): Promise<void> {
+    await saveCollection(this.accountId, collection, rows)
+    emit(this.snapshot)
+    if (changed) {
+      const res = await submit(this.accountId, collection, changed as unknown as Record<string, unknown>)
+      this.lastSync[`${collection}:${changed.id}`] = res.state
+    }
+  }
+
+  /** Debounced autosave for forms (e.g. the daily report editor). */
+  autosave(collection: CollectionName, record: AnyRecord, ms = 800): void {
+    const timerKey = `${collection}:${record.id}`
+    const existing = this.saveTimers.get(timerKey)
+    if (existing) clearTimeout(existing)
+    this.saveTimers.set(timerKey, setTimeout(() => {
+      void this.upsert(collection, record)
+    }, ms))
+  }
+
+  async upsert<T extends AnyRecord>(collection: CollectionName, record: T): Promise<T> {
+    const rows = this.collectionOf(collection) as T[]
+    const idx = rows.findIndex((r) => r.id === record.id)
+    const stamped = { ...record, updatedAt: nowISO() } as T
+    if (idx >= 0) rows[idx] = stamped
+    else rows.push(stamped)
+    this.snapshot = { ...this.snapshot, [collection]: rows }
+    await this.persist(collection, rows, stamped)
+    return stamped
+  }
+
+  async remove(collection: CollectionName, id: string): Promise<void> {
+    const rows = this.collectionOf(collection).filter((r) => r.id !== id)
+    this.snapshot = { ...this.snapshot, [collection]: rows }
+    await this.persist(collection, rows, null)
+    await dropFromOutbox(this.accountId, collection, id)
+  }
+
+  // ---- Projects ----
+  projects(): Project[] {
+    return this.snapshot.projects
+  }
+
+  project(id: string): Project | undefined {
+    return this.snapshot.projects.find((p) => p.id === id)
+  }
+
+  async saveProject(p: Project): Promise<Project> {
+    return this.upsert('projects', p)
+  }
+
+  async deleteProject(id: string): Promise<void> {
+    // Cascade: reports/stock/BOQ/certificates/quotes of the project go too.
+    const reports = this.snapshot.reports.filter((r) => r.projectId !== id)
+    const stock = this.snapshot.stock.filter((s) => s.projectId !== id)
+    const boq = this.snapshot.boq.filter((b) => b.projectId !== id)
+    const certs = this.snapshot.certificates.filter((c) => c.projectId !== id)
+    const quotes = this.snapshot.quotes.filter((q) => q.projectId !== id)
+    this.snapshot = { ...this.snapshot, reports, stock, boq, certificates: certs, quotes }
+    await Promise.all([
+      saveCollection(this.accountId, 'reports', reports),
+      saveCollection(this.accountId, 'stock', stock),
+      saveCollection(this.accountId, 'boq', boq),
+      saveCollection(this.accountId, 'certificates', certs),
+      saveCollection(this.accountId, 'quotes', quotes),
+    ])
+    await this.remove('projects', id)
+  }
+
+  // ---- Reports ----
+  reportsFor(projectId: string): Report[] {
+    return this.snapshot.reports
+      .filter((r) => r.projectId === projectId)
+      .sort((a, b) => (a.date < b.date ? 1 : -1))
+  }
+
+  report(id: string): Report | undefined {
+    return this.snapshot.reports.find((r) => r.id === id)
+  }
+
+  nextReportNumber(projectId: string): number {
+    const nums = this.snapshot.reports
+      .filter((r) => r.projectId === projectId)
+      .map((r) => r.number)
+    return nums.length ? Math.max(...nums) + 1 : 1
+  }
+
+  async saveReport(r: Report): Promise<Report> {
+    return this.upsert('reports', r)
+  }
+
+  /** Approved / final reports are locked — corrections only as dated addenda. */
+  isLocked(r: Report): boolean {
+    return r.status === 'approved'
+  }
+
+  async addAddendum(reportId: string, by: string, text: string): Promise<Report | null> {
+    const r = this.report(reportId)
+    if (!r) return null
+    const updated: Report = {
+      ...r,
+      addenda: [...r.addenda, { at: nowISO(), by, text }],
+    }
+    return this.upsert('reports', updated)
+  }
+
+  /** "Duplicate yesterday": copy the previous day's labour/crews into a new draft. */
+  duplicateYesterday(projectId: string, date: string): Report | null {
+    const prev = this.snapshot.reports
+      .filter((r) => r.projectId === projectId && r.date < date)
+      .sort((a, b) => (a.date < b.date ? 1 : -1))[0]
+    if (!prev) return null
+    const copy: Report = {
+      ...prev,
+      id: uid(),
+      number: this.nextReportNumber(projectId),
+      date,
+      status: 'draft',
+      rejectionReason: '',
+      aiDraft: false,
+      createdAt: nowISO(),
+      updatedAt: nowISO(),
+      addenda: [],
+      signatures: [],
+      labour: prev.labour.map((l) => ({ ...l, id: uid() })),
+      equipment: prev.equipment.map((e) => ({ ...e, id: uid() })),
+      materials: [],
+      work: [],
+      delays: [],
+      inspections: [],
+      photos: [],
+      tomorrowPlan: '',
+    }
+    return copy
+  }
+
+  // ---- Stock / BOQ / certificates / quotes ----
+  stockFor(projectId: string): StockItem[] {
+    return this.snapshot.stock.filter((s) => s.projectId === projectId)
+  }
+
+  async saveStock(s: StockItem): Promise<StockItem> {
+    return this.upsert('stock', s)
+  }
+
+  boqFor(projectId: string): BoqItem[] {
+    return this.snapshot.boq.filter((b) => b.projectId === projectId)
+  }
+
+  async saveBoq(b: BoqItem): Promise<BoqItem> {
+    return this.upsert('boq', b)
+  }
+
+  /** Whole-project quantity roll-up: planned vs done per BOQ item. */
+  boqRollup(projectId: string): { planned: number; done: number; percent: number } {
+    const items = this.boqFor(projectId)
+    const planned = items.reduce((s, i) => s + i.qtyPlanned, 0)
+    const done = items.reduce((s, i) => s + i.qtyDone, 0)
+    return { planned, done, percent: planned > 0 ? Math.round((done / planned) * 100) : 0 }
+  }
+
+  certificatesFor(projectId: string): Certificate[] {
+    return this.snapshot.certificates.filter((c) => c.projectId === projectId)
+  }
+
+  async saveCertificate(c: Certificate): Promise<Certificate> {
+    return this.upsert('certificates', c)
+  }
+
+  quotes(): Quote[] {
+    return this.snapshot.quotes
+  }
+
+  async saveQuote(q: Quote): Promise<Quote> {
+    const subtotal = q.items.reduce((s, i) => s + i.quantity * i.unitPrice, 0)
+    const profitAmount = (subtotal * q.profitPct) / 100
+    const vatAmount = ((subtotal + profitAmount) * q.vatRate) / 100
+    const stamped: Quote = {
+      ...q,
+      subtotal,
+      profitAmount,
+      vatAmount,
+      total: subtotal + profitAmount + vatAmount,
+    }
+    return this.upsert('quotes', stamped)
+  }
+
+  /** Create a payment certificate from a quote (SPEC §8). */
+  certificateFromQuote(q: Quote, projectId: string, number: number): Certificate {
+    return {
+      id: uid(),
+      accountId: this.accountId,
+      projectId,
+      number,
+      date: todayISO(),
+      boqItemIds: [],
+      amount: q.subtotal + q.profitAmount,
+      vatRate: q.vatRate,
+      vatAmount: q.vatAmount,
+      total: q.total,
+      status: 'draft',
+      createdAt: nowISO(),
+    }
+  }
+}
+
+export const store = new Store()

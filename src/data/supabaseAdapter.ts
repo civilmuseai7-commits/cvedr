@@ -1,1 +1,120 @@
-Ly8gU3VwYWJhc2UgU2VydmVyQWRhcHRlciBmb3IgdGhlIHN5bmMgZW5naW5lICh3aXJlcyBzcmMvZGF0YS9zdXBhYmFzZS50cwovLyBpbnRvIHNyYy9kYXRhL3N5bmMudHMpLiBPbmx5IHJlZ2lzdGVyZWQgd2hlbiBTdXBhYmFzZSBpcyBjb25maWd1cmVkIEFORAovLyB0aGUgU0RLIGxvYWRzOyBvdGhlcndpc2UgdGhlIGFwcCBzdGF5cyBmdWxseSBsb2NhbCAobm8gYWRhcHRlcikuCi8vIE1hcHMgbG9jYWwgcmVjb3JkcyBvbnRvIHRoZSBtaWdyYXRpb25zIDAwMDEgKyAwMDAyIHNjaGVtYS4gVGhlIHByb2plY3RzCi8vIHRhYmxlIGhhcyBhIGpzb25iIGBkYXRhYCBjb2x1bW4gKG1pZ3JhdGlvbiAwMDAyKSBjYXJyeWluZyB0aGUgZnVsbCBsb2NhbAovLyByZWNvcmQsIHNvIHRoZSBzb2lsIHJlZmVyZW5jZSBzeW5jcyB3aXRoIHRoZSBwcm9qZWN0IGluc3RlYWQgb2Ygc3RheWluZwovLyBsb2NhbC1vbmx5LiBHdWVzdCBkYXRhIG5ldmVyIHJlYWNoZXMgU3VwYWJhc2UgKGFkYXB0ZXIgaXMgb25seSB1c2VkIGZvcgovLyBzaWduZWQtaW4gYWNjb3VudHM7IGd1ZXN0IGhhcyBubyBTdXBhYmFzZSBzZXNzaW9uLCBzbyBwdXNoIHJldHVybnMKLy8gbG9jYWwtb25seSkuCgppbXBvcnQgeyBnZXRTdXBhYmFzZUNsaWVudCwgaXNTdXBhYmFzZUNvbmZpZ3VyZWQsIHR5cGUgU3VwYWJhc2VDbGllbnRMaWtlIH0gZnJvbSAnLi9zdXBhYmFzZS50cycKaW1wb3J0IHR5cGUgeyBDb2xsZWN0aW9uTmFtZSB9IGZyb20gJy4vdHlwZXMudHMnCmltcG9ydCB7IHNldFNlcnZlckFkYXB0ZXIsIHR5cGUgU2VydmVyQWRhcHRlciwgdHlwZSBTZXJ2ZXJSZXN1bHQgfSBmcm9tICcuL3N5bmMudHMnCgpjb25zdCBUQUJMRTogUmVjb3JkPENvbGxlY3Rpb25OYW1lLCBzdHJpbmc+ID0gewogIHByb2plY3RzOiAncHJvamVjdHMnLAogIHJlcG9ydHM6ICdyZXBvcnRzJywKICBzdG9jazogJ3N0b2NrX2l0ZW1zJywKICBib3E6ICdib3FfaXRlbXMnLAogIGNlcnRpZmljYXRlczogJ2NlcnRpZmljYXRlcycsCiAgcXVvdGVzOiAncXVvdGVzJywKfQoKZnVuY3Rpb24gbWFwUm93KGNvbGxlY3Rpb246IENvbGxlY3Rpb25OYW1lLCByZWNvcmQ6IFJlY29yZDxzdHJpbmcsIHVua25vd24+LCBvd25lcklkOiBzdHJpbmcpOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiB7CiAgY29uc3QgYmFzZSA9IHsgaWQ6IHJlY29yZC5pZCwgb3duZXJfaWQ6IG93bmVySWQgfQogIHN3aXRjaCAoY29sbGVjdGlvbikgewogICAgY2FzZSAncHJvamVjdHMnOgogICAgICByZXR1cm4gewogICAgICAgIC4uLmJhc2UsIG5hbWU6IHJlY29yZC5uYW1lLCBsb2NhdGlvbjogcmVjb3JkLmxvY2F0aW9uID8/IG51bGwsCiAgICAgICAgY291bnRyeTogcmVjb3JkLmNvdW50cnksIHByb2plY3RfdHlwZTogcmVjb3JkLnR5cGUgPz8gbnVsbCwKICAgICAgICBsYW5kX2FyZWE6IHJlY29yZC5sYW5kQXJlYSA/PyBudWxsLCBsYW5kX2FyZWFfdW5pdDogcmVjb3JkLmxhbmRVbml0ID8/ICdtMicsCiAgICAgICAgY29kZV9zdGFuZGFyZDogcmVjb3JkLmNvZGUgPz8gbnVsbCwKICAgICAgICAvLyBGdWxsIHJlY29yZCAoaW5jbC4gc29pbCByZWZlcmVuY2UpIGluIHRoZSBtaWdyYXRpb24tMDAwMiBkYXRhIGNvbHVtbi4KICAgICAgICBkYXRhOiByZWNvcmQsCiAgICAgIH0KICAgIGNhc2UgJ3JlcG9ydHMnOgogICAgICByZXR1cm4gewogICAgICAgIC4uLmJhc2UsIHByb2plY3RfaWQ6IHJlY29yZC5wcm9qZWN0SWQsIHJlcG9ydF9kYXRlOiByZWNvcmQuZGF0ZSwKICAgICAgICBzdGF0dXM6IHJlY29yZC5zdGF0dXMgPz8gJ2RyYWZ0JywgZGF0YTogcmVjb3JkLAogICAgICB9CiAgICBjYXNlICdzdG9jayc6CiAgICAgIHJldHVybiB7CiAgICAgICAgLi4uYmFzZSwgcHJvamVjdF9pZDogcmVjb3JkLnByb2plY3RJZCwgbmFtZTogcmVjb3JkLm5hbWUsCiAgICAgICAgdW5pdDogcmVjb3JkLnVuaXQgPz8gJycsIHF1YW50aXR5OiByZWNvcmQuYmFsYW5jZSA/PyAwLAogICAgICB9CiAgICBjYXNlICdib3EnOgogICAgICByZXR1cm4gewogICAgICAgIC4uLmJhc2UsIHByb2plY3RfaWQ6IHJlY29yZC5wcm9qZWN0SWQsIGRlc2NyaXB0aW9uOiByZWNvcmQuZGVzY3JpcHRpb24sCiAgICAgICAgdW5pdDogcmVjb3JkLnVuaXQgPz8gJycsIHF1YW50aXR5OiByZWNvcmQucXR5UGxhbm5lZCA/PyAwLAogICAgICAgIHVuaXRfcHJpY2U6IHJlY29yZC5yYXRlID8/IDAsIGV4ZWN1dGVkX3F1YW50aXR5OiByZWNvcmQucXR5RG9uZSA/PyAwLAogICAgICB9CiAgICBjYXNlICdjZXJ0aWZpY2F0ZXMnOgogICAgICByZXR1cm4gewogICAgICAgIC4uLmJhc2UsIHByb2plY3RfaWQ6IHJlY29yZC5wcm9qZWN0SWQsIG51bWJlcjogU3RyaW5nKHJlY29yZC5udW1iZXIgPz8gJycpLAogICAgICAgIHRvdGFsOiByZWNvcmQudG90YWwgPz8gMCwgdmF0X3JhdGU6IHJlY29yZC52YXRSYXRlID8/IDAuMTQsIGRhdGE6IHJlY29yZCwKICAgICAgfQogICAgY2FzZSAncXVvdGVzJzoKICAgICAgcmV0dXJuIHsKICAgICAgICAuLi5iYXNlLCBwcm9qZWN0X2lkOiByZWNvcmQucHJvamVjdElkID8/IG51bGwsIHRpdGxlOiByZWNvcmQudGl0bGUgPz8gJycsCiAgICAgICAgcHJvZml0X3BlcmNlbnQ6IHJlY29yZC5wcm9maXRQY3QgPz8gMCwgdmF0X3JhdGU6IChyZWNvcmQudmF0UmF0ZSBhcyBudW1iZXIgPz8gMTQpIC8gMTAwLAogICAgICAgIGRhdGE6IHJlY29yZCwKICAgICAgfQogIH0KfQoKYXN5bmMgZnVuY3Rpb24gb3duZXJJZChjbGllbnQ6IFN1cGFiYXNlQ2xpZW50TGlrZSk6IFByb21pc2U8c3RyaW5nIHwgbnVsbD4gewogIGNvbnN0IHsgZGF0YSB9ID0gYXdhaXQgY2xpZW50LmF1dGguZ2V0U2Vzc2lvbigpCiAgY29uc3Qgc2Vzc2lvbiA9IChkYXRhIGFzIHsgc2Vzc2lvbj86IHsgdXNlcj86IHsgaWQ/OiBzdHJpbmcgfSB9IHwgbnVsbCB9KS5zZXNzaW9uCiAgcmV0dXJuIHNlc3Npb24/LnVzZXI/LmlkID8/IG51bGwKfQoKZnVuY3Rpb24gaXNOZXR3b3JrTWVzc2FnZShtZXNzYWdlOiBzdHJpbmcpOiBib29sZWFuIHsKICByZXR1cm4gL25ldHdvcmt8ZmV0Y2h8ZmFpbGVkIHRvIGZldGNofG9mZmxpbmV8RUNPTk58RU5PVEZPVU5EfEVUSU1FRE9VVHxMb2FkIGZhaWxlZC9pLnRlc3QobWVzc2FnZSkKfQoKZXhwb3J0IGNvbnN0IHN1cGFiYXNlQWRhcHRlcjogU2VydmVyQWRhcHRlciA9IHsKICBhc3luYyBwdXNoKGNvbGxlY3Rpb24sIHJlY29yZCk6IFByb21pc2U8U2VydmVyUmVzdWx0PiB7CiAgICBjb25zdCBjbGllbnQgPSBhd2FpdCBnZXRTdXBhYmFzZUNsaWVudCgpCiAgICBpZiAoIWNsaWVudCkgcmV0dXJuIHsgb2s6IGZhbHNlLCBuZXR3b3JrRmFpbHVyZTogdHJ1ZSwgbWVzc2FnZTogJ3N1cGFiYXNlLW5vdC1hdmFpbGFibGUnIH0KICAgIGNvbnN0IHVpZCA9IGF3YWl0IG93bmVySWQoY2xpZW50KQogICAgaWYgKCF1aWQpIHJldHVybiB7IG9rOiBmYWxzZSwgbmV0d29ya0ZhaWx1cmU6IGZhbHNlLCBtZXNzYWdlOiAnbm90LXNpZ25lZC1pbicgfQogICAgdHJ5IHsKICAgICAgY29uc3QgeyBlcnJvciB9ID0gYXdhaXQgY2xpZW50LmZyb20oVEFCTEVbY29sbGVjdGlvbl0pLnVwc2VydChtYXBSb3coY29sbGVjdGlvbiwgcmVjb3JkLCB1aWQpKQogICAgICBpZiAoZXJyb3IpIHsKICAgICAgICBpZiAoaXNOZXR3b3JrTWVzc2FnZShlcnJvci5tZXNzYWdlKSkgdGhyb3cgbmV3IFR5cGVFcnJvcihlcnJvci5tZXNzYWdlKQogICAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgbmV0d29ya0ZhaWx1cmU6IGZhbHNlLCBtZXNzYWdlOiBlcnJvci5tZXNzYWdlIH0KICAgICAgfQogICAgICByZXR1cm4geyBvazogdHJ1ZSwgbmV0d29ya0ZhaWx1cmU6IGZhbHNlLCBtZXNzYWdlOiAnJyB9CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgaWYgKGVyciBpbnN0YW5jZW9mIFR5cGVFcnJvcikgdGhyb3cgZXJyCiAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgbmV0d29ya0ZhaWx1cmU6IGZhbHNlLCBtZXNzYWdlOiBlcnIgaW5zdGFuY2VvZiBFcnJvciA/IGVyci5tZXNzYWdlIDogU3RyaW5nKGVycikgfQogICAgfQogIH0sCiAgYXN5bmMgcmVtb3ZlKGNvbGxlY3Rpb24sIHJlY29yZElkKTogUHJvbWlzZTxTZXJ2ZXJSZXN1bHQ+IHsKICAgIGNvbnN0IGNsaWVudCA9IGF3YWl0IGdldFN1cGFiYXNlQ2xpZW50KCkKICAgIGlmICghY2xpZW50KSByZXR1cm4geyBvazogZmFsc2UsIG5ldHdvcmtGYWlsdXJlOiB0cnVlLCBtZXNzYWdlOiAnc3VwYWJhc2Utbm90LWF2YWlsYWJsZScgfQogICAgdHJ5IHsKICAgICAgY29uc3QgeyBlcnJvciB9ID0gYXdhaXQgY2xpZW50LmZyb20oVEFCTEVbY29sbGVjdGlvbl0pLmRlbGV0ZSgpLmVxKCdpZCcsIHJlY29yZElkKQogICAgICBpZiAoZXJyb3IpIHsKICAgICAgICBpZiAoaXNOZXR3b3JrTWVzc2FnZShlcnJvci5tZXNzYWdlKSkgdGhyb3cgbmV3IFR5cGVFcnJvcihlcnJvci5tZXNzYWdlKQogICAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgbmV0d29ya0ZhaWx1cmU6IGZhbHNlLCBtZXNzYWdlOiBlcnJvci5tZXNzYWdlIH0KICAgICAgfQogICAgICByZXR1cm4geyBvazogdHJ1ZSwgbmV0d29ya0ZhaWx1cmU6IGZhbHNlLCBtZXNzYWdlOiAnJyB9CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgaWYgKGVyciBpbnN0YW5jZW9mIFR5cGVFcnJvcikgdGhyb3cgZXJyCiAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgbmV0d29ya0ZhaWx1cmU6IGZhbHNlLCBtZXNzYWdlOiBlcnIgaW5zdGFuY2VvZiBFcnJvciA/IGVyci5tZXNzYWdlIDogU3RyaW5nKGVycikgfQogICAgfQogIH0sCn0KCi8qKiBSZWdpc3RlciB0aGUgYWRhcHRlciBhdCBzdGFydHVwIHdoZW4gU3VwYWJhc2UgaXMgY29uZmlndXJlZC4KICogIFNhZmUgdG8gY2FsbCB1bmNvbmRpdGlvbmFsbHk6IGl0IG5vLW9wcyAocmV0dXJucyBmYWxzZSkgd2hlbiB0aGUgZW52CiAqICB2YXJzIGFyZSBtaXNzaW5nIG9yIHRoZSBTREsgY2Fubm90IGxvYWQsIGFuZCB0aGUgYXBwIHN0YXlzIGxvY2FsLiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVnaXN0ZXJTdXBhYmFzZUFkYXB0ZXIoKTogUHJvbWlzZTxib29sZWFuPiB7CiAgaWYgKCFpc1N1cGFiYXNlQ29uZmlndXJlZCgpKSByZXR1cm4gZmFsc2UKICBjb25zdCBjbGllbnQgPSBhd2FpdCBnZXRTdXBhYmFzZUNsaWVudCgpCiAgaWYgKCFjbGllbnQpIHJldHVybiBmYWxzZQogIHNldFNlcnZlckFkYXB0ZXIoc3VwYWJhc2VBZGFwdGVyKQogIHJldHVybiB0cnVlCn0K
+// Supabase ServerAdapter for the sync engine (wires src/data/supabase.ts
+// into src/data/sync.ts). Only registered when Supabase is configured AND
+// the SDK loads; otherwise the app stays fully local (no adapter).
+// Maps local records onto the migrations 0001 + 0002 schema. The projects
+// table has a jsonb `data` column (migration 0002) carrying the full local
+// record, so the soil reference syncs with the project instead of staying
+// local-only. Guest data never reaches Supabase (adapter is only used for
+// signed-in accounts; guest has no Supabase session, so push returns
+// local-only).
+
+import { getSupabaseClient, isSupabaseConfigured, type SupabaseClientLike } from './supabase.ts'
+import type { CollectionName } from './types.ts'
+import { setServerAdapter, type ServerAdapter, type ServerResult } from './sync.ts'
+
+const TABLE: Record<CollectionName, string> = {
+  projects: 'projects',
+  reports: 'reports',
+  stock: 'stock_items',
+  boq: 'boq_items',
+  certificates: 'certificates',
+  quotes: 'quotes',
+}
+
+function mapRow(collection: CollectionName, record: Record<string, unknown>, ownerId: string): Record<string, unknown> {
+  const base = { id: record.id, owner_id: ownerId }
+  switch (collection) {
+    case 'projects':
+      return {
+        ...base, name: record.name, location: record.location ?? null,
+        country: record.country, project_type: record.type ?? null,
+        land_area: record.landArea ?? null, land_area_unit: record.landUnit ?? 'm2',
+        code_standard: record.code ?? null,
+        // Full record (incl. soil reference) in the migration-0002 data column.
+        data: record,
+      }
+    case 'reports':
+      return {
+        ...base, project_id: record.projectId, report_date: record.date,
+        status: record.status ?? 'draft', data: record,
+      }
+    case 'stock':
+      return {
+        ...base, project_id: record.projectId, name: record.name,
+        unit: record.unit ?? '', quantity: record.balance ?? 0,
+      }
+    case 'boq':
+      return {
+        ...base, project_id: record.projectId, description: record.description,
+        unit: record.unit ?? '', quantity: record.qtyPlanned ?? 0,
+        unit_price: record.rate ?? 0, executed_quantity: record.qtyDone ?? 0,
+      }
+    case 'certificates':
+      return {
+        ...base, project_id: record.projectId, number: String(record.number ?? ''),
+        total: record.total ?? 0, vat_rate: record.vatRate ?? 0.14, data: record,
+      }
+    case 'quotes':
+      return {
+        ...base, project_id: record.projectId ?? null, title: record.title ?? '',
+        profit_percent: record.profitPct ?? 0, vat_rate: (record.vatRate as number ?? 14) / 100,
+        data: record,
+      }
+  }
+}
+
+async function ownerId(client: SupabaseClientLike): Promise<string | null> {
+  const { data } = await client.auth.getSession()
+  const session = (data as { session?: { user?: { id?: string } } | null }).session
+  return session?.user?.id ?? null
+}
+
+function isNetworkMessage(message: string): boolean {
+  return /network|fetch|failed to fetch|offline|ECONN|ENOTFOUND|ETIMEDOUT|Load failed/i.test(message)
+}
+
+export const supabaseAdapter: ServerAdapter = {
+  async push(collection, record): Promise<ServerResult> {
+    const client = await getSupabaseClient()
+    if (!client) return { ok: false, networkFailure: true, message: 'supabase-not-available' }
+    const uid = await ownerId(client)
+    if (!uid) return { ok: false, networkFailure: false, message: 'not-signed-in' }
+    try {
+      const { error } = await client.from(TABLE[collection]).upsert(mapRow(collection, record, uid))
+      if (error) {
+        if (isNetworkMessage(error.message)) throw new TypeError(error.message)
+        return { ok: false, networkFailure: false, message: error.message }
+      }
+      return { ok: true, networkFailure: false, message: '' }
+    } catch (err) {
+      if (err instanceof TypeError) throw err
+      return { ok: false, networkFailure: false, message: err instanceof Error ? err.message : String(err) }
+    }
+  },
+  async remove(collection, recordId): Promise<ServerResult> {
+    const client = await getSupabaseClient()
+    if (!client) return { ok: false, networkFailure: true, message: 'supabase-not-available' }
+    try {
+      const { error } = await client.from(TABLE[collection]).delete().eq('id', recordId)
+      if (error) {
+        if (isNetworkMessage(error.message)) throw new TypeError(error.message)
+        return { ok: false, networkFailure: false, message: error.message }
+      }
+      return { ok: true, networkFailure: false, message: '' }
+    } catch (err) {
+      if (err instanceof TypeError) throw err
+      return { ok: false, networkFailure: false, message: err instanceof Error ? err.message : String(err) }
+    }
+  },
+}
+
+/** Register the adapter at startup when Supabase is configured.
+ *  Safe to call unconditionally: it no-ops (returns false) when the env
+ *  vars are missing or the SDK cannot load, and the app stays local. */
+export async function registerSupabaseAdapter(): Promise<boolean> {
+  if (!isSupabaseConfigured()) return false
+  const client = await getSupabaseClient()
+  if (!client) return false
+  setServerAdapter(supabaseAdapter)
+  return true
+}

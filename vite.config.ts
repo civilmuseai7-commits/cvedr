@@ -1,1 +1,9 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZScKaW1wb3J0IHJlYWN0IGZyb20gJ0B2aXRlanMvcGx1Z2luLXJlYWN0JwoKLy8gR2l0SHViIFBhZ2VzIHNlcnZlcyB0aGUgc2l0ZSBmcm9tIC9jdmVkci8g4oCUIGJhc2UgJy4vJyBrZWVwcyBhbGwgYXNzZXQKLy8gcGF0aHMgcmVsYXRpdmUgc28gdGhlIGJ1aWxkIHdvcmtzIHVuZGVyIGFueSBQYWdlcyBzdWItcGF0aC4KZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsKICBwbHVnaW5zOiBbcmVhY3QoKV0sCiAgYmFzZTogJy4vJywKfSkK
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+// GitHub Pages serves the site from /cvedr/ — base './' keeps all asset
+// paths relative so the build works under any Pages sub-path.
+export default defineConfig({
+  plugins: [react()],
+  base: './',
+})

@@ -1,1 +1,164 @@
-Ly8gTG9jYWwgYXV0aC4gRnJlZSBhY2NvdW50cyAoZW1haWwgKyBwYXNzd29yZCk7IHRoZSBmaXJzdCBhY2NvdW50IGNyZWF0ZWQKLy8gaXMgdGhlIGFkbWluLiBXaGVuIFN1cGFiYXNlIGlzIGNvbmZpZ3VyZWQgdGhlIEFJIGFnZW50J3MgYWRhcHRlcgovLyAoc3JjL2RhdGEvc3VwYWJhc2UudHMpIGNhbiB0YWtlIG92ZXIg4oCUIHVudGlsIHRoZW4gZXZlcnl0aGluZyBpcyBsb2NhbDoKLy8gcGFzc3dvcmRzIGFyZSBzdG9yZWQgYXMgU0hBLTI1NiBoYXNoZXMsIG5ldmVyIHBsYWludGV4dCwgbmV2ZXIgaW4gYSBmaWxlLgovLyBHdWVzdCBtb2RlIHN0YXJ0cyBFTVBUWSDigJQgbm8gc2VlZGVkL2RlbW8gZGF0YSwgZXZlciAocmVhbCBidWcgZml4KS4KCmltcG9ydCB7IGt2IH0gZnJvbSAnLi4vZGF0YS9pZGIudHMnCmltcG9ydCB7IEdVRVNUX0lELCBzdG9yZSB9IGZyb20gJy4uL2RhdGEvc3RvcmUudHMnCmltcG9ydCB0eXBlIHsgQWNjb3VudCB9IGZyb20gJy4uL2RhdGEvdHlwZXMudHMnCmltcG9ydCB7IG5vd0lTTywgdWlkIH0gZnJvbSAnLi4vZGF0YS90eXBlcy50cycKCmNvbnN0IEFDQ09VTlRTX0tFWSA9ICdhY2NvdW50cycKY29uc3QgU0VTU0lPTl9LRVkgPSAnY3ZlZHI6c2Vzc2lvbicKCmV4cG9ydCBpbnRlcmZhY2UgU2Vzc2lvbiB7CiAgYWNjb3VudElkOiBzdHJpbmcKICBlbWFpbDogc3RyaW5nIHwgbnVsbAogIGlzQWRtaW46IGJvb2xlYW4KICBndWVzdDogYm9vbGVhbgp9Cgphc3luYyBmdW5jdGlvbiBzaGEyNTZIZXgodGV4dDogc3RyaW5nKTogUHJvbWlzZTxzdHJpbmc+IHsKICBjb25zdCBidWYgPSBhd2FpdCBjcnlwdG8uc3VidGxlLmRpZ2VzdCgnU0hBLTI1NicsIG5ldyBUZXh0RW5jb2RlcigpLmVuY29kZSh0ZXh0KSkKICByZXR1cm4gQXJyYXkuZnJvbShuZXcgVWludDhBcnJheShidWYpKQogICAgLm1hcCgoYikgPT4gYi50b1N0cmluZygxNikucGFkU3RhcnQoMiwgJzAnKSkKICAgIC5qb2luKCcnKQp9Cgphc3luYyBmdW5jdGlvbiBsb2FkQWNjb3VudHMoKTogUHJvbWlzZTxBY2NvdW50W10+IHsKICByZXR1cm4gKGF3YWl0IGt2LmdldDxBY2NvdW50W10+KEFDQ09VTlRTX0tFWSkpID8/IFtdCn0KCmFzeW5jIGZ1bmN0aW9uIHNhdmVBY2NvdW50cyhhY2NvdW50czogQWNjb3VudFtdKTogUHJvbWlzZTx2b2lkPiB7CiAgYXdhaXQga3Yuc2V0KEFDQ09VTlRTX0tFWSwgYWNjb3VudHMpCn0KCmZ1bmN0aW9uIHJlYWRTZXNzaW9uKCk6IFNlc3Npb24gfCBudWxsIHsKICB0cnkgewogICAgY29uc3QgcmF3ID0gbG9jYWxTdG9yYWdlLmdldEl0ZW0oU0VTU0lPTl9LRVkpCiAgICByZXR1cm4gcmF3ID8gKEpTT04ucGFyc2UocmF3KSBhcyBTZXNzaW9uKSA6IG51bGwKICB9IGNhdGNoIHsKICAgIHJldHVybiBudWxsCiAgfQp9CgpmdW5jdGlvbiB3cml0ZVNlc3Npb24oczogU2Vzc2lvbiB8IG51bGwpOiB2b2lkIHsKICB0cnkgewogICAgaWYgKHMpIGxvY2FsU3RvcmFnZS5zZXRJdGVtKFNFU1NJT05fS0VZLCBKU09OLnN0cmluZ2lmeShzKSkKICAgIGVsc2UgbG9jYWxTdG9yYWdlLnJlbW92ZUl0ZW0oU0VTU0lPTl9LRVkpCiAgfSBjYXRjaCB7CiAgICAvLyBpZ25vcmUKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBjdXJyZW50U2Vzc2lvbigpOiBTZXNzaW9uIHwgbnVsbCB7CiAgcmV0dXJuIHJlYWRTZXNzaW9uKCkKfQoKLyoqIFJlY292ZXJ5IGNvZGU6IDggY2hhcmFjdGVycywgc2hvd24gT05DRSBhdCBzaWdudXAuIE9ubHkgaXRzIGhhc2ggaXMgc3RvcmVkLiAqLwpleHBvcnQgZnVuY3Rpb24gZ2VuZXJhdGVSZWNvdmVyeUNvZGUoKTogc3RyaW5nIHsKICBjb25zdCBjaGFycyA9ICdBQkNERUZHSEpLTE1OUFFSU1RVVldYWVoyMzQ1Njc4OScgLy8gbm8gMC9PLzEvSSDigJQgcGhvbmUtZnJpZW5kbHkKICBjb25zdCBhcnIgPSBuZXcgVWludDhBcnJheSg4KQogIGNyeXB0by5nZXRSYW5kb21WYWx1ZXMoYXJyKQogIHJldHVybiBBcnJheS5mcm9tKGFyciwgKGIpID0+IGNoYXJzW2IgJSBjaGFycy5sZW5ndGhdKS5qb2luKCcnKQp9CgpleHBvcnQgY29uc3QgYXV0aCA9IHsKICBhc3luYyBzaWdudXAoZW1haWw6IHN0cmluZywgcGFzc3dvcmQ6IHN0cmluZyk6IFByb21pc2U8eyBhY2NvdW50OiBBY2NvdW50OyByZWNvdmVyeUNvZGU6IHN0cmluZyB9PiB7CiAgICBjb25zdCBjbGVhbkVtYWlsID0gZW1haWwudHJpbSgpLnRvTG93ZXJDYXNlKCkKICAgIGlmICghL15bXlxzQF0rQFteXHNAXStcLlteXHNAXSskLy50ZXN0KGNsZWFuRW1haWwpKSB0aHJvdyBuZXcgRXJyb3IoJ2ludmFsaWQtZW1haWwnKQogICAgaWYgKHBhc3N3b3JkLmxlbmd0aCA8IDgpIHRocm93IG5ldyBFcnJvcignd2Vhay1wYXNzd29yZCcpCiAgICBjb25zdCBhY2NvdW50cyA9IGF3YWl0IGxvYWRBY2NvdW50cygpCiAgICBpZiAoYWNjb3VudHMuc29tZSgoYSkgPT4gYS5lbWFpbCA9PT0gY2xlYW5FbWFpbCkpIHRocm93IG5ldyBFcnJvcignZW1haWwtZXhpc3RzJykKICAgIGNvbnN0IHJlY292ZXJ5Q29kZSA9IGdlbmVyYXRlUmVjb3ZlcnlDb2RlKCkKICAgIGNvbnN0IGFjY291bnQ6IEFjY291bnQgPSB7CiAgICAgIGlkOiB1aWQoKSwKICAgICAgZW1haWw6IGNsZWFuRW1haWwsCiAgICAgIHBhc3N3b3JkSGFzaDogYXdhaXQgc2hhMjU2SGV4KHBhc3N3b3JkKSwKICAgICAgaXNBZG1pbjogYWNjb3VudHMubGVuZ3RoID09PSAwLCAvLyBmaXJzdCBhY2NvdW50ID0gYWRtaW4KICAgICAgY3JlYXRlZEF0OiBub3dJU08oKSwKICAgICAgcmVjb3ZlcnlIYXNoOiBhd2FpdCBzaGEyNTZIZXgocmVjb3ZlcnlDb2RlKSwKICAgICAgcmVjb3ZlcnlDcmVhdGVkQXQ6IG5vd0lTTygpLAogICAgfQogICAgYWNjb3VudHMucHVzaChhY2NvdW50KQogICAgYXdhaXQgc2F2ZUFjY291bnRzKGFjY291bnRzKQogICAgd3JpdGVTZXNzaW9uKHsgYWNjb3VudElkOiBhY2NvdW50LmlkLCBlbWFpbDogYWNjb3VudC5lbWFpbCwgaXNBZG1pbjogYWNjb3VudC5pc0FkbWluLCBndWVzdDogZmFsc2UgfSkKICAgIGF3YWl0IHN0b3JlLmluaXQoYWNjb3VudC5pZCkKICAgIHJldHVybiB7IGFjY291bnQsIHJlY292ZXJ5Q29kZSB9CiAgfSwKCiAgYXN5bmMgbG9naW4oZW1haWw6IHN0cmluZywgcGFzc3dvcmQ6IHN0cmluZyk6IFByb21pc2U8QWNjb3VudD4gewogICAgY29uc3QgY2xlYW5FbWFpbCA9IGVtYWlsLnRyaW0oKS50b0xvd2VyQ2FzZSgpCiAgICBjb25zdCBhY2NvdW50cyA9IGF3YWl0IGxvYWRBY2NvdW50cygpCiAgICBjb25zdCBhY2NvdW50ID0gYWNjb3VudHMuZmluZCgoYSkgPT4gYS5lbWFpbCA9PT0gY2xlYW5FbWFpbCkKICAgIGlmICghYWNjb3VudCkgdGhyb3cgbmV3IEVycm9yKCdpbnZhbGlkLWNyZWRlbnRpYWxzJykKICAgIGlmICgoYXdhaXQgc2hhMjU2SGV4KHBhc3N3b3JkKSkgIT09IGFjY291bnQucGFzc3dvcmRIYXNoKSB0aHJvdyBuZXcgRXJyb3IoJ2ludmFsaWQtY3JlZGVudGlhbHMnKQogICAgd3JpdGVTZXNzaW9uKHsgYWNjb3VudElkOiBhY2NvdW50LmlkLCBlbWFpbDogYWNjb3VudC5lbWFpbCwgaXNBZG1pbjogYWNjb3VudC5pc0FkbWluLCBndWVzdDogZmFsc2UgfSkKICAgIGF3YWl0IHN0b3JlLmluaXQoYWNjb3VudC5pZCkKICAgIHJldHVybiBhY2NvdW50CiAgfSwKCiAgLyoqIEd1ZXN0IG1vZGU6IHN0YXJ0cyBFTVBUWSwgbG9jYWwtb25seSwgd2lwZWQgb24gbG9nb3V0L2V4aXQgYW5kIGFmdGVyIDI0aC4gKi8KICBhc3luYyBsb2dpbkd1ZXN0KCk6IFByb21pc2U8U2Vzc2lvbj4gewogICAgYXdhaXQgc3RvcmUud2lwZUd1ZXN0SWZFeHBpcmVkKCkKICAgIGNvbnN0IHNlc3Npb246IFNlc3Npb24gPSB7IGFjY291bnRJZDogR1VFU1RfSUQsIGVtYWlsOiBudWxsLCBpc0FkbWluOiBmYWxzZSwgZ3Vlc3Q6IHRydWUgfQogICAgd3JpdGVTZXNzaW9uKHNlc3Npb24pCiAgICBhd2FpdCBzdG9yZS5pbml0KEdVRVNUX0lEKQogICAgcmV0dXJuIHNlc3Npb24KICB9LAoKICBhc3luYyBsb2dvdXQoKTogUHJvbWlzZTx2b2lkPiB7CiAgICBjb25zdCBzID0gcmVhZFNlc3Npb24oKQogICAgaWYgKHM/Lmd1ZXN0KSB7CiAgICAgIGF3YWl0IHN0b3JlLndpcGVBY2NvdW50KEdVRVNUX0lEKSAvLyBndWVzdCBkYXRhIHdpcGVkIG9uIGV4aXQKICAgIH0KICAgIHdyaXRlU2Vzc2lvbihudWxsKQogICAgYXdhaXQgc3RvcmUuaW5pdChHVUVTVF9JRCkKICB9LAoKICAvKiogVmVyaWZ5IHRoZSByZWNvdmVyeSBjb2RlIOKGkiB0aGUgY2FsbGVyIG1heSB0aGVuIHJlc2V0IHRoZSBwYXNzd29yZC4gKi8KICBhc3luYyB2ZXJpZnlSZWNvdmVyeUNvZGUoZW1haWw6IHN0cmluZywgY29kZTogc3RyaW5nKTogUHJvbWlzZTxib29sZWFuPiB7CiAgICBjb25zdCBjbGVhbkVtYWlsID0gZW1haWwudHJpbSgpLnRvTG93ZXJDYXNlKCkKICAgIGNvbnN0IGFjY291bnRzID0gYXdhaXQgbG9hZEFjY291bnRzKCkKICAgIGNvbnN0IGFjY291bnQgPSBhY2NvdW50cy5maW5kKChhKSA9PiBhLmVtYWlsID09PSBjbGVhbkVtYWlsKQogICAgaWYgKCFhY2NvdW50IHx8ICFhY2NvdW50LnJlY292ZXJ5SGFzaCkgcmV0dXJuIGZhbHNlCiAgICBjb25zdCBjbGVhbiA9IGNvZGUudHJpbSgpLnRvVXBwZXJDYXNlKCkucmVwbGFjZSgvW1xzLV0vZywgJycpCiAgICByZXR1cm4gKGF3YWl0IHNoYTI1NkhleChjbGVhbikpID09PSBhY2NvdW50LnJlY292ZXJ5SGFzaAogIH0sCgogIGFzeW5jIHJlc2V0UGFzc3dvcmRXaXRoQ29kZShlbWFpbDogc3RyaW5nLCBjb2RlOiBzdHJpbmcsIG5ld1Bhc3N3b3JkOiBzdHJpbmcpOiBQcm9taXNlPGJvb2xlYW4+IHsKICAgIGlmIChuZXdQYXNzd29yZC5sZW5ndGggPCA4KSB0aHJvdyBuZXcgRXJyb3IoJ3dlYWstcGFzc3dvcmQnKQogICAgY29uc3Qgb2sgPSBhd2FpdCB0aGlzLnZlcmlmeVJlY292ZXJ5Q29kZShlbWFpbCwgY29kZSkKICAgIGlmICghb2spIHJldHVybiBmYWxzZQogICAgY29uc3QgY2xlYW5FbWFpbCA9IGVtYWlsLnRyaW0oKS50b0xvd2VyQ2FzZSgpCiAgICBjb25zdCBhY2NvdW50cyA9IGF3YWl0IGxvYWRBY2NvdW50cygpCiAgICBjb25zdCBhY2NvdW50ID0gYWNjb3VudHMuZmluZCgoYSkgPT4gYS5lbWFpbCA9PT0gY2xlYW5FbWFpbCkKICAgIGlmICghYWNjb3VudCkgcmV0dXJuIGZhbHNlCiAgICBhY2NvdW50LnBhc3N3b3JkSGFzaCA9IGF3YWl0IHNoYTI1NkhleChuZXdQYXNzd29yZCkKICAgIGF3YWl0IHNhdmVBY2NvdW50cyhhY2NvdW50cykKICAgIHJldHVybiB0cnVlCiAgfSwKCiAgLyoqIENyZWF0aW5nIGEgbmV3IHJlY292ZXJ5IGNvZGUgY2FuY2VscyB0aGUgb2xkIG9uZS4gUmV0dXJucyB0aGUgY29kZSB0byBzaG93IG9uY2UuICovCiAgYXN5bmMgbmV3UmVjb3ZlcnlDb2RlKGFjY291bnRJZDogc3RyaW5nKTogUHJvbWlzZTxzdHJpbmc+IHsKICAgIGNvbnN0IGFjY291bnRzID0gYXdhaXQgbG9hZEFjY291bnRzKCkKICAgIGNvbnN0IGFjY291bnQgPSBhY2NvdW50cy5maW5kKChhKSA9PiBhLmlkID09PSBhY2NvdW50SWQpCiAgICBpZiAoIWFjY291bnQpIHRocm93IG5ldyBFcnJvcignbm90LWZvdW5kJykKICAgIGNvbnN0IGNvZGUgPSBnZW5lcmF0ZVJlY292ZXJ5Q29kZSgpCiAgICBhY2NvdW50LnJlY292ZXJ5SGFzaCA9IGF3YWl0IHNoYTI1NkhleChjb2RlKQogICAgYWNjb3VudC5yZWNvdmVyeUNyZWF0ZWRBdCA9IG5vd0lTTygpCiAgICBhd2FpdCBzYXZlQWNjb3VudHMoYWNjb3VudHMpCiAgICByZXR1cm4gY29kZQogIH0sCgogIC8qKiBSZXN0b3JlIHRoZSBwcmV2aW91cyBzZXNzaW9uIG9uIGxvYWQgKGd1ZXN0IHNlc3Npb24gYWxzbyByZXN0b3JlZCwgZW1wdHkgYnkgZGVzaWduKS4gKi8KICBhc3luYyByZXN0b3JlKCk6IFByb21pc2U8U2Vzc2lvbj4gewogICAgY29uc3QgcyA9IHJlYWRTZXNzaW9uKCkKICAgIGlmIChzKSB7CiAgICAgIGF3YWl0IHN0b3JlLmluaXQocy5hY2NvdW50SWQpCiAgICAgIHJldHVybiBzCiAgICB9CiAgICByZXR1cm4gdGhpcy5sb2dpbkd1ZXN0KCkKICB9LAp9Cg==
+// Local auth. Free accounts (email + password); the first account created
+// is the admin. When Supabase is configured the AI agent's adapter
+// (src/data/supabase.ts) can take over — until then everything is local:
+// passwords are stored as SHA-256 hashes, never plaintext, never in a file.
+// Guest mode starts EMPTY — no seeded/demo data, ever (real bug fix).
+
+import { kv } from '../data/idb.ts'
+import { GUEST_ID, store } from '../data/store.ts'
+import type { Account } from '../data/types.ts'
+import { nowISO, uid } from '../data/types.ts'
+
+const ACCOUNTS_KEY = 'accounts'
+const SESSION_KEY = 'cvedr:session'
+
+export interface Session {
+  accountId: string
+  email: string | null
+  isAdmin: boolean
+  guest: boolean
+}
+
+async function sha256Hex(text: string): Promise<string> {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text))
+  return Array.from(new Uint8Array(buf))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('')
+}
+
+async function loadAccounts(): Promise<Account[]> {
+  return (await kv.get<Account[]>(ACCOUNTS_KEY)) ?? []
+}
+
+async function saveAccounts(accounts: Account[]): Promise<void> {
+  await kv.set(ACCOUNTS_KEY, accounts)
+}
+
+function readSession(): Session | null {
+  try {
+    const raw = localStorage.getItem(SESSION_KEY)
+    return raw ? (JSON.parse(raw) as Session) : null
+  } catch {
+    return null
+  }
+}
+
+function writeSession(s: Session | null): void {
+  try {
+    if (s) localStorage.setItem(SESSION_KEY, JSON.stringify(s))
+    else localStorage.removeItem(SESSION_KEY)
+  } catch {
+    // ignore
+  }
+}
+
+export function currentSession(): Session | null {
+  return readSession()
+}
+
+/** Recovery code: 8 characters, shown ONCE at signup. Only its hash is stored. */
+export function generateRecoveryCode(): string {
+  const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789' // no 0/O/1/I — phone-friendly
+  const arr = new Uint8Array(8)
+  crypto.getRandomValues(arr)
+  return Array.from(arr, (b) => chars[b % chars.length]).join('')
+}
+
+export const auth = {
+  async signup(email: string, password: string): Promise<{ account: Account; recoveryCode: string }> {
+    const cleanEmail = email.trim().toLowerCase()
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail)) throw new Error('invalid-email')
+    if (password.length < 8) throw new Error('weak-password')
+    const accounts = await loadAccounts()
+    if (accounts.some((a) => a.email === cleanEmail)) throw new Error('email-exists')
+    const recoveryCode = generateRecoveryCode()
+    const account: Account = {
+      id: uid(),
+      email: cleanEmail,
+      passwordHash: await sha256Hex(password),
+      isAdmin: accounts.length === 0, // first account = admin
+      createdAt: nowISO(),
+      recoveryHash: await sha256Hex(recoveryCode),
+      recoveryCreatedAt: nowISO(),
+    }
+    accounts.push(account)
+    await saveAccounts(accounts)
+    writeSession({ accountId: account.id, email: account.email, isAdmin: account.isAdmin, guest: false })
+    await store.init(account.id)
+    return { account, recoveryCode }
+  },
+
+  async login(email: string, password: string): Promise<Account> {
+    const cleanEmail = email.trim().toLowerCase()
+    const accounts = await loadAccounts()
+    const account = accounts.find((a) => a.email === cleanEmail)
+    if (!account) throw new Error('invalid-credentials')
+    if ((await sha256Hex(password)) !== account.passwordHash) throw new Error('invalid-credentials')
+    writeSession({ accountId: account.id, email: account.email, isAdmin: account.isAdmin, guest: false })
+    await store.init(account.id)
+    return account
+  },
+
+  /** Guest mode: starts EMPTY, local-only, wiped on logout/exit and after 24h. */
+  async loginGuest(): Promise<Session> {
+    await store.wipeGuestIfExpired()
+    const session: Session = { accountId: GUEST_ID, email: null, isAdmin: false, guest: true }
+    writeSession(session)
+    await store.init(GUEST_ID)
+    return session
+  },
+
+  async logout(): Promise<void> {
+    const s = readSession()
+    if (s?.guest) {
+      await store.wipeAccount(GUEST_ID) // guest data wiped on exit
+    }
+    writeSession(null)
+    await store.init(GUEST_ID)
+  },
+
+  /** Verify the recovery code → the caller may then reset the password. */
+  async verifyRecoveryCode(email: string, code: string): Promise<boolean> {
+    const cleanEmail = email.trim().toLowerCase()
+    const accounts = await loadAccounts()
+    const account = accounts.find((a) => a.email === cleanEmail)
+    if (!account || !account.recoveryHash) return false
+    const clean = code.trim().toUpperCase().replace(/[\s-]/g, '')
+    return (await sha256Hex(clean)) === account.recoveryHash
+  },
+
+  async resetPasswordWithCode(email: string, code: string, newPassword: string): Promise<boolean> {
+    if (newPassword.length < 8) throw new Error('weak-password')
+    const ok = await this.verifyRecoveryCode(email, code)
+    if (!ok) return false
+    const cleanEmail = email.trim().toLowerCase()
+    const accounts = await loadAccounts()
+    const account = accounts.find((a) => a.email === cleanEmail)
+    if (!account) return false
+    account.passwordHash = await sha256Hex(newPassword)
+    await saveAccounts(accounts)
+    return true
+  },
+
+  /** Creating a new recovery code cancels the old one. Returns the code to show once. */
+  async newRecoveryCode(accountId: string): Promise<string> {
+    const accounts = await loadAccounts()
+    const account = accounts.find((a) => a.id === accountId)
+    if (!account) throw new Error('not-found')
+    const code = generateRecoveryCode()
+    account.recoveryHash = await sha256Hex(code)
+    account.recoveryCreatedAt = nowISO()
+    await saveAccounts(accounts)
+    return code
+  },
+
+  /** Restore the previous session on load (guest session also restored, empty by design). */
+  async restore(): Promise<Session> {
+    const s = readSession()
+    if (s) {
+      await store.init(s.accountId)
+      return s
+    }
+    return this.loginGuest()
+  },
+}

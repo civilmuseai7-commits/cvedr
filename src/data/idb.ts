@@ -1,1 +1,110 @@
-Ly8gVGlueSBJbmRleGVkREIgcHJvbWlzZSB3cmFwcGVyIHdpdGggYSBsb2NhbFN0b3JhZ2UgZmFsbGJhY2suCi8vIFRoZSBhcHAgd29ya3MgZnVsbHkgb2ZmbGluZTsgSW5kZXhlZERCIGlzIHByZWZlcnJlZCwgbG9jYWxTdG9yYWdlIGlzIHRoZQovLyBzYWZldHkgbmV0IChlLmcuIHByaXZhdGUgYnJvd3Npbmcgd2hlcmUgSURCIGlzIHVuYXZhaWxhYmxlKS4KCmNvbnN0IERCX05BTUUgPSAnY3ZlZHInCmNvbnN0IFNUT1JFX05BTUUgPSAna3YnCmNvbnN0IExTX1BSRUZJWCA9ICdjdmVkcjprdjonCgpsZXQgaWRiU3VwcG9ydGVkOiBib29sZWFuIHwgbnVsbCA9IG51bGwKCmZ1bmN0aW9uIGlkYkF2YWlsYWJsZSgpOiBib29sZWFuIHsKICBpZiAoaWRiU3VwcG9ydGVkICE9PSBudWxsKSByZXR1cm4gaWRiU3VwcG9ydGVkCiAgdHJ5IHsKICAgIGlkYlN1cHBvcnRlZCA9IHR5cGVvZiBpbmRleGVkREIgIT09ICd1bmRlZmluZWQnCiAgfSBjYXRjaCB7CiAgICBpZGJTdXBwb3J0ZWQgPSBmYWxzZQogIH0KICByZXR1cm4gaWRiU3VwcG9ydGVkCn0KCmZ1bmN0aW9uIG9wZW5EYigpOiBQcm9taXNlPElEQkRhdGFiYXNlPiB7CiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgIGNvbnN0IHJlcSA9IGluZGV4ZWREQi5vcGVuKERCX05BTUUsIDEpCiAgICByZXEub251cGdyYWRlbmVlZGVkID0gKCkgPT4gewogICAgICBpZiAoIXJlcS5yZXN1bHQub2JqZWN0U3RvcmVOYW1lcy5jb250YWlucyhTVE9SRV9OQU1FKSkgewogICAgICAgIHJlcS5yZXN1bHQuY3JlYXRlT2JqZWN0U3RvcmUoU1RPUkVfTkFNRSkKICAgICAgfQogICAgfQogICAgcmVxLm9uc3VjY2VzcyA9ICgpID0+IHJlc29sdmUocmVxLnJlc3VsdCkKICAgIHJlcS5vbmVycm9yID0gKCkgPT4gcmVqZWN0KHJlcS5lcnJvciA/PyBuZXcgRXJyb3IoJ0luZGV4ZWREQiBvcGVuIGZhaWxlZCcpKQogIH0pCn0KCmFzeW5jIGZ1bmN0aW9uIGlkYkdldChrZXk6IHN0cmluZyk6IFByb21pc2U8dW5rbm93bj4gewogIGNvbnN0IGRiID0gYXdhaXQgb3BlbkRiKCkKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgY29uc3QgdHggPSBkYi50cmFuc2FjdGlvbihTVE9SRV9OQU1FLCAncmVhZG9ubHknKQogICAgY29uc3QgcmVxID0gdHgub2JqZWN0U3RvcmUoU1RPUkVfTkFNRSkuZ2V0KGtleSkKICAgIHJlcS5vbnN1Y2Nlc3MgPSAoKSA9PiByZXNvbHZlKHJlcS5yZXN1bHQgPz8gbnVsbCkKICAgIHJlcS5vbmVycm9yID0gKCkgPT4gcmVqZWN0KHJlcS5lcnJvciA/PyBuZXcgRXJyb3IoJ0luZGV4ZWREQiByZWFkIGZhaWxlZCcpKQogICAgdHgub25jb21wbGV0ZSA9ICgpID0+IGRiLmNsb3NlKCkKICB9KQp9Cgphc3luYyBmdW5jdGlvbiBpZGJTZXQoa2V5OiBzdHJpbmcsIHZhbHVlOiB1bmtub3duKTogUHJvbWlzZTx2b2lkPiB7CiAgY29uc3QgZGIgPSBhd2FpdCBvcGVuRGIoKQogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICBjb25zdCB0eCA9IGRiLnRyYW5zYWN0aW9uKFNUT1JFX05BTUUsICdyZWFkd3JpdGUnKQogICAgdHgub2JqZWN0U3RvcmUoU1RPUkVfTkFNRSkucHV0KHZhbHVlLCBrZXkpCiAgICB0eC5vbmNvbXBsZXRlID0gKCkgPT4geyBkYi5jbG9zZSgpOyByZXNvbHZlKCkgfQogICAgdHgub25lcnJvciA9ICgpID0+IHJlamVjdCh0eC5lcnJvciA/PyBuZXcgRXJyb3IoJ0luZGV4ZWREQiB3cml0ZSBmYWlsZWQnKSkKICB9KQp9Cgphc3luYyBmdW5jdGlvbiBpZGJEZWwoa2V5OiBzdHJpbmcpOiBQcm9taXNlPHZvaWQ+IHsKICBjb25zdCBkYiA9IGF3YWl0IG9wZW5EYigpCiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgIGNvbnN0IHR4ID0gZGIudHJhbnNhY3Rpb24oU1RPUkVfTkFNRSwgJ3JlYWR3cml0ZScpCiAgICB0eC5vYmplY3RTdG9yZShTVE9SRV9OQU1FKS5kZWxldGUoa2V5KQogICAgdHgub25jb21wbGV0ZSA9ICgpID0+IHsgZGIuY2xvc2UoKTsgcmVzb2x2ZSgpIH0KICAgIHR4Lm9uZXJyb3IgPSAoKSA9PiByZWplY3QodHguZXJyb3IgPz8gbmV3IEVycm9yKCdJbmRleGVkREIgZGVsZXRlIGZhaWxlZCcpKQogIH0pCn0KCmV4cG9ydCBjb25zdCBrdiA9IHsKICBhc3luYyBnZXQ8VD4oa2V5OiBzdHJpbmcpOiBQcm9taXNlPFQgfCBudWxsPiB7CiAgICBpZiAoaWRiQXZhaWxhYmxlKCkpIHsKICAgICAgdHJ5IHsKICAgICAgICByZXR1cm4gKGF3YWl0IGlkYkdldChrZXkpKSBhcyBUIHwgbnVsbAogICAgICB9IGNhdGNoIHsKICAgICAgICBpZGJTdXBwb3J0ZWQgPSBmYWxzZSAvLyBmYWxsIHRocm91Z2ggdG8gbG9jYWxTdG9yYWdlCiAgICAgIH0KICAgIH0KICAgIHRyeSB7CiAgICAgIGNvbnN0IHJhdyA9IGxvY2FsU3RvcmFnZS5nZXRJdGVtKExTX1BSRUZJWCArIGtleSkKICAgICAgcmV0dXJuIHJhdyA9PSBudWxsID8gbnVsbCA6IChKU09OLnBhcnNlKHJhdykgYXMgVCkKICAgIH0gY2F0Y2ggewogICAgICByZXR1cm4gbnVsbAogICAgfQogIH0sCiAgYXN5bmMgc2V0KGtleTogc3RyaW5nLCB2YWx1ZTogdW5rbm93bik6IFByb21pc2U8dm9pZD4gewogICAgaWYgKGlkYkF2YWlsYWJsZSgpKSB7CiAgICAgIHRyeSB7CiAgICAgICAgYXdhaXQgaWRiU2V0KGtleSwgdmFsdWUpCiAgICAgICAgcmV0dXJuCiAgICAgIH0gY2F0Y2ggewogICAgICAgIGlkYlN1cHBvcnRlZCA9IGZhbHNlCiAgICAgIH0KICAgIH0KICAgIHRyeSB7CiAgICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKExTX1BSRUZJWCArIGtleSwgSlNPTi5zdHJpbmdpZnkodmFsdWUpKQogICAgfSBjYXRjaCB7CiAgICAgIC8vIFN0b3JhZ2UgZnVsbCAvIHVuYXZhaWxhYmxlOiBkYXRhIHN0YXlzIGluIG1lbW9yeSBmb3IgdGhpcyBzZXNzaW9uLgogICAgfQogIH0sCiAgYXN5bmMgZGVsKGtleTogc3RyaW5nKTogUHJvbWlzZTx2b2lkPiB7CiAgICBpZiAoaWRiQXZhaWxhYmxlKCkpIHsKICAgICAgdHJ5IHsKICAgICAgICBhd2FpdCBpZGJEZWwoa2V5KQogICAgICB9IGNhdGNoIHsKICAgICAgICBpZGJTdXBwb3J0ZWQgPSBmYWxzZQogICAgICB9CiAgICB9CiAgICB0cnkgewogICAgICBsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbShMU19QUkVGSVggKyBrZXkpCiAgICB9IGNhdGNoIHsKICAgICAgLy8gaWdub3JlCiAgICB9CiAgfSwKfQo=
+// Tiny IndexedDB promise wrapper with a localStorage fallback.
+// The app works fully offline; IndexedDB is preferred, localStorage is the
+// safety net (e.g. private browsing where IDB is unavailable).
+
+const DB_NAME = 'cvedr'
+const STORE_NAME = 'kv'
+const LS_PREFIX = 'cvedr:kv:'
+
+let idbSupported: boolean | null = null
+
+function idbAvailable(): boolean {
+  if (idbSupported !== null) return idbSupported
+  try {
+    idbSupported = typeof indexedDB !== 'undefined'
+  } catch {
+    idbSupported = false
+  }
+  return idbSupported
+}
+
+function openDb(): Promise<IDBDatabase> {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open(DB_NAME, 1)
+    req.onupgradeneeded = () => {
+      if (!req.result.objectStoreNames.contains(STORE_NAME)) {
+        req.result.createObjectStore(STORE_NAME)
+      }
+    }
+    req.onsuccess = () => resolve(req.result)
+    req.onerror = () => reject(req.error ?? new Error('IndexedDB open failed'))
+  })
+}
+
+async function idbGet(key: string): Promise<unknown> {
+  const db = await openDb()
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(STORE_NAME, 'readonly')
+    const req = tx.objectStore(STORE_NAME).get(key)
+    req.onsuccess = () => resolve(req.result ?? null)
+    req.onerror = () => reject(req.error ?? new Error('IndexedDB read failed'))
+    tx.oncomplete = () => db.close()
+  })
+}
+
+async function idbSet(key: string, value: unknown): Promise<void> {
+  const db = await openDb()
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(STORE_NAME, 'readwrite')
+    tx.objectStore(STORE_NAME).put(value, key)
+    tx.oncomplete = () => { db.close(); resolve() }
+    tx.onerror = () => reject(tx.error ?? new Error('IndexedDB write failed'))
+  })
+}
+
+async function idbDel(key: string): Promise<void> {
+  const db = await openDb()
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(STORE_NAME, 'readwrite')
+    tx.objectStore(STORE_NAME).delete(key)
+    tx.oncomplete = () => { db.close(); resolve() }
+    tx.onerror = () => reject(tx.error ?? new Error('IndexedDB delete failed'))
+  })
+}
+
+export const kv = {
+  async get<T>(key: string): Promise<T | null> {
+    if (idbAvailable()) {
+      try {
+        return (await idbGet(key)) as T | null
+      } catch {
+        idbSupported = false // fall through to localStorage
+      }
+    }
+    try {
+      const raw = localStorage.getItem(LS_PREFIX + key)
+      return raw == null ? null : (JSON.parse(raw) as T)
+    } catch {
+      return null
+    }
+  },
+  async set(key: string, value: unknown): Promise<void> {
+    if (idbAvailable()) {
+      try {
+        await idbSet(key, value)
+        return
+      } catch {
+        idbSupported = false
+      }
+    }
+    try {
+      localStorage.setItem(LS_PREFIX + key, JSON.stringify(value))
+    } catch {
+      // Storage full / unavailable: data stays in memory for this session.
+    }
+  },
+  async del(key: string): Promise<void> {
+    if (idbAvailable()) {
+      try {
+        await idbDel(key)
+      } catch {
+        idbSupported = false
+      }
+    }
+    try {
+      localStorage.removeItem(LS_PREFIX + key)
+    } catch {
+      // ignore
+    }
+  },
+}

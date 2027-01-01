@@ -1,1 +1,168 @@
-Ly8gQ1ZFRFIgY2FsY3VsYXRvcnMg4oCUIHNoYXJlZCB0eXBlcyArIHB1cmUgbWF0aCBoZWxwZXJzLgovLyBTZWxmLWNvbnRhaW5lZDogbm8gaW1wb3J0cyBmcm9tIHNyYy9kYXRhLyogb3Igc3JjL2F1dGgvKi4KCmV4cG9ydCB0eXBlIExhbmcgPSAnYXInIHwgJ2VuJyB8ICdlcycgfCAnZnInIHwgJ2hpJwoKZXhwb3J0IGludGVyZmFjZSBXb3JrUm93IHsKICBhY3Rpdml0eTogc3RyaW5nCiAgcXR5OiBudW1iZXIKICB1bml0OiBzdHJpbmcKICBub3Rlczogc3RyaW5nCn0KCmV4cG9ydCBpbnRlcmZhY2UgTW9kdWxlUHJvcHMgewogIGxhbmc/OiBzdHJpbmcKICBndWVzdD86IGJvb2xlYW4KICBvbkF0dGFjaFRvUmVwb3J0PzogKHJvdzogV29ya1JvdykgPT4gdm9pZAogIHByb2plY3Q/OiB7IG5hbWU/OiBzdHJpbmc7IGN1cnJlbmN5Pzogc3RyaW5nOyBjb3VudHJ5Pzogc3RyaW5nIH0gfCBudWxsCn0KCmV4cG9ydCB0eXBlIFZhbHMgPSBSZWNvcmQ8c3RyaW5nLCBudW1iZXIgfCBzdHJpbmc+CgpleHBvcnQgaW50ZXJmYWNlIFJlc3VsdExpbmUgewogIGxhYmVsS2V5OiBzdHJpbmcKICB2YWx1ZTogbnVtYmVyCiAgdW5pdDogc3RyaW5nCiAgZGVjaW1hbHM/OiBudW1iZXIKICAvKiogVGV4dCByZXN1bHQgKGUuZy4gU1BUIGNsYXNzaWZpY2F0aW9uKSBpbnN0ZWFkIG9mIGEgbnVtYmVyLiAqLwogIHRleHRLZXk/OiBzdHJpbmcKfQoKZXhwb3J0IGludGVyZmFjZSBVbml0T3B0aW9uIHsKICB2YWx1ZTogc3RyaW5nCiAgZmFjdG9yOiBudW1iZXIgLy8gbXVsdGlwbHkgdGhlIGVudGVyZWQgdmFsdWUgdG8gZ2V0IHRoZSBiYXNlIHVuaXQKfQoKZXhwb3J0IGludGVyZmFjZSBTZWxlY3RPcHRpb24gewogIHZhbHVlOiBzdHJpbmcKICBsYWJlbEtleTogc3RyaW5nCn0KCmV4cG9ydCBpbnRlcmZhY2UgRmllbGREZWYgewogIGtleTogc3RyaW5nCiAgbGFiZWxLZXk6IHN0cmluZwogIHR5cGU6ICdudW1iZXInIHwgJ3NlbGVjdCcKICBkZWY6IG51bWJlciB8IHN0cmluZwogIG1pbj86IG51bWJlcgogIHN0ZXA/OiBudW1iZXIKICB1bml0Pzogc3RyaW5nCiAgdW5pdE9wdGlvbnM/OiBVbml0T3B0aW9uW10KICBvcHRpb25zPzogU2VsZWN0T3B0aW9uW10KfQoKZXhwb3J0IGludGVyZmFjZSBDYWxjRGVmIHsKICBpZDogc3RyaW5nCiAgY2F0OgogICAgfCAnY29uY3JldGUnCiAgICB8ICdyZWJhcicKICAgIHwgJ21hc29ucnknCiAgICB8ICdmaW5pc2hpbmcnCiAgICB8ICdzb2lsJwogICAgfCAnd2F0ZXInCiAgICB8ICdtZXAnCiAgICB8ICdsYW5kJwogICAgfCAnbW9uZXknCiAgICB8ICdwcm9qZWN0JwogIC8qKiBmYWxzZSA9IGZvcm11bGEgbm90IHlldCByZXZpZXdlZDogc2hvdyBhbiBob25lc3QgInBlbmRpbmcgcmV2aWV3IiBzdGF0ZSwgbm8gbnVtYmVycy4gKi8KICByZXZpZXdlZDogYm9vbGVhbgogIGNvZGVSZWZzOiBzdHJpbmdbXQogIC8qKiBJbmRleCBvZiB0aGUgcHJpbWFyeSByZXN1bHQgbGluZSAodXNlZCBmb3IgYXR0YWNoLXRvLXJlcG9ydCBxdHkpLiAqLwogIHByaW1hcnlJbmRleD86IG51bWJlcgogIC8qKiBVbml0IG9mIHRoZSBwcmltYXJ5IHJlc3VsdCwgZm9yIHRoZSBtYXJrZXQtcHJpY2UgY29zdCBsaW5lLiAqLwogIHByaWNlTGFiZWxLZXk/OiBzdHJpbmcKICAvKiogQ29zdCBiYXNpczogJ3ByaW1hcnknIChkZWZhdWx0KSBvciBhIG5hbWVkIGlucHV0IGZpZWxkIChlLmcuIGZsb29yIGFyZWEpLiAqLwogIGNvc3RGcm9tPzogJ3ByaW1hcnknIHwgJ2ZpZWxkJwogIGNvc3RGaWVsZD86IHN0cmluZwogIGZpZWxkczogRmllbGREZWZbXQogIGNvbXB1dGU6ICh2OiBWYWxzKSA9PiBSZXN1bHRMaW5lW10KICAvKiogQ3VzdG9tIHJlbmRlcmVyIGlkICgncm9sbHVwJyB8ICdzaG9lbGFjZScpIOKAlCBoYW5kbGVkIGJ5IGluZGV4LnRzeC4gKi8KICBjdXN0b20/OiAncm9sbHVwJyB8ICdzaG9lbGFjZScKfQoKZXhwb3J0IGNvbnN0IG51bSA9ICh2OiBWYWxzLCBrZXk6IHN0cmluZywgZmFsbGJhY2sgPSAwKTogbnVtYmVyID0+IHsKICBjb25zdCB4ID0gdltrZXldCiAgcmV0dXJuIHR5cGVvZiB4ID09PSAnbnVtYmVyJyAmJiBOdW1iZXIuaXNGaW5pdGUoeCkgPyB4IDogZmFsbGJhY2sKfQoKZXhwb3J0IGNvbnN0IHN0ciA9ICh2OiBWYWxzLCBrZXk6IHN0cmluZywgZmFsbGJhY2sgPSAnJyk6IHN0cmluZyA9PiB7CiAgY29uc3QgeCA9IHZba2V5XQogIHJldHVybiB0eXBlb2YgeCA9PT0gJ3N0cmluZycgPyB4IDogZmFsbGJhY2sKfQoKLyoqIFJlYmFyIHdlaWdodCBrZy9tIChFUyAyNjIgLyBGb3J0IFN0ZWVsIEVneXB0IHRhYmxlOyBkwrIvMTYyIGZhbGxiYWNrKS4gKi8KZXhwb3J0IGNvbnN0IFJFQkFSX0tHX1BFUl9NOiBSZWNvcmQ8c3RyaW5nLCBudW1iZXI+ID0gewogICc2JzogMC4yMjIsCiAgJzgnOiAwLjM5NSwKICAnMTAnOiAwLjYxNywKICAnMTInOiAwLjg4OCwKICAnMTQnOiAxLjIxLAogICcxNic6IDEuNTgsCiAgJzE4JzogMi4wLAogICcyMCc6IDIuNDcsCiAgJzIyJzogMi45OCwKICAnMjUnOiAzLjg1LAogICcyOCc6IDQuODMsCiAgJzMyJzogNi4zMSwKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlYmFyS2dQZXJNKGRpYU1tOiBudW1iZXIpOiBudW1iZXIgewogIGNvbnN0IHQgPSBSRUJBUl9LR19QRVJfTVtTdHJpbmcoZGlhTW0pXQogIGlmICh0KSByZXR1cm4gdAogIHJldHVybiAoZGlhTW0gKiBkaWFNbSkgLyAxNjIKfQoKLyoqIENlbWVudCBrZyBwZXIgbcKzIG9mIGNvbmNyZXRlIGJ5IGNsYXNzIChzaXRlIG1peCBndWlkZSwgRUNQIDIwMyAvIEVOIDIwNikuICovCmV4cG9ydCBjb25zdCBDRU1FTlRfS0dfUEVSX00zOiBSZWNvcmQ8c3RyaW5nLCBudW1iZXI+ID0gewogICdDMjAvMjUnOiAzMDAsCiAgJ0MyNS8zMCc6IDM1MCwKICAnQzMwLzM3JzogMzgwLAogICdDMzUvNDUnOiA0MjAsCn0KCi8qKiBTUFQgTiBjbGFzc2lmaWNhdGlvbiAoVGVyemFnaGkgJiBQZWNrIHRhYmxlczsgY29ycmVsYXRpb25zLCBub3QgbWVhc3VyZW1lbnRzKS4gKi8KZXhwb3J0IGZ1bmN0aW9uIHNwdERlc2NyaXB0aW9uKG46IG51bWJlciwgc29pbDogJ3NhbmQnIHwgJ2NsYXknKTogc3RyaW5nIHsKICBpZiAoc29pbCA9PT0gJ3NhbmQnKSB7CiAgICBpZiAobiA8PSA0KSByZXR1cm4gJ3NwdF9zYW5kX3ZlcnlMb29zZScKICAgIGlmIChuIDw9IDEwKSByZXR1cm4gJ3NwdF9zYW5kX2xvb3NlJwogICAgaWYgKG4gPD0gMzApIHJldHVybiAnc3B0X3NhbmRfbWVkaXVtJwogICAgaWYgKG4gPD0gNTApIHJldHVybiAnc3B0X3NhbmRfZGVuc2UnCiAgICByZXR1cm4gJ3NwdF9zYW5kX3ZlcnlEZW5zZScKICB9CiAgaWYgKG4gPD0gMikgcmV0dXJuICdzcHRfY2xheV92ZXJ5U29mdCcKICBpZiAobiA8PSA0KSByZXR1cm4gJ3NwdF9jbGF5X3NvZnQnCiAgaWYgKG4gPD0gOCkgcmV0dXJuICdzcHRfY2xheV9tZWRpdW0nCiAgaWYgKG4gPD0gMTUpIHJldHVybiAnc3B0X2NsYXlfc3RpZmYnCiAgaWYgKG4gPD0gMzApIHJldHVybiAnc3B0X2NsYXlfdmVyeVN0aWZmJwogIHJldHVybiAnc3B0X2NsYXlfaGFyZCcKfQoKZXhwb3J0IGZ1bmN0aW9uIGZtdChuOiBudW1iZXIsIGRlY2ltYWxzID0gMik6IHN0cmluZyB7CiAgaWYgKCFOdW1iZXIuaXNGaW5pdGUobikpIHJldHVybiAn4oCUJwogIGNvbnN0IHIgPSBNYXRoLmFicyhuKSA8IDEwMDAgPyBuIDogTWF0aC5yb3VuZChuICogMTAwKSAvIDEwMAogIHJldHVybiByLnRvTG9jYWxlU3RyaW5nKCdlbi1VUycsIHsKICAgIG1pbmltdW1GcmFjdGlvbkRpZ2l0czogMCwKICAgIG1heGltdW1GcmFjdGlvbkRpZ2l0czogZGVjaW1hbHMsCiAgfSkKfQoKLyoqIFNob2VsYWNlIGZvcm11bGE6IHBvbHlnb24gYXJlYSBmcm9tIFgvWSBwb2ludHMuICovCmV4cG9ydCBmdW5jdGlvbiBzaG9lbGFjZUFyZWEocG9pbnRzOiB7IHg6IG51bWJlcjsgeTogbnVtYmVyIH1bXSk6IG51bWJlciB7CiAgaWYgKHBvaW50cy5sZW5ndGggPCAzKSByZXR1cm4gMAogIGxldCBzID0gMAogIGZvciAobGV0IGkgPSAwOyBpIDwgcG9pbnRzLmxlbmd0aDsgaSsrKSB7CiAgICBjb25zdCBhID0gcG9pbnRzW2ldCiAgICBjb25zdCBiID0gcG9pbnRzWyhpICsgMSkgJSBwb2ludHMubGVuZ3RoXQogICAgcyArPSBhLnggKiBiLnkgLSBiLnggKiBhLnkKICB9CiAgcmV0dXJuIE1hdGguYWJzKHMpIC8gMgp9CgovKiogUmVnaW9uYWwgbGFuZCB1bml0czogdmFsdWUgaW4gbcKyLiAqLwpleHBvcnQgY29uc3QgTEFORF9VTklUUzogeyBrZXk6IHN0cmluZzsgbTI6IG51bWJlciB9W10gPSBbCiAgeyBrZXk6ICdtMicsIG0yOiAxIH0sCiAgeyBrZXk6ICdoZWN0YXJlJywgbTI6IDEwMDAwIH0sCiAgeyBrZXk6ICdmZWRkYW4nLCBtMjogNDIwMCB9LAogIHsga2V5OiAncWlyYXQnLCBtMjogMTc1IH0sCiAgeyBrZXk6ICdzYWhtJywgbTI6IDE3NSAvIDI0IH0sCiAgeyBrZXk6ICdkb251bScsIG0yOiAxMDAwIH0sCl0K
+// CVEDR calculators — shared types + pure math helpers.
+// Self-contained: no imports from src/data/* or src/auth/*.
+
+export type Lang = 'ar' | 'en' | 'es' | 'fr' | 'hi'
+
+export interface WorkRow {
+  activity: string
+  qty: number
+  unit: string
+  notes: string
+}
+
+export interface ModuleProps {
+  lang?: string
+  guest?: boolean
+  onAttachToReport?: (row: WorkRow) => void
+  project?: { name?: string; currency?: string; country?: string } | null
+}
+
+export type Vals = Record<string, number | string>
+
+export interface ResultLine {
+  labelKey: string
+  value: number
+  unit: string
+  decimals?: number
+  /** Text result (e.g. SPT classification) instead of a number. */
+  textKey?: string
+}
+
+export interface UnitOption {
+  value: string
+  factor: number // multiply the entered value to get the base unit
+}
+
+export interface SelectOption {
+  value: string
+  labelKey: string
+}
+
+export interface FieldDef {
+  key: string
+  labelKey: string
+  type: 'number' | 'select'
+  def: number | string
+  min?: number
+  step?: number
+  unit?: string
+  unitOptions?: UnitOption[]
+  options?: SelectOption[]
+}
+
+export interface CalcDef {
+  id: string
+  cat:
+    | 'concrete'
+    | 'rebar'
+    | 'masonry'
+    | 'finishing'
+    | 'soil'
+    | 'water'
+    | 'mep'
+    | 'land'
+    | 'money'
+    | 'project'
+  /** false = formula not yet reviewed: show an honest "pending review" state, no numbers. */
+  reviewed: boolean
+  codeRefs: string[]
+  /** Index of the primary result line (used for attach-to-report qty). */
+  primaryIndex?: number
+  /** Unit of the primary result, for the market-price cost line. */
+  priceLabelKey?: string
+  /** Cost basis: 'primary' (default) or a named input field (e.g. floor area). */
+  costFrom?: 'primary' | 'field'
+  costField?: string
+  fields: FieldDef[]
+  compute: (v: Vals) => ResultLine[]
+  /** Custom renderer id ('rollup' | 'shoelace') — handled by index.tsx. */
+  custom?: 'rollup' | 'shoelace'
+}
+
+export const num = (v: Vals, key: string, fallback = 0): number => {
+  const x = v[key]
+  return typeof x === 'number' && Number.isFinite(x) ? x : fallback
+}
+
+export const str = (v: Vals, key: string, fallback = ''): string => {
+  const x = v[key]
+  return typeof x === 'string' ? x : fallback
+}
+
+/** Rebar weight kg/m (ES 262 / Fort Steel Egypt table; d²/162 fallback). */
+export const REBAR_KG_PER_M: Record<string, number> = {
+  '6': 0.222,
+  '8': 0.395,
+  '10': 0.617,
+  '12': 0.888,
+  '14': 1.21,
+  '16': 1.58,
+  '18': 2.0,
+  '20': 2.47,
+  '22': 2.98,
+  '25': 3.85,
+  '28': 4.83,
+  '32': 6.31,
+}
+
+export function rebarKgPerM(diaMm: number): number {
+  const t = REBAR_KG_PER_M[String(diaMm)]
+  if (t) return t
+  return (diaMm * diaMm) / 162
+}
+
+/** Cement kg per m³ of concrete by class (site mix guide, ECP 203 / EN 206). */
+export const CEMENT_KG_PER_M3: Record<string, number> = {
+  'C20/25': 300,
+  'C25/30': 350,
+  'C30/37': 380,
+  'C35/45': 420,
+}
+
+/** SPT N classification (Terzaghi & Peck tables; correlations, not measurements). */
+export function sptDescription(n: number, soil: 'sand' | 'clay'): string {
+  if (soil === 'sand') {
+    if (n <= 4) return 'spt_sand_veryLoose'
+    if (n <= 10) return 'spt_sand_loose'
+    if (n <= 30) return 'spt_sand_medium'
+    if (n <= 50) return 'spt_sand_dense'
+    return 'spt_sand_veryDense'
+  }
+  if (n <= 2) return 'spt_clay_verySoft'
+  if (n <= 4) return 'spt_clay_soft'
+  if (n <= 8) return 'spt_clay_medium'
+  if (n <= 15) return 'spt_clay_stiff'
+  if (n <= 30) return 'spt_clay_veryStiff'
+  return 'spt_clay_hard'
+}
+
+export function fmt(n: number, decimals = 2): string {
+  if (!Number.isFinite(n)) return '—'
+  const r = Math.abs(n) < 1000 ? n : Math.round(n * 100) / 100
+  return r.toLocaleString('en-US', {
+    minimumFractionDigits: 0,
+    maximumFractionDigits: decimals,
+  })
+}
+
+/** Shoelace formula: polygon area from X/Y points. */
+export function shoelaceArea(points: { x: number; y: number }[]): number {
+  if (points.length < 3) return 0
+  let s = 0
+  for (let i = 0; i < points.length; i++) {
+    const a = points[i]
+    const b = points[(i + 1) % points.length]
+    s += a.x * b.y - b.x * a.y
+  }
+  return Math.abs(s) / 2
+}
+
+/** Regional land units: value in m². */
+export const LAND_UNITS: { key: string; m2: number }[] = [
+  { key: 'm2', m2: 1 },
+  { key: 'hectare', m2: 10000 },
+  { key: 'feddan', m2: 4200 },
+  { key: 'qirat', m2: 175 },
+  { key: 'sahm', m2: 175 / 24 },
+  { key: 'donum', m2: 1000 },
+]

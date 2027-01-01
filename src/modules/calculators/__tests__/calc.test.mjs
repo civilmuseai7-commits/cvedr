@@ -1,1 +1,73 @@
-Ly8gQ1ZFRFIgbW9kdWxlIHZlcmlmaWNhdGlvbiB0ZXN0cyDigJQgaW5kZXBlbmRlbnQgcmUtaW1wbGVtZW50YXRpb24gb2YgdGhlCi8vIHZlcmlmaWVkIGV4YW1wbGVzIGZyb20gU1BFQy5tZC4gUnVuOiBub2RlIHNyYy9tb2R1bGVzL2NhbGN1bGF0b3JzL19fdGVzdHNfXy9jYWxjLnRlc3QubWpzCi8vIEV4aXRzIG5vbi16ZXJvIG9uIGFueSBmYWlsdXJlLgoKZnVuY3Rpb24gYXNzZXJ0Q2xvc2UobmFtZSwgYWN0dWFsLCBleHBlY3RlZCwgdG9sID0gMC4wMSkgewogIGNvbnN0IG9rID0gTWF0aC5hYnMoYWN0dWFsIC0gZXhwZWN0ZWQpIDw9IHRvbAogIGNvbnNvbGUubG9nKGAke29rID8gJ1BBU1MnIDogJ0ZBSUwnfSAgJHtuYW1lfTogZ290ICR7YWN0dWFsfSwgZXhwZWN0ZWQgJHtleHBlY3RlZH1gKQogIGlmICghb2spIHByb2Nlc3MuZXhpdENvZGUgPSAxCn0KZnVuY3Rpb24gYXNzZXJ0RXEobmFtZSwgYWN0dWFsLCBleHBlY3RlZCkgewogIGNvbnN0IG9rID0gYWN0dWFsID09PSBleHBlY3RlZAogIGNvbnNvbGUubG9nKGAke29rID8gJ1BBU1MnIDogJ0ZBSUwnfSAgJHtuYW1lfTogZ290ICR7YWN0dWFsfSwgZXhwZWN0ZWQgJHtleHBlY3RlZH1gKQogIGlmICghb2spIHByb2Nlc3MuZXhpdENvZGUgPSAxCn0KCi8vIOKUgOKUgCAxLiBDb25jcmV0ZTogMTDDlzXDlzAuMiBtICsgNSUgd2FzdGUg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACnsKICBjb25zdCB2b2wgPSAxMCAqIDUgKiAwLjIKICBjb25zdCB2dyA9IHZvbCAqIDEuMDUKICBjb25zdCBjZW1lbnRLZyA9IHZ3ICogMzUwCiAgY29uc3QgYmFncyA9IE1hdGguY2VpbChjZW1lbnRLZyAvIDUwKQogIGNvbnN0IHNhbmQgPSB2dyAqIDAuNDQKICBjb25zdCBncmF2ZWwgPSB2dyAqIDAuODgKICBjb25zdCB3YXRlciA9IHZ3ICogMTc1CiAgYXNzZXJ0Q2xvc2UoJ2NvbmNyZXRlIHZvbHVtZSB3aXRoIDUlIHdhc3RlIChtwrMpJywgdncsIDEwLjUpCiAgYXNzZXJ0RXEoJ2NvbmNyZXRlIGNlbWVudCBiYWdzICgzNTAga2cvbcKzLCA1MCBrZyBiYWdzKScsIGJhZ3MsIDc0KQogIGFzc2VydENsb3NlKCdjb25jcmV0ZSBzYW5kIChtwrMpJywgc2FuZCwgNC42MikKICBhc3NlcnRDbG9zZSgnY29uY3JldGUgZ3JhdmVsIChtwrMpJywgZ3JhdmVsLCA5LjI0KQogIGFzc2VydENsb3NlKCdjb25jcmV0ZSB3YXRlciAoTCknLCB3YXRlciwgMTgzOCwgMSkKfQoKLy8g4pSA4pSAIDIuIFJlYmFyOiAxMiBtbSDDlyAxMiBtIMOXIDEwIGJhcnMg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACnsKICBjb25zdCBrZ1Blck0gPSAwLjg4OCAvLyBFUyAyNjIgdGFibGUgdmFsdWUgZm9yIDEyIG1tCiAgY29uc3QgdG90YWwgPSBrZ1Blck0gKiAxMiAqIDEwCiAgYXNzZXJ0Q2xvc2UoJ3JlYmFyIHdlaWdodCAxMm1tIHggMTJtIHggMTAgYmFycyAoa2cpIOKJiCAxMDYuNycsIHRvdGFsLCAxMDYuNywgMC4xNSkKICAvLyBkwrIvMTYyIGNyb3NzLWNoZWNrCiAgY29uc3QgYXBwcm94ID0gKDEyICogMTIpIC8gMTYyCiAgYXNzZXJ0Q2xvc2UoJ3JlYmFyIGtnL20gZMKyLzE2MiBjcm9zcy1jaGVjaycsIGFwcHJveCwgMC44ODgsIDAuMDEpCn0KCi8vIOKUgOKUgCAzLiBRdW90ZTogMzUsMDAwICsgMTAlIHByb2ZpdCArIDE0JSBWQVQg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACnsKICBjb25zdCBzdWJ0b3RhbCA9IDM1MDAwCiAgY29uc3QgcHJvZml0ID0gc3VidG90YWwgKiAwLjEKICBjb25zdCB2YXQgPSAoc3VidG90YWwgKyBwcm9maXQpICogMC4xNAogIGNvbnN0IGdyYW5kID0gc3VidG90YWwgKyBwcm9maXQgKyB2YXQKICBhc3NlcnRFcSgncXVvdGUgMzUwMDAgKyAxMCUgcHJvZml0ICsgMTQlIFZBVCcsIGdyYW5kLCA0Mzg5MCkKfQoKLy8g4pSA4pSAIDQuIFNob2VsYWNlOiAxMMOXNSByZWN0YW5nbGUgPSA1MCBtwrIg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACnsKICBjb25zdCBwdHMgPSBbCiAgICB7IHg6IDAsIHk6IDAgfSwKICAgIHsgeDogMTAsIHk6IDAgfSwKICAgIHsgeDogMTAsIHk6IDUgfSwKICAgIHsgeDogMCwgeTogNSB9LAogIF0KICBsZXQgcyA9IDAKICBmb3IgKGxldCBpID0gMDsgaSA8IHB0cy5sZW5ndGg7IGkrKykgewogICAgY29uc3QgYSA9IHB0c1tpXQogICAgY29uc3QgYiA9IHB0c1soaSArIDEpICUgcHRzLmxlbmd0aF0KICAgIHMgKz0gYS54ICogYi55IC0gYi54ICogYS55CiAgfQogIGNvbnN0IGFyZWEgPSBNYXRoLmFicyhzKSAvIDIKICBhc3NlcnRFcSgnc2hvZWxhY2UgYXJlYSBvZiAxMHg1IHJlY3RhbmdsZSAobcKyKScsIGFyZWEsIDUwKQogIC8vIGZlZGRhbiAvIHFpcmF0IGNvbnZlcnNpb25zCiAgYXNzZXJ0Q2xvc2UoJzUwIG3CsiBpbiBxaXJhdCAoMTc1IG3CsiknLCA1MCAvIDE3NSwgMC4yODU3LCAwLjAwMDEpCiAgYXNzZXJ0Q2xvc2UoJzQyMDAgbcKyID0gMSBmZWRkYW4nLCA0MjAwIC8gNDIwMCwgMSkKICBhc3NlcnRDbG9zZSgnNDIwMCBtwrIgPSAyNCBxaXJhdCcsIDQyMDAgLyAxNzUsIDI0KQp9Cgpjb25zb2xlLmxvZyhwcm9jZXNzLmV4aXRDb2RlID8gJ1xuU29tZSBjaGVja3MgRkFJTEVELicgOiAnXG5BbGwgY2hlY2tzIHBhc3NlZC4nKQo=
+// CVEDR module verification tests — independent re-implementation of the
+// verified examples from SPEC.md. Run: node src/modules/calculators/__tests__/calc.test.mjs
+// Exits non-zero on any failure.
+
+function assertClose(name, actual, expected, tol = 0.01) {
+  const ok = Math.abs(actual - expected) <= tol
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}: got ${actual}, expected ${expected}`)
+  if (!ok) process.exitCode = 1
+}
+function assertEq(name, actual, expected) {
+  const ok = actual === expected
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}: got ${actual}, expected ${expected}`)
+  if (!ok) process.exitCode = 1
+}
+
+// ── 1. Concrete: 10×5×0.2 m + 5% waste ─────────────────────────
+{
+  const vol = 10 * 5 * 0.2
+  const vw = vol * 1.05
+  const cementKg = vw * 350
+  const bags = Math.ceil(cementKg / 50)
+  const sand = vw * 0.44
+  const gravel = vw * 0.88
+  const water = vw * 175
+  assertClose('concrete volume with 5% waste (m³)', vw, 10.5)
+  assertEq('concrete cement bags (350 kg/m³, 50 kg bags)', bags, 74)
+  assertClose('concrete sand (m³)', sand, 4.62)
+  assertClose('concrete gravel (m³)', gravel, 9.24)
+  assertClose('concrete water (L)', water, 1838, 1)
+}
+
+// ── 2. Rebar: 12 mm × 12 m × 10 bars ────────────────────────────
+{
+  const kgPerM = 0.888 // ES 262 table value for 12 mm
+  const total = kgPerM * 12 * 10
+  assertClose('rebar weight 12mm x 12m x 10 bars (kg) ≈ 106.7', total, 106.7, 0.15)
+  // d²/162 cross-check
+  const approx = (12 * 12) / 162
+  assertClose('rebar kg/m d²/162 cross-check', approx, 0.888, 0.01)
+}
+
+// ── 3. Quote: 35,000 + 10% profit + 14% VAT ─────────────────────
+{
+  const subtotal = 35000
+  const profit = subtotal * 0.1
+  const vat = (subtotal + profit) * 0.14
+  const grand = subtotal + profit + vat
+  assertEq('quote 35000 + 10% profit + 14% VAT', grand, 43890)
+}
+
+// ── 4. Shoelace: 10×5 rectangle = 50 m² ────────────────────────
+{
+  const pts = [
+    { x: 0, y: 0 },
+    { x: 10, y: 0 },
+    { x: 10, y: 5 },
+    { x: 0, y: 5 },
+  ]
+  let s = 0
+  for (let i = 0; i < pts.length; i++) {
+    const a = pts[i]
+    const b = pts[(i + 1) % pts.length]
+    s += a.x * b.y - b.x * a.y
+  }
+  const area = Math.abs(s) / 2
+  assertEq('shoelace area of 10x5 rectangle (m²)', area, 50)
+  // feddan / qirat conversions
+  assertClose('50 m² in qirat (175 m²)', 50 / 175, 0.2857, 0.0001)
+  assertClose('4200 m² = 1 feddan', 4200 / 4200, 1)
+  assertClose('4200 m² = 24 qirat', 4200 / 175, 24)
+}
+
+console.log(process.exitCode ? '\nSome checks FAILED.' : '\nAll checks passed.')

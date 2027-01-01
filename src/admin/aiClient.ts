@@ -1,1 +1,232 @@
-Ly8gQ1ZFRFIg4oCUIGNsaWVudC1zaWRlIEFJIG9yY2hlc3RyYXRpb24gKGFkbWluLW9ubHkpLgovLwovLyBEaXJlY3QgbW9kZSAoZGVmYXVsdCk6IGNhbGxzIHRoZSBDbG91ZGZsYXJlIFdvcmtlciBzdGVwIGJ5IHN0ZXAKLy8gICB3cml0ZSAoR2VtaW5pKSDihpIgcmV2aWV3IChHcm9xKSDihpIgY29ycmVjdCAoR2VtaW5pKSwKLy8gc2F2aW5nIHByb2dyZXNzIGFmdGVyIGVhY2ggc3RlcCB2aWEgb25Qcm9ncmVzcywgd2FpdGluZyAxODBzIHBlciBzdGVwLAovLyB3aXRoIE9ORSBhdXRvbWF0aWMgcmV0cnkgb24gdGltZW91dCwgcmVzdW1pbmcgZnJvbSB0aGUgZmFpbGVkIHN0ZXAKLy8gd2l0aG91dCByZS1jYWxsaW5nIHN1Y2Nlc3NmdWwgc3RlcHMuIFBhc3MgYHJlc3VtZWAgd2l0aCBhIHNhdmVkIGRyYWZ0IC8KLy8gcmV2aWV3IHRvIGNvbnRpbnVlIGEgY2hhaW4gdGhhdCBzdG9wcGVkIG1pZC13YXkuCi8vIG44biBtb2RlIChmYWxsYmFjayk6IFBPU1RzIHRoZSByZXBvcnQgb25jZSB0byB0aGUgbjhuIHdlYmhvb2sgVVJMCi8vICh3ZWJob29rIHBhdGggY3ZlZHItYXBpLTlmM2s3ZDIpLiBuOG4gdHJpYWwgZW5kcyB+MjAyNy0wMS0xNC4KLy8gTm8gQVBJIGtleXMgbGl2ZSBoZXJlIOKAlCB0aGUgV29ya2VyIGhvbGRzIHRoZW0gYXMgc2VjcmV0cy4KCmV4cG9ydCB0eXBlIEFpU2VuZE1vZGUgPSAnZGlyZWN0JyB8ICduOG4nCgpleHBvcnQgaW50ZXJmYWNlIEFpQ29ubmVjdGlvblNldHRpbmdzIHsKICAvKiogJ2RpcmVjdCcgPSBDbG91ZGZsYXJlIFdvcmtlciwgJ244bicgPSBuOG4gd2ViaG9vayBmYWxsYmFjay4gKi8KICBhaVNlbmRNb2RlOiBBaVNlbmRNb2RlCiAgLyoqIFdvcmtlciBiYXNlIFVSTCwgZS5nLiBodHRwczovL2N2ZWRyLWFpLjxzdWJkb21haW4+LndvcmtlcnMuZGV2ICovCiAgd29ya2VyVXJsOiBzdHJpbmcKICAvKiogbjhuIHdlYmhvb2sgVVJMLCBlLmcuIGh0dHBzOi8vY3ZlZHIuYXBwLm44bi5jbG91ZC93ZWJob29rL2N2ZWRyLWFwaS05ZjNrN2QyICovCiAgbjhuV2ViaG9va1VybDogc3RyaW5nCn0KCmV4cG9ydCB0eXBlIEFpU3RlcE5hbWUgPSAnd3JpdGUnIHwgJ3JldmlldycgfCAnY29ycmVjdCcKCmV4cG9ydCBpbnRlcmZhY2UgQWlTdGVwUHJvZ3Jlc3MgewogIHN0ZXA6IEFpU3RlcE5hbWUKICBzdGF0dXM6ICdzdGFydGVkJyB8ICdkb25lJyB8ICdmYWlsZWQnCiAgLyoqIFRleHQgcHJvZHVjZWQgYnkgdGhpcyBzdGVwIChkcmFmdCAvIHJldmlldyAvIGNvcnJlY3RlZCByZXBvcnQpLiAqLwogIHRleHQ/OiBzdHJpbmcKICByZWFzb24/OiBzdHJpbmcKICBkdXJhdGlvbk1zOiBudW1iZXIKICBhdHRlbXB0czogbnVtYmVyCn0KCmV4cG9ydCBpbnRlcmZhY2UgQWlSZXN1bWVTdGF0ZSB7CiAgZHJhZnQ/OiBzdHJpbmcKICByZXZpZXc/OiBzdHJpbmcKfQoKZXhwb3J0IHR5cGUgQWlSZXN1bHQgPQogIHwgewogICAgICBvazogdHJ1ZQogICAgICAvKiogRmluYWwgY29ycmVjdGVkIHJlcG9ydCB0ZXh0IChkaXJlY3QgbW9kZSkgb3IgdGhlIG44biByZXNwb25zZSB0ZXh0LiAqLwogICAgICB0ZXh0OiBzdHJpbmcKICAgICAgdmlhOiBBaVNlbmRNb2RlCiAgICAgIGRyYWZ0OiBzdHJpbmcKICAgICAgcmV2aWV3OiBzdHJpbmcKICAgICAgZHVyYXRpb25NczogbnVtYmVyCiAgICB9CiAgfCB7CiAgICAgIG9rOiBmYWxzZQogICAgICBzdGVwOiBBaVN0ZXBOYW1lIHwgJ244bicKICAgICAgcmVhc29uOiBzdHJpbmcKICAgICAgZHVyYXRpb25NczogbnVtYmVyCiAgICAgIGF0dGVtcHRzOiBudW1iZXIKICAgIH0KCmV4cG9ydCBjb25zdCBBSV9TVEVQX1RJTUVPVVRfTVMgPSAxODBfMDAwCgpmdW5jdGlvbiB3b3JrZXJFbmRwb2ludChzZXR0aW5nczogQWlDb25uZWN0aW9uU2V0dGluZ3MpOiBzdHJpbmcgewogIHJldHVybiBzZXR0aW5ncy53b3JrZXJVcmwucmVwbGFjZSgvXC8rJC8sICcnKSArICcvYXBpL2FpLXJlcG9ydCcKfQoKaW50ZXJmYWNlIFdvcmtlclJlcGx5IHsKICBvaz86IGJvb2xlYW4KICB0ZXh0Pzogc3RyaW5nCiAgZXJyb3I/OiBzdHJpbmcKICByZWFzb24/OiBzdHJpbmcKfQoKYXN5bmMgZnVuY3Rpb24gcG9zdEpzb25XaXRoVGltZW91dCgKICB1cmw6IHN0cmluZywKICBib2R5OiB1bmtub3duLAogIHRpbWVvdXRNczogbnVtYmVyLAopOiBQcm9taXNlPHsgc3RhdHVzOiBudW1iZXI7IGpzb246IFdvcmtlclJlcGx5IHwgbnVsbDsgdGV4dDogc3RyaW5nIH0+IHsKICBjb25zdCBjb250cm9sbGVyID0gbmV3IEFib3J0Q29udHJvbGxlcigpCiAgY29uc3QgdGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IGNvbnRyb2xsZXIuYWJvcnQoKSwgdGltZW91dE1zKQogIHRyeSB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaCh1cmwsIHsKICAgICAgbWV0aG9kOiAnUE9TVCcsCiAgICAgIGhlYWRlcnM6IHsgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeShib2R5KSwKICAgIH0pCiAgICBjb25zdCB0ZXh0ID0gYXdhaXQgcmVzLnRleHQoKQogICAgbGV0IHBhcnNlZDogV29ya2VyUmVwbHkgfCBudWxsID0gbnVsbAogICAgdHJ5IHsKICAgICAgcGFyc2VkID0gSlNPTi5wYXJzZSh0ZXh0KSBhcyBXb3JrZXJSZXBseQogICAgfSBjYXRjaCB7CiAgICAgIHBhcnNlZCA9IG51bGwKICAgIH0KICAgIHJldHVybiB7IHN0YXR1czogcmVzLnN0YXR1cywganNvbjogcGFyc2VkLCB0ZXh0IH0KICB9IGZpbmFsbHkgewogICAgY2xlYXJUaW1lb3V0KHRpbWVyKQogIH0KfQoKZnVuY3Rpb24gaXNUaW1lb3V0RXJyb3IoZXJyOiB1bmtub3duKTogYm9vbGVhbiB7CiAgY29uc3QgbmFtZSA9IChlcnIgYXMgeyBuYW1lPzogc3RyaW5nIH0pPy5uYW1lCiAgcmV0dXJuIG5hbWUgPT09ICdBYm9ydEVycm9yJyB8fCBuYW1lID09PSAnVGltZW91dEVycm9yJwp9Cgphc3luYyBmdW5jdGlvbiBjYWxsV29ya2VyU3RlcCgKICBzZXR0aW5nczogQWlDb25uZWN0aW9uU2V0dGluZ3MsCiAgc3RlcDogQWlTdGVwTmFtZSwKICBwYXlsb2FkOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiwKICBvblByb2dyZXNzOiAocDogQWlTdGVwUHJvZ3Jlc3MpID0+IHZvaWQsCik6IFByb21pc2U8eyB0ZXh0OiBzdHJpbmc7IGR1cmF0aW9uTXM6IG51bWJlcjsgYXR0ZW1wdHM6IG51bWJlciB9IHwgeyBlcnJvcjogc3RyaW5nOyBkdXJhdGlvbk1zOiBudW1iZXI7IGF0dGVtcHRzOiBudW1iZXIgfT4gewogIGNvbnN0IHN0YXJ0ZWQgPSBEYXRlLm5vdygpCiAgbGV0IGF0dGVtcHRzID0gMAogIGxldCBsYXN0UmVhc29uID0gJ2ZldGNoX2ZhaWxlZCcKICB3aGlsZSAoYXR0ZW1wdHMgPCAyKSB7CiAgICBhdHRlbXB0cyArPSAxCiAgICBpZiAoYXR0ZW1wdHMgPT09IDEpIHsKICAgICAgb25Qcm9ncmVzcyh7IHN0ZXAsIHN0YXR1czogJ3N0YXJ0ZWQnLCBkdXJhdGlvbk1zOiAwLCBhdHRlbXB0cyB9KQogICAgfQogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzID0gYXdhaXQgcG9zdEpzb25XaXRoVGltZW91dCh3b3JrZXJFbmRwb2ludChzZXR0aW5ncyksIHsgc3RlcCwgLi4ucGF5bG9hZCB9LCBBSV9TVEVQX1RJTUVPVVRfTVMpCiAgICAgIGNvbnN0IGR1cmF0aW9uTXMgPSBEYXRlLm5vdygpIC0gc3RhcnRlZAogICAgICBpZiAocmVzLnN0YXR1cyA9PT0gMjAwICYmIHJlcy5qc29uPy5vayAmJiB0eXBlb2YgcmVzLmpzb24udGV4dCA9PT0gJ3N0cmluZycpIHsKICAgICAgICBvblByb2dyZXNzKHsgc3RlcCwgc3RhdHVzOiAnZG9uZScsIHRleHQ6IHJlcy5qc29uLnRleHQsIGR1cmF0aW9uTXMsIGF0dGVtcHRzIH0pCiAgICAgICAgcmV0dXJuIHsgdGV4dDogcmVzLmpzb24udGV4dCwgZHVyYXRpb25NcywgYXR0ZW1wdHMgfQogICAgICB9CiAgICAgIGxhc3RSZWFzb24gPSByZXMuanNvbj8uZXJyb3IKICAgICAgICA/IGAke3Jlcy5qc29uLmVycm9yfSR7cmVzLmpzb24ucmVhc29uID8gYDoke3Jlcy5qc29uLnJlYXNvbn1gIDogJyd9YAogICAgICAgIDogYGh0dHBfJHtyZXMuc3RhdHVzfWAKICAgICAgLy8gT25seSBhIHRpbWVvdXQgaXMgcmV0cmllZDsgYSA0MDAvNTAzLzUwMiBmcm9tIHRoZSBXb3JrZXIgaXMgZmluYWwuCiAgICAgIG9uUHJvZ3Jlc3MoeyBzdGVwLCBzdGF0dXM6ICdmYWlsZWQnLCByZWFzb246IGxhc3RSZWFzb24sIGR1cmF0aW9uTXMsIGF0dGVtcHRzIH0pCiAgICAgIHJldHVybiB7IGVycm9yOiBsYXN0UmVhc29uLCBkdXJhdGlvbk1zLCBhdHRlbXB0cyB9CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgY29uc3QgZHVyYXRpb25NcyA9IERhdGUubm93KCkgLSBzdGFydGVkCiAgICAgIGlmIChpc1RpbWVvdXRFcnJvcihlcnIpKSB7CiAgICAgICAgbGFzdFJlYXNvbiA9ICd0aW1lb3V0X2FmdGVyXzE4MHMnCiAgICAgICAgaWYgKGF0dGVtcHRzIDwgMikgewogICAgICAgICAgLy8gT25lIGF1dG9tYXRpYyByZXRyeSBvbiB0aW1lb3V0LCBzYW1lIHN0ZXAuCiAgICAgICAgICBjb250aW51ZQogICAgICAgIH0KICAgICAgICBvblByb2dyZXNzKHsgc3RlcCwgc3RhdHVzOiAnZmFpbGVkJywgcmVhc29uOiBsYXN0UmVhc29uLCBkdXJhdGlvbk1zLCBhdHRlbXB0cyB9KQogICAgICAgIHJldHVybiB7IGVycm9yOiBsYXN0UmVhc29uLCBkdXJhdGlvbk1zLCBhdHRlbXB0cyB9CiAgICAgIH0KICAgICAgbGFzdFJlYXNvbiA9ICdmZXRjaF9mYWlsZWQnCiAgICAgIG9uUHJvZ3Jlc3MoeyBzdGVwLCBzdGF0dXM6ICdmYWlsZWQnLCByZWFzb246IGxhc3RSZWFzb24sIGR1cmF0aW9uTXMsIGF0dGVtcHRzIH0pCiAgICAgIHJldHVybiB7IGVycm9yOiBsYXN0UmVhc29uLCBkdXJhdGlvbk1zLCBhdHRlbXB0cyB9CiAgICB9CiAgfQogIHJldHVybiB7IGVycm9yOiBsYXN0UmVhc29uLCBkdXJhdGlvbk1zOiBEYXRlLm5vdygpIC0gc3RhcnRlZCwgYXR0ZW1wdHMgfQp9Cgphc3luYyBmdW5jdGlvbiBzZW5kVmlhTjhuKAogIHJlcG9ydDogUmVjb3JkPHN0cmluZywgdW5rbm93bj4sCiAgc2V0dGluZ3M6IEFpQ29ubmVjdGlvblNldHRpbmdzLAopOiBQcm9taXNlPEFpUmVzdWx0PiB7CiAgY29uc3Qgc3RhcnRlZCA9IERhdGUubm93KCkKICBpZiAoIXNldHRpbmdzLm44bldlYmhvb2tVcmwpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgc3RlcDogJ244bicsIHJlYXNvbjogJ244bl93ZWJob29rX3VybF9taXNzaW5nJywgZHVyYXRpb25NczogMCwgYXR0ZW1wdHM6IDAgfQogIH0KICBsZXQgYXR0ZW1wdHMgPSAwCiAgbGV0IGxhc3RSZWFzb24gPSAnZmV0Y2hfZmFpbGVkJwogIHdoaWxlIChhdHRlbXB0cyA8IDIpIHsKICAgIGF0dGVtcHRzICs9IDEKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IHBvc3RKc29uV2l0aFRpbWVvdXQoc2V0dGluZ3MubjhuV2ViaG9va1VybCwgcmVwb3J0LCBBSV9TVEVQX1RJTUVPVVRfTVMpCiAgICAgIGNvbnN0IGR1cmF0aW9uTXMgPSBEYXRlLm5vdygpIC0gc3RhcnRlZAogICAgICBpZiAocmVzLnN0YXR1cyA+PSAyMDAgJiYgcmVzLnN0YXR1cyA8IDMwMCkgewogICAgICAgIHJldHVybiB7IG9rOiB0cnVlLCB0ZXh0OiByZXMudGV4dCwgdmlhOiAnbjhuJywgZHJhZnQ6ICcnLCByZXZpZXc6ICcnLCBkdXJhdGlvbk1zIH0KICAgICAgfQogICAgICBsYXN0UmVhc29uID0gYGh0dHBfJHtyZXMuc3RhdHVzfWAKICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBzdGVwOiAnbjhuJywgcmVhc29uOiBsYXN0UmVhc29uLCBkdXJhdGlvbk1zLCBhdHRlbXB0cyB9CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgY29uc3QgZHVyYXRpb25NcyA9IERhdGUubm93KCkgLSBzdGFydGVkCiAgICAgIGlmIChpc1RpbWVvdXRFcnJvcihlcnIpICYmIGF0dGVtcHRzIDwgMikgewogICAgICAgIGxhc3RSZWFzb24gPSAndGltZW91dF9hZnRlcl8xODBzJwogICAgICAgIGNvbnRpbnVlCiAgICAgIH0KICAgICAgbGFzdFJlYXNvbiA9IGlzVGltZW91dEVycm9yKGVycikgPyAndGltZW91dF9hZnRlcl8xODBzJyA6ICdmZXRjaF9mYWlsZWQnCiAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgc3RlcDogJ244bicsIHJlYXNvbjogbGFzdFJlYXNvbiwgZHVyYXRpb25NcywgYXR0ZW1wdHMgfQogICAgfQogIH0KICByZXR1cm4geyBvazogZmFsc2UsIHN0ZXA6ICduOG4nLCByZWFzb246IGxhc3RSZWFzb24sIGR1cmF0aW9uTXM6IERhdGUubm93KCkgLSBzdGFydGVkLCBhdHRlbXB0cyB9Cn0KCi8qKgogKiBTZW5kIGEgZGFpbHkgcmVwb3J0IHRocm91Z2ggdGhlIEFJIGNoYWluLgogKiBAcGFyYW0gcmVwb3J0IHN0cnVjdHVyZWQgcmVwb3J0IGRhdGEgKHNhbWUga2V5cyB0aGUgbjhuIHdvcmtmbG93IGV4cGVjdHMpCiAqIEBwYXJhbSBzZXR0aW5ncyBjb25uZWN0aW9uIHNldHRpbmdzIChtb2RlICsgVVJMcykKICogQHBhcmFtIG9uUHJvZ3Jlc3MgY2FsbGVkIGFmdGVyIGV2ZXJ5IHN0ZXAgc28gdGhlIGNhbGxlciBjYW4gc2F2ZSBwcm9ncmVzcwogKiBAcGFyYW0gcmVzdW1lIHByZXZpb3VzbHkgc2F2ZWQgZHJhZnQvcmV2aWV3IHRvIHJlc3VtZSBmcm9tIHRoZSBmYWlsZWQgc3RlcAogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHNlbmRSZXBvcnRUb0FJKAogIHJlcG9ydDogUmVjb3JkPHN0cmluZywgdW5rbm93bj4sCiAgc2V0dGluZ3M6IEFpQ29ubmVjdGlvblNldHRpbmdzLAogIG9uUHJvZ3Jlc3M6IChwOiBBaVN0ZXBQcm9ncmVzcykgPT4gdm9pZCwKICByZXN1bWU/OiBBaVJlc3VtZVN0YXRlLAopOiBQcm9taXNlPEFpUmVzdWx0PiB7CiAgY29uc3Qgc3RhcnRlZCA9IERhdGUubm93KCkKCiAgaWYgKHNldHRpbmdzLmFpU2VuZE1vZGUgPT09ICduOG4nKSB7CiAgICByZXR1cm4gc2VuZFZpYU44bihyZXBvcnQsIHNldHRpbmdzKQogIH0KCiAgaWYgKCFzZXR0aW5ncy53b3JrZXJVcmwpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgc3RlcDogJ3dyaXRlJywgcmVhc29uOiAnd29ya2VyX3VybF9taXNzaW5nJywgZHVyYXRpb25NczogMCwgYXR0ZW1wdHM6IDAgfQogIH0KCiAgLy8gU3RlcCAxIOKAlCBHZW1pbmkgd3JpdGVzIHRoZSBkcmFmdCAoc2tpcCBpZiByZXN1bWluZyB3aXRoIGEgc2F2ZWQgZHJhZnQpLgogIGxldCBkcmFmdCA9IHJlc3VtZT8uZHJhZnQgPz8gJycKICBpZiAoIWRyYWZ0KSB7CiAgICBjb25zdCB3cm90ZSA9IGF3YWl0IGNhbGxXb3JrZXJTdGVwKHNldHRpbmdzLCAnd3JpdGUnLCB7IHJlcG9ydCwgbGFuZzogKHJlcG9ydC5sYW5nIGFzIHN0cmluZykgfHwgJ2FyJyB9LCBvblByb2dyZXNzKQogICAgaWYgKCdlcnJvcicgaW4gd3JvdGUpIHsKICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBzdGVwOiAnd3JpdGUnLCByZWFzb246IHdyb3RlLmVycm9yLCBkdXJhdGlvbk1zOiBEYXRlLm5vdygpIC0gc3RhcnRlZCwgYXR0ZW1wdHM6IHdyb3RlLmF0dGVtcHRzIH0KICAgIH0KICAgIGRyYWZ0ID0gd3JvdGUudGV4dAogIH0KCiAgLy8gU3RlcCAyIOKAlCBHcm9xIHJldmlld3MgdGhlIGRyYWZ0IChza2lwIGlmIHJlc3VtaW5nIHdpdGggYSBzYXZlZCByZXZpZXcpLgogIGxldCByZXZpZXcgPSByZXN1bWU/LnJldmlldyA/PyAnJwogIGlmICghcmV2aWV3KSB7CiAgICBjb25zdCByZXZpZXdlZCA9IGF3YWl0IGNhbGxXb3JrZXJTdGVwKHNldHRpbmdzLCAncmV2aWV3JywgeyBkcmFmdCB9LCBvblByb2dyZXNzKQogICAgaWYgKCdlcnJvcicgaW4gcmV2aWV3ZWQpIHsKICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBzdGVwOiAncmV2aWV3JywgcmVhc29uOiByZXZpZXdlZC5lcnJvciwgZHVyYXRpb25NczogRGF0ZS5ub3coKSAtIHN0YXJ0ZWQsIGF0dGVtcHRzOiByZXZpZXdlZC5hdHRlbXB0cyB9CiAgICB9CiAgICByZXZpZXcgPSByZXZpZXdlZC50ZXh0CiAgfQoKICAvLyBTdGVwIDMg4oCUIEdlbWluaSBjb3JyZWN0cyB0aGUgZHJhZnQgdXNpbmcgdGhlIHJldmlldy4KICBjb25zdCBjb3JyZWN0ZWQgPSBhd2FpdCBjYWxsV29ya2VyU3RlcChzZXR0aW5ncywgJ2NvcnJlY3QnLCB7IGRyYWZ0LCByZXZpZXcgfSwgb25Qcm9ncmVzcykKICBpZiAoJ2Vycm9yJyBpbiBjb3JyZWN0ZWQpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgc3RlcDogJ2NvcnJlY3QnLCByZWFzb246IGNvcnJlY3RlZC5lcnJvciwgZHVyYXRpb25NczogRGF0ZS5ub3coKSAtIHN0YXJ0ZWQsIGF0dGVtcHRzOiBjb3JyZWN0ZWQuYXR0ZW1wdHMgfQogIH0KCiAgcmV0dXJuIHsgb2s6IHRydWUsIHRleHQ6IGNvcnJlY3RlZC50ZXh0LCB2aWE6ICdkaXJlY3QnLCBkcmFmdCwgcmV2aWV3LCBkdXJhdGlvbk1zOiBEYXRlLm5vdygpIC0gc3RhcnRlZCB9Cn0K
+// CVEDR — client-side AI orchestration (admin-only).
+//
+// Direct mode (default): calls the Cloudflare Worker step by step
+//   write (Gemini) → review (Groq) → correct (Gemini),
+// saving progress after each step via onProgress, waiting 180s per step,
+// with ONE automatic retry on timeout, resuming from the failed step
+// without re-calling successful steps. Pass `resume` with a saved draft /
+// review to continue a chain that stopped mid-way.
+// n8n mode (fallback): POSTs the report once to the n8n webhook URL
+// (webhook path cvedr-api-9f3k7d2). n8n trial ends ~2027-01-14.
+// No API keys live here — the Worker holds them as secrets.
+
+export type AiSendMode = 'direct' | 'n8n'
+
+export interface AiConnectionSettings {
+  /** 'direct' = Cloudflare Worker, 'n8n' = n8n webhook fallback. */
+  aiSendMode: AiSendMode
+  /** Worker base URL, e.g. https://cvedr-ai.<subdomain>.workers.dev */
+  workerUrl: string
+  /** n8n webhook URL, e.g. https://cvedr.app.n8n.cloud/webhook/cvedr-api-9f3k7d2 */
+  n8nWebhookUrl: string
+}
+
+export type AiStepName = 'write' | 'review' | 'correct'
+
+export interface AiStepProgress {
+  step: AiStepName
+  status: 'started' | 'done' | 'failed'
+  /** Text produced by this step (draft / review / corrected report). */
+  text?: string
+  reason?: string
+  durationMs: number
+  attempts: number
+}
+
+export interface AiResumeState {
+  draft?: string
+  review?: string
+}
+
+export type AiResult =
+  | {
+      ok: true
+      /** Final corrected report text (direct mode) or the n8n response text. */
+      text: string
+      via: AiSendMode
+      draft: string
+      review: string
+      durationMs: number
+    }
+  | {
+      ok: false
+      step: AiStepName | 'n8n'
+      reason: string
+      durationMs: number
+      attempts: number
+    }
+
+export const AI_STEP_TIMEOUT_MS = 180_000
+
+function workerEndpoint(settings: AiConnectionSettings): string {
+  return settings.workerUrl.replace(/\/+$/, '') + '/api/ai-report'
+}
+
+interface WorkerReply {
+  ok?: boolean
+  text?: string
+  error?: string
+  reason?: string
+}
+
+async function postJsonWithTimeout(
+  url: string,
+  body: unknown,
+  timeoutMs: number,
+): Promise<{ status: number; json: WorkerReply | null; text: string }> {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(body),
+    })
+    const text = await res.text()
+    let parsed: WorkerReply | null = null
+    try {
+      parsed = JSON.parse(text) as WorkerReply
+    } catch {
+      parsed = null
+    }
+    return { status: res.status, json: parsed, text }
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+function isTimeoutError(err: unknown): boolean {
+  const name = (err as { name?: string })?.name
+  return name === 'AbortError' || name === 'TimeoutError'
+}
+
+async function callWorkerStep(
+  settings: AiConnectionSettings,
+  step: AiStepName,
+  payload: Record<string, unknown>,
+  onProgress: (p: AiStepProgress) => void,
+): Promise<{ text: string; durationMs: number; attempts: number } | { error: string; durationMs: number; attempts: number }> {
+  const started = Date.now()
+  let attempts = 0
+  let lastReason = 'fetch_failed'
+  while (attempts < 2) {
+    attempts += 1
+    if (attempts === 1) {
+      onProgress({ step, status: 'started', durationMs: 0, attempts })
+    }
+    try {
+      const res = await postJsonWithTimeout(workerEndpoint(settings), { step, ...payload }, AI_STEP_TIMEOUT_MS)
+      const durationMs = Date.now() - started
+      if (res.status === 200 && res.json?.ok && typeof res.json.text === 'string') {
+        onProgress({ step, status: 'done', text: res.json.text, durationMs, attempts })
+        return { text: res.json.text, durationMs, attempts }
+      }
+      lastReason = res.json?.error
+        ? `${res.json.error}${res.json.reason ? `:${res.json.reason}` : ''}`
+        : `http_${res.status}`
+      // Only a timeout is retried; a 400/503/502 from the Worker is final.
+      onProgress({ step, status: 'failed', reason: lastReason, durationMs, attempts })
+      return { error: lastReason, durationMs, attempts }
+    } catch (err) {
+      const durationMs = Date.now() - started
+      if (isTimeoutError(err)) {
+        lastReason = 'timeout_after_180s'
+        if (attempts < 2) {
+          // One automatic retry on timeout, same step.
+          continue
+        }
+        onProgress({ step, status: 'failed', reason: lastReason, durationMs, attempts })
+        return { error: lastReason, durationMs, attempts }
+      }
+      lastReason = 'fetch_failed'
+      onProgress({ step, status: 'failed', reason: lastReason, durationMs, attempts })
+      return { error: lastReason, durationMs, attempts }
+    }
+  }
+  return { error: lastReason, durationMs: Date.now() - started, attempts }
+}
+
+async function sendViaN8n(
+  report: Record<string, unknown>,
+  settings: AiConnectionSettings,
+): Promise<AiResult> {
+  const started = Date.now()
+  if (!settings.n8nWebhookUrl) {
+    return { ok: false, step: 'n8n', reason: 'n8n_webhook_url_missing', durationMs: 0, attempts: 0 }
+  }
+  let attempts = 0
+  let lastReason = 'fetch_failed'
+  while (attempts < 2) {
+    attempts += 1
+    try {
+      const res = await postJsonWithTimeout(settings.n8nWebhookUrl, report, AI_STEP_TIMEOUT_MS)
+      const durationMs = Date.now() - started
+      if (res.status >= 200 && res.status < 300) {
+        return { ok: true, text: res.text, via: 'n8n', draft: '', review: '', durationMs }
+      }
+      lastReason = `http_${res.status}`
+      return { ok: false, step: 'n8n', reason: lastReason, durationMs, attempts }
+    } catch (err) {
+      const durationMs = Date.now() - started
+      if (isTimeoutError(err) && attempts < 2) {
+        lastReason = 'timeout_after_180s'
+        continue
+      }
+      lastReason = isTimeoutError(err) ? 'timeout_after_180s' : 'fetch_failed'
+      return { ok: false, step: 'n8n', reason: lastReason, durationMs, attempts }
+    }
+  }
+  return { ok: false, step: 'n8n', reason: lastReason, durationMs: Date.now() - started, attempts }
+}
+
+/**
+ * Send a daily report through the AI chain.
+ * @param report structured report data (same keys the n8n workflow expects)
+ * @param settings connection settings (mode + URLs)
+ * @param onProgress called after every step so the caller can save progress
+ * @param resume previously saved draft/review to resume from the failed step
+ */
+export async function sendReportToAI(
+  report: Record<string, unknown>,
+  settings: AiConnectionSettings,
+  onProgress: (p: AiStepProgress) => void,
+  resume?: AiResumeState,
+): Promise<AiResult> {
+  const started = Date.now()
+
+  if (settings.aiSendMode === 'n8n') {
+    return sendViaN8n(report, settings)
+  }
+
+  if (!settings.workerUrl) {
+    return { ok: false, step: 'write', reason: 'worker_url_missing', durationMs: 0, attempts: 0 }
+  }
+
+  // Step 1 — Gemini writes the draft (skip if resuming with a saved draft).
+  let draft = resume?.draft ?? ''
+  if (!draft) {
+    const wrote = await callWorkerStep(settings, 'write', { report, lang: (report.lang as string) || 'ar' }, onProgress)
+    if ('error' in wrote) {
+      return { ok: false, step: 'write', reason: wrote.error, durationMs: Date.now() - started, attempts: wrote.attempts }
+    }
+    draft = wrote.text
+  }
+
+  // Step 2 — Groq reviews the draft (skip if resuming with a saved review).
+  let review = resume?.review ?? ''
+  if (!review) {
+    const reviewed = await callWorkerStep(settings, 'review', { draft }, onProgress)
+    if ('error' in reviewed) {
+      return { ok: false, step: 'review', reason: reviewed.error, durationMs: Date.now() - started, attempts: reviewed.attempts }
+    }
+    review = reviewed.text
+  }
+
+  // Step 3 — Gemini corrects the draft using the review.
+  const corrected = await callWorkerStep(settings, 'correct', { draft, review }, onProgress)
+  if ('error' in corrected) {
+    return { ok: false, step: 'correct', reason: corrected.error, durationMs: Date.now() - started, attempts: corrected.attempts }
+  }
+
+  return { ok: true, text: corrected.text, via: 'direct', draft, review, durationMs: Date.now() - started }
+}

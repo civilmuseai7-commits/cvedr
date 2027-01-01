@@ -1,1 +1,300 @@
-Ly8gQ1ZFRFIgcXVvdGUgYnVpbGRlciDigJQgaXRlbXMgKyBxdWFudGl0aWVzICsgcHJpY2VzIOKGkiBwcm9mZXNzaW9uYWwgcXVvdGUKLy8gd2l0aCBwcm9maXQgJSArIFZBVCAoRWd5cHQgZGVmYXVsdCAxNCUsIGZyb20gcHJvamVjdCBjb3VudHJ5KSwgV2hhdHNBcHAKLy8gc2hhcmUsIFBERiAocHJpbnQpICsgRXhjZWwgZXhwb3J0IChsaXZlIGZvcm11bGFzKSwgaW1wb3J0IGZyb20gQk9RLAovLyBjcmVhdGUgY2VydGlmaWNhdGUgZnJvbSBxdW90ZS4gU2VsZi1jb250YWluZWQ6IHByb3BzIG9ubHkuCmltcG9ydCB7IHVzZU1lbW8sIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB7IFNUUklOR1MgfSBmcm9tICcuL3N0cmluZ3MudHMnCmltcG9ydCB7IGRvd25sb2FkWGxzeCwgdHlwZSBYbHN4Q2VsbCB9IGZyb20gJy4veGxzeC50cycKCmV4cG9ydCBpbnRlcmZhY2UgUXVvdGVJdGVtIHsKICBpZDogbnVtYmVyCiAgZGVzYzogc3RyaW5nCiAgcXR5OiBudW1iZXIKICB1bml0OiBzdHJpbmcKICB1bml0UHJpY2U6IG51bWJlcgp9CgpleHBvcnQgaW50ZXJmYWNlIFF1b3RlRGF0YSB7CiAgcXVvdGVObzogc3RyaW5nCiAgY2xpZW50OiBzdHJpbmcKICBwcm9qZWN0OiBzdHJpbmcKICBkYXRlOiBzdHJpbmcKICBjdXJyZW5jeTogc3RyaW5nCiAgaXRlbXM6IFF1b3RlSXRlbVtdCiAgcHJvZml0UGN0OiBudW1iZXIKICB2YXRQY3Q6IG51bWJlcgogIG5vdGVzOiBzdHJpbmcKICB2YWxpZGl0eURheXM6IG51bWJlcgp9CgpleHBvcnQgaW50ZXJmYWNlIFF1b3Rlc1Byb3BzIHsKICBsYW5nPzogc3RyaW5nCiAgZ3Vlc3Q/OiBib29sZWFuCiAgcHJvamVjdD86IHsgbmFtZT86IHN0cmluZzsgY291bnRyeT86IHN0cmluZzsgY3VycmVuY3k/OiBzdHJpbmcgfSB8IG51bGwKICAvKiogQk9RIGl0ZW1zIHRvIGltcG9ydCAod2lyZWQgYnkgdGhlIGludGVncmF0aW9uIHBoYXNlKS4gKi8KICBpbml0aWFsSXRlbXM/OiBRdW90ZUl0ZW1bXQogIG9uQ3JlYXRlQ2VydGlmaWNhdGU/OiAocXVvdGU6IFF1b3RlRGF0YSkgPT4gdm9pZAogIG9uU2F2ZT86IChxdW90ZTogUXVvdGVEYXRhKSA9PiB2b2lkCn0KCnR5cGUgTGFuZyA9ICdhcicgfCAnZW4nIHwgJ2VzJyB8ICdmcicgfCAnaGknCgpmdW5jdGlvbiByZXNvbHZlTGFuZyhwPzogc3RyaW5nKTogTGFuZyB7CiAgY29uc3QgbCA9IChwID8/ICh0eXBlb2YgZG9jdW1lbnQgIT09ICd1bmRlZmluZWQnID8gZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LmxhbmcgOiAnYXInKSkgYXMgTGFuZwogIHJldHVybiBbJ2FyJywgJ2VuJywgJ2VzJywgJ2ZyJywgJ2hpJ10uaW5jbHVkZXMobCkgPyBsIDogJ2FyJwp9CgpmdW5jdGlvbiBkZWZhdWx0VmF0KGNvdW50cnk/OiBzdHJpbmcpOiBudW1iZXIgewogIGNvbnN0IGMgPSAoY291bnRyeSA/PyAnRWd5cHQnKS50b0xvd2VyQ2FzZSgpCiAgaWYgKGMuaW5jbHVkZXMoJ2VneXB0JykgfHwgYy5pbmNsdWRlcygn2YXYtdixJykpIHJldHVybiAxNAogIGlmIChjLmluY2x1ZGVzKCdzYXVkaScpIHx8IGMuaW5jbHVkZXMoJ9in2YTYs9i52YjYr9mK2KknKSB8fCBjLmluY2x1ZGVzKCd1YWUnKSB8fCBjLmluY2x1ZGVzKCfYp9mE2KXZhdin2LHYp9iqJykpIHJldHVybiAxNQogIHJldHVybiAxNAp9CgpmdW5jdGlvbiBkZWZhdWx0Q3VycmVuY3koY291bnRyeT86IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3QgYyA9IChjb3VudHJ5ID8/ICdFZ3lwdCcpLnRvTG93ZXJDYXNlKCkKICBpZiAoYy5pbmNsdWRlcygnc2F1ZGknKSB8fCBjLmluY2x1ZGVzKCfYp9mE2LPYudmI2K/ZitipJykpIHJldHVybiAnU0FSJwogIGlmIChjLmluY2x1ZGVzKCd1YWUnKSB8fCBjLmluY2x1ZGVzKCfYp9mE2KXZhdin2LHYp9iqJykpIHJldHVybiAnQUVEJwogIHJldHVybiAnRUdQJwp9Cgpjb25zdCBpbnB1dFN0eWxlOiBSZWFjdC5DU1NQcm9wZXJ0aWVzID0gewogIHdpZHRoOiAnMTAwJScsCiAgZm9udDogJ2luaGVyaXQnLAogIHBhZGRpbmc6ICcwLjQ1cmVtIDAuNnJlbScsCiAgYm9yZGVyUmFkaXVzOiA4LAogIGJvcmRlcjogJzFweCBzb2xpZCB2YXIoLS1ib3JkZXIpJywKICBiYWNrZ3JvdW5kOiAndmFyKC0tY2FyZCknLAogIGNvbG9yOiAndmFyKC0tdGV4dCknLAp9Cgpjb25zdCBsYWJlbFN0eWxlOiBSZWFjdC5DU1NQcm9wZXJ0aWVzID0gewogIGRpc3BsYXk6ICdibG9jaycsCiAgZm9udFNpemU6ICcwLjlyZW0nLAogIGZvbnRXZWlnaHQ6IDYwMCwKICBtYXJnaW5Cb3R0b206ICcwLjI1cmVtJywKfQoKY29uc3QgZm10ID0gKG46IG51bWJlciwgZCA9IDIpID0+CiAgbi50b0xvY2FsZVN0cmluZygnZW4tVVMnLCB7IG1pbmltdW1GcmFjdGlvbkRpZ2l0czogMCwgbWF4aW11bUZyYWN0aW9uRGlnaXRzOiBkIH0pCgpleHBvcnQgZnVuY3Rpb24gUXVvdGVzTW9kdWxlKHByb3BzOiBRdW90ZXNQcm9wcykgewogIGNvbnN0IGxhbmcgPSByZXNvbHZlTGFuZyhwcm9wcy5sYW5nKQogIGNvbnN0IHQgPSBTVFJJTkdTW2xhbmddCiAgY29uc3QgY291bnRyeSA9IHByb3BzLnByb2plY3Q/LmNvdW50cnkgPz8gJ0VneXB0JwogIGNvbnN0IFtxdW90ZU5vLCBzZXRRdW90ZU5vXSA9IHVzZVN0YXRlKCgpID0+IGBRLSR7bmV3IERhdGUoKS50b0lTT1N0cmluZygpLnNsaWNlKDAsIDEwKX0tMDFgKQogIGNvbnN0IFtjbGllbnQsIHNldENsaWVudF0gPSB1c2VTdGF0ZSgnJykKICBjb25zdCBbcHJvamVjdE5hbWUsIHNldFByb2plY3ROYW1lXSA9IHVzZVN0YXRlKHByb3BzLnByb2plY3Q/Lm5hbWUgPz8gJycpCiAgY29uc3QgW2RhdGUsIHNldERhdGVdID0gdXNlU3RhdGUoKCkgPT4gbmV3IERhdGUoKS50b0lTT1N0cmluZygpLnNsaWNlKDAsIDEwKSkKICBjb25zdCBbY3VycmVuY3ksIHNldEN1cnJlbmN5XSA9IHVzZVN0YXRlKHByb3BzLnByb2plY3Q/LmN1cnJlbmN5ID8/IGRlZmF1bHRDdXJyZW5jeShjb3VudHJ5KSkKICBjb25zdCBbaXRlbXMsIHNldEl0ZW1zXSA9IHVzZVN0YXRlPFF1b3RlSXRlbVtdPihwcm9wcy5pbml0aWFsSXRlbXMgPz8gW10pCiAgY29uc3QgW25leHRJZCwgc2V0TmV4dElkXSA9IHVzZVN0YXRlKChwcm9wcy5pbml0aWFsSXRlbXM/Lmxlbmd0aCA/PyAwKSArIDEpCiAgY29uc3QgW3Byb2ZpdFBjdCwgc2V0UHJvZml0UGN0XSA9IHVzZVN0YXRlKDEwKQogIGNvbnN0IFt2YXRQY3QsIHNldFZhdFBjdF0gPSB1c2VTdGF0ZShkZWZhdWx0VmF0KGNvdW50cnkpKQogIGNvbnN0IFtub3Rlcywgc2V0Tm90ZXNdID0gdXNlU3RhdGUoJycpCiAgY29uc3QgW3ZhbGlkaXR5RGF5cywgc2V0VmFsaWRpdHlEYXlzXSA9IHVzZVN0YXRlKDMwKQogIGNvbnN0IFttc2csIHNldE1zZ10gPSB1c2VTdGF0ZSgnJykKCiAgY29uc3Qgc3VidG90YWwgPSB1c2VNZW1vKCgpID0+IGl0ZW1zLnJlZHVjZSgocywgaSkgPT4gcyArIGkucXR5ICogaS51bml0UHJpY2UsIDApLCBbaXRlbXNdKQogIGNvbnN0IHByb2ZpdEFtb3VudCA9IChzdWJ0b3RhbCAqIHByb2ZpdFBjdCkgLyAxMDAKICBjb25zdCB2YXRBbW91bnQgPSAoKHN1YnRvdGFsICsgcHJvZml0QW1vdW50KSAqIHZhdFBjdCkgLyAxMDAKICBjb25zdCBncmFuZCA9IHN1YnRvdGFsICsgcHJvZml0QW1vdW50ICsgdmF0QW1vdW50CgogIGNvbnN0IHF1b3RlRGF0YSA9ICgpOiBRdW90ZURhdGEgPT4gKHsKICAgIHF1b3RlTm8sIGNsaWVudCwgcHJvamVjdDogcHJvamVjdE5hbWUsIGRhdGUsIGN1cnJlbmN5LCBpdGVtcywgcHJvZml0UGN0LCB2YXRQY3QsIG5vdGVzLCB2YWxpZGl0eURheXMsCiAgfSkKCiAgY29uc3QgdXBkYXRlSXRlbSA9IChpZDogbnVtYmVyLCBwYXRjaDogUGFydGlhbDxRdW90ZUl0ZW0+KSA9PgogICAgc2V0SXRlbXMoKHByZXYpID0+IHByZXYubWFwKChpKSA9PiAoaS5pZCA9PT0gaWQgPyB7IC4uLmksIC4uLnBhdGNoIH0gOiBpKSkpCgogIGNvbnN0IGltcG9ydEJvcSA9ICgpID0+IHsKICAgIGlmIChwcm9wcy5pbml0aWFsSXRlbXMgJiYgcHJvcHMuaW5pdGlhbEl0ZW1zLmxlbmd0aCA+IDApIHsKICAgICAgc2V0SXRlbXMoKHByZXYpID0+IFsuLi5wcmV2LCAuLi5wcm9wcy5pbml0aWFsSXRlbXMhLm1hcCgoaXQsIGspID0+ICh7IC4uLml0LCBpZDogbmV4dElkICsgayB9KSldKQogICAgICBzZXROZXh0SWQoKG4pID0+IG4gKyAocHJvcHMuaW5pdGlhbEl0ZW1zPy5sZW5ndGggPz8gMCkpCiAgICAgIHNldE1zZyh0LmltcG9ydGVkKQogICAgfQogIH0KCiAgY29uc3Qgc2hhcmVUZXh0ID0gWwogICAgYENWRURSIOKAlCAke3QucXVvdGVUaXRsZX0gJHtxdW90ZU5vfWAsCiAgICBgJHt0LmNsaWVudH06ICR7Y2xpZW50IHx8ICfigJQnfSDCtyAke3QucHJvamVjdH06ICR7cHJvamVjdE5hbWUgfHwgJ+KAlCd9IMK3ICR7dC5kYXRlfTogJHtkYXRlfWAsCiAgICAuLi5pdGVtcy5tYXAoKGksIGspID0+IGAke2sgKyAxfS4gJHtpLmRlc2N9IOKAlCAke2ZtdChpLnF0eSl9ICR7aS51bml0fSDDlyAke2ZtdChpLnVuaXRQcmljZSl9ID0gJHtmbXQoaS5xdHkgKiBpLnVuaXRQcmljZSwgMCl9ICR7Y3VycmVuY3l9YCksCiAgICBgJHt0LnN1YnRvdGFsfTogJHtmbXQoc3VidG90YWwsIDApfSAke2N1cnJlbmN5fWAsCiAgICBgJHt0LnByb2ZpdEFtb3VudH0gKCR7cHJvZml0UGN0fSUpOiAke2ZtdChwcm9maXRBbW91bnQsIDApfSAke2N1cnJlbmN5fWAsCiAgICBgJHt0LnZhdEFtb3VudH0gKCR7dmF0UGN0fSUpOiAke2ZtdCh2YXRBbW91bnQsIDApfSAke2N1cnJlbmN5fWAsCiAgICBgJHt0LmdyYW5kfTogJHtmbXQoZ3JhbmQsIDApfSAke2N1cnJlbmN5fWAsCiAgXS5qb2luKCdcbicpCgogIGNvbnN0IGV4cG9ydEV4Y2VsID0gKCkgPT4gewogICAgaWYgKGl0ZW1zLmxlbmd0aCA9PT0gMCkgewogICAgICBzZXRNc2codC5ub0l0ZW1zKQogICAgICByZXR1cm4KICAgIH0KICAgIGNvbnN0IGhlYWRlcjogWGxzeENlbGxbXSA9IFt0Lml0ZW0sIHQuZGVzY3JpcHRpb24sIHQucXR5LCB0LnVuaXQsIHQudW5pdFByaWNlLCB0LmFtb3VudF0KICAgIGNvbnN0IHJvd3M6IFhsc3hDZWxsW11bXSA9IFtoZWFkZXJdCiAgICBpdGVtcy5mb3JFYWNoKChpLCBrKSA9PiB7CiAgICAgIGNvbnN0IHIgPSBrICsgMgogICAgICByb3dzLnB1c2goW2sgKyAxLCBpLmRlc2MsIGkucXR5LCBpLnVuaXQsIGkudW5pdFByaWNlLCB7IGY6IGBDJHtyfSpFJHtyfWAsIHY6IGkucXR5ICogaS51bml0UHJpY2UgfV0pCiAgICB9KQogICAgY29uc3QgbGFzdCA9IGl0ZW1zLmxlbmd0aCArIDEKICAgIGNvbnN0IHJTdWIgPSBsYXN0ICsgMQogICAgY29uc3QgclByb2YgPSBsYXN0ICsgMgogICAgY29uc3QgclZhdCA9IGxhc3QgKyAzCiAgICBjb25zdCByR3JhbmQgPSBsYXN0ICsgNAogICAgcm93cy5wdXNoKFt0LnN1YnRvdGFsLCAnJywgJycsICcnLCAnJywgeyBmOiBgU1VNKEYyOkYke2xhc3R9KWAsIHY6IHN1YnRvdGFsIH1dKQogICAgcm93cy5wdXNoKFtgJHt0LnByb2ZpdEFtb3VudH0gKCR7cHJvZml0UGN0fSUpYCwgJycsICcnLCAnJywgJycsIHsgZjogYEYke3JTdWJ9KiR7cHJvZml0UGN0fS8xMDBgLCB2OiBwcm9maXRBbW91bnQgfV0pCiAgICByb3dzLnB1c2goW2Ake3QudmF0QW1vdW50fSAoJHt2YXRQY3R9JSlgLCAnJywgJycsICcnLCAnJywgeyBmOiBgKEYke3JTdWJ9K0Yke3JQcm9mfSkqJHt2YXRQY3R9LzEwMGAsIHY6IHZhdEFtb3VudCB9XSkKICAgIHJvd3MucHVzaChbdC5ncmFuZCwgJycsICcnLCAnJywgJycsIHsgZjogYEYke3JTdWJ9K0Yke3JQcm9mfStGJHtyVmF0fWAsIHY6IGdyYW5kIH1dKQogICAgdm9pZCByR3JhbmQKICAgIGRvd25sb2FkWGxzeChgY3ZlZHItcXVvdGUtJHtxdW90ZU5vfS54bHN4YCwgWwogICAgICB7IG5hbWU6IHQucXVvdGVUaXRsZSwgcm93cywgd2lkZUNvbHM6IFsxLCA1XSB9LAogICAgXSkKICAgIHNldE1zZygnJykKICB9CgogIGNvbnN0IHByaW50UGRmID0gKCkgPT4gewogICAgaWYgKGl0ZW1zLmxlbmd0aCA9PT0gMCkgewogICAgICBzZXRNc2codC5ub0l0ZW1zKQogICAgICByZXR1cm4KICAgIH0KICAgIGNvbnN0IHcgPSB3aW5kb3cub3BlbignJywgJ19ibGFuaycpCiAgICBpZiAoIXcpIHJldHVybgogICAgY29uc3Qgcm93c0h0bWwgPSBpdGVtcwogICAgICAubWFwKAogICAgICAgIChpLCBrKSA9PgogICAgICAgICAgYDx0cj48dGQ+JHtrICsgMX08L3RkPjx0ZD4ke2kuZGVzY308L3RkPjx0ZD4ke2ZtdChpLnF0eSl9PC90ZD48dGQ+JHtpLnVuaXR9PC90ZD48dGQ+JHtmbXQoaS51bml0UHJpY2UpfTwvdGQ+PHRkPiR7Zm10KGkucXR5ICogaS51bml0UHJpY2UsIDApfTwvdGQ+PC90cj5gLAogICAgICApCiAgICAgIC5qb2luKCcnKQogICAgdy5kb2N1bWVudC53cml0ZSgKICAgICAgYDwhRE9DVFlQRSBodG1sPjxodG1sPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48dGl0bGU+JHt0LnF1b3RlVGl0bGV9ICR7cXVvdGVOb308L3RpdGxlPjxzdHlsZT5ib2R5e2ZvbnQtZmFtaWx5OnN5c3RlbS11aSxBcmlhbCxzYW5zLXNlcmlmO21hcmdpbjoycmVtO2NvbG9yOiMxYTI0MzN9aDF7Y29sb3I6IzBiMWYzYX10YWJsZXt3aWR0aDoxMDAlO2JvcmRlci1jb2xsYXBzZTpjb2xsYXBzZTttYXJnaW46MXJlbSAwfXRoLHRke2JvcmRlcjoxcHggc29saWQgIzk5OTtwYWRkaW5nOi40cmVtIC42cmVtO3RleHQtYWxpZ246c3RhcnR9dGh7YmFja2dyb3VuZDojMGIxZjNhO2NvbG9yOiNmZmZ9LnRvdHtmb250LXdlaWdodDo3MDB9QG1lZGlhIHByaW50e2J1dHRvbntkaXNwbGF5Om5vbmV9fTwvc3R5bGU+PC9oZWFkPjxib2R5PjxoMT5DVkVEUiDigJQgJHt0LnF1b3RlVGl0bGV9PC9oMT48cD4ke3QucXVvdGVOb306ICR7cXVvdGVOb30gwrcgJHt0LmRhdGV9OiAke2RhdGV9PGJyPiR7dC5jbGllbnR9OiAke2NsaWVudCB8fCAn4oCUJ30gwrcgJHt0LnByb2plY3R9OiAke3Byb2plY3ROYW1lIHx8ICfigJQnfTwvcD48dGFibGU+PHRyPjx0aD4ke3QuaXRlbX08L3RoPjx0aD4ke3QuZGVzY3JpcHRpb259PC90aD48dGg+JHt0LnF0eX08L3RoPjx0aD4ke3QudW5pdH08L3RoPjx0aD4ke3QudW5pdFByaWNlfTwvdGg+PHRoPiR7dC5hbW91bnR9PC90aD48L3RyPiR7cm93c0h0bWx9PC90YWJsZT48cCBjbGFzcz0idG90Ij4ke3Quc3VidG90YWx9OiAke2ZtdChzdWJ0b3RhbCwgMCl9ICR7Y3VycmVuY3l9PGJyPiR7dC5wcm9maXRBbW91bnR9ICgke3Byb2ZpdFBjdH0lKTogJHtmbXQocHJvZml0QW1vdW50LCAwKX0gJHtjdXJyZW5jeX08YnI+JHt0LnZhdEFtb3VudH0gKCR7dmF0UGN0fSUpOiAke2ZtdCh2YXRBbW91bnQsIDApfSAke2N1cnJlbmN5fTxicj4ke3QuZ3JhbmR9OiAke2ZtdChncmFuZCwgMCl9ICR7Y3VycmVuY3l9PC9wPiR7bm90ZXMgPyBgPHA+JHt0Lm5vdGVzfTogJHtub3Rlc308L3A+YCA6ICcnfTxwPiR7dC52YWxpZGl0eX06ICR7dmFsaWRpdHlEYXlzfSDigJQgQ1ZFRFI8L3A+PGJ1dHRvbiBvbmNsaWNrPSJ3aW5kb3cucHJpbnQoKSI+8J+WqCAke3QucHJpbnRQZGZ9PC9idXR0b24+PC9ib2R5PjwvaHRtbD5gLAogICAgKQogICAgdy5kb2N1bWVudC5jbG9zZSgpCiAgfQoKICByZXR1cm4gKAogICAgPGRpdj4KICAgICAgPGgxIHN0eWxlPXt7IG1hcmdpblRvcDogMCB9fT57dC50aXRsZX08L2gxPgogICAgICA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLW11dGVkKScgfX0+e3Quc3VidGl0bGV9PC9wPgogICAgICA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLW11dGVkKScsIGZvbnRTaXplOiAnMC44NXJlbScgfX0+e3QuZXhhbXBsZU5vdGV9PC9wPgoKICAgICAgPGRpdiBjbGFzc05hbWU9ImNhcmQiIHN0eWxlPXt7IG1hcmdpbkJvdHRvbTogJzFyZW0nIH19PgogICAgICAgIDxkaXYgc3R5bGU9e3sgZGlzcGxheTogJ2dyaWQnLCBncmlkVGVtcGxhdGVDb2x1bW5zOiAncmVwZWF0KGF1dG8tZml0LCBtaW5tYXgoMTYwcHgsIDFmcikpJywgZ2FwOiAnMC43NXJlbScgfX0+CiAgICAgICAgICA8bGFiZWw+PHNwYW4gc3R5bGU9e2xhYmVsU3R5bGV9Pnt0LnF1b3RlTm99PC9zcGFuPjxpbnB1dCBzdHlsZT17aW5wdXRTdHlsZX0gdmFsdWU9e3F1b3RlTm99IG9uQ2hhbmdlPXsoZSkgPT4gc2V0UXVvdGVObyhlLnRhcmdldC52YWx1ZSl9IC8+PC9sYWJlbD4KICAgICAgICAgIDxsYWJlbD48c3BhbiBzdHlsZT17bGFiZWxTdHlsZX0+e3QuZGF0ZX08L3NwYW4+PGlucHV0IHR5cGU9ImRhdGUiIHN0eWxlPXtpbnB1dFN0eWxlfSB2YWx1ZT17ZGF0ZX0gb25DaGFuZ2U9eyhlKSA9PiBzZXREYXRlKGUudGFyZ2V0LnZhbHVlKX0gLz48L2xhYmVsPgogICAgICAgICAgPGxhYmVsPjxzcGFuIHN0eWxlPXtsYWJlbFN0eWxlfT57dC5jbGllbnR9PC9zcGFuPjxpbnB1dCBzdHlsZT17aW5wdXRTdHlsZX0gdmFsdWU9e2NsaWVudH0gb25DaGFuZ2U9eyhlKSA9PiBzZXRDbGllbnQoZS50YXJnZXQudmFsdWUpfSAvPjwvbGFiZWw+CiAgICAgICAgICA8bGFiZWw+PHNwYW4gc3R5bGU9e2xhYmVsU3R5bGV9Pnt0LnByb2plY3R9PC9zcGFuPjxpbnB1dCBzdHlsZT17aW5wdXRTdHlsZX0gdmFsdWU9e3Byb2plY3ROYW1lfSBvbkNoYW5nZT17KGUpID0+IHNldFByb2plY3ROYW1lKGUudGFyZ2V0LnZhbHVlKX0gLz48L2xhYmVsPgogICAgICAgICAgPGxhYmVsPjxzcGFuIHN0eWxlPXtsYWJlbFN0eWxlfT57dC5jdXJyZW5jeX08L3NwYW4+CiAgICAgICAgICAgIDxzZWxlY3Qgc3R5bGU9e2lucHV0U3R5bGV9IHZhbHVlPXtjdXJyZW5jeX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRDdXJyZW5jeShlLnRhcmdldC52YWx1ZSl9PgogICAgICAgICAgICAgIHtbJ0VHUCcsICdTQVInLCAnQUVEJywgJ1VTRCcsICdFVVInXS5tYXAoKGMpID0+IDxvcHRpb24ga2V5PXtjfSB2YWx1ZT17Y30+e2N9PC9vcHRpb24+KX0KICAgICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgPGxhYmVsPjxzcGFuIHN0eWxlPXtsYWJlbFN0eWxlfT57dC52YWxpZGl0eX08L3NwYW4+PGlucHV0IHR5cGU9Im51bWJlciIgc3R5bGU9e2lucHV0U3R5bGV9IHZhbHVlPXt2YWxpZGl0eURheXN9IG1pbj17MX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRWYWxpZGl0eURheXMoTnVtYmVyKGUudGFyZ2V0LnZhbHVlKSl9IC8+PC9sYWJlbD4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CgogICAgICB7aXRlbXMubGVuZ3RoID09PSAwICYmIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tbXV0ZWQpJyB9fT57dC5lbXB0eX08L3A+fQogICAgICB7aXRlbXMubWFwKChpKSA9PiAoCiAgICAgICAgPGRpdiBrZXk9e2kuaWR9IGNsYXNzTmFtZT0iY2FyZCIgc3R5bGU9e3sgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfX0+CiAgICAgICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC41cmVtJywgZmxleFdyYXA6ICd3cmFwJywgYWxpZ25JdGVtczogJ2VuZCcgfX0+CiAgICAgICAgICAgIDxsYWJlbCBzdHlsZT17eyBmbGV4OiAnMiAxIDIwMHB4JyB9fT4KICAgICAgICAgICAgICA8c3BhbiBzdHlsZT17bGFiZWxTdHlsZX0+e3QuZGVzY3JpcHRpb259PC9zcGFuPgogICAgICAgICAgICAgIDxpbnB1dCBzdHlsZT17aW5wdXRTdHlsZX0gdmFsdWU9e2kuZGVzY30gb25DaGFuZ2U9eyhlKSA9PiB1cGRhdGVJdGVtKGkuaWQsIHsgZGVzYzogZS50YXJnZXQudmFsdWUgfSl9IC8+CiAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgIDxsYWJlbCBzdHlsZT17eyBmbGV4OiAnMCAwIDgwcHgnIH19PgogICAgICAgICAgICAgIDxzcGFuIHN0eWxlPXtsYWJlbFN0eWxlfT57dC5xdHl9PC9zcGFuPgogICAgICAgICAgICAgIDxpbnB1dCB0eXBlPSJudW1iZXIiIHN0eWxlPXtpbnB1dFN0eWxlfSB2YWx1ZT17aS5xdHl9IG1pbj17MH0gc3RlcD17MC4xfSBvbkNoYW5nZT17KGUpID0+IHVwZGF0ZUl0ZW0oaS5pZCwgeyBxdHk6IE51bWJlcihlLnRhcmdldC52YWx1ZSkgfSl9IC8+CiAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgIDxsYWJlbCBzdHlsZT17eyBmbGV4OiAnMCAwIDcwcHgnIH19PgogICAgICAgICAgICAgIDxzcGFuIHN0eWxlPXtsYWJlbFN0eWxlfT57dC51bml0fTwvc3Bhbj4KICAgICAgICAgICAgICA8aW5wdXQgc3R5bGU9e2lucHV0U3R5bGV9IHZhbHVlPXtpLnVuaXR9IG9uQ2hhbmdlPXsoZSkgPT4gdXBkYXRlSXRlbShpLmlkLCB7IHVuaXQ6IGUudGFyZ2V0LnZhbHVlIH0pfSAvPgogICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICA8bGFiZWwgc3R5bGU9e3sgZmxleDogJzAgMCAxMTBweCcgfX0+CiAgICAgICAgICAgICAgPHNwYW4gc3R5bGU9e2xhYmVsU3R5bGV9Pnt0LnVuaXRQcmljZX08L3NwYW4+CiAgICAgICAgICAgICAgPGlucHV0IHR5cGU9Im51bWJlciIgc3R5bGU9e2lucHV0U3R5bGV9IHZhbHVlPXtpLnVuaXRQcmljZX0gbWluPXswfSBzdGVwPXsxfSBvbkNoYW5nZT17KGUpID0+IHVwZGF0ZUl0ZW0oaS5pZCwgeyB1bml0UHJpY2U6IE51bWJlcihlLnRhcmdldC52YWx1ZSkgfSl9IC8+CiAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgIDxzcGFuIHN0eWxlPXt7IGZvbnRXZWlnaHQ6IDcwMCwgd2hpdGVTcGFjZTogJ25vd3JhcCcgfX0gZGlyPSJsdHIiPgogICAgICAgICAgICAgIHtmbXQoaS5xdHkgKiBpLnVuaXRQcmljZSwgMCl9IHtjdXJyZW5jeX0KICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17KCkgPT4gc2V0SXRlbXMoKHByZXYpID0+IHByZXYuZmlsdGVyKCh4KSA9PiB4LmlkICE9PSBpLmlkKSl9PgogICAgICAgICAgICAgIHt0LnJlbW92ZX0KICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgKSl9CgogICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC41cmVtJywgZmxleFdyYXA6ICd3cmFwJywgbWFyZ2luQm90dG9tOiAnMXJlbScgfX0+CiAgICAgICAgPGJ1dHRvbgogICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgY2xhc3NOYW1lPSJwcmltYXJ5IgogICAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgICBzZXRJdGVtcygocHJldikgPT4gWy4uLnByZXYsIHsgaWQ6IG5leHRJZCwgZGVzYzogJycsIHF0eTogMSwgdW5pdDogJ23CsicsIHVuaXRQcmljZTogMCB9XSkKICAgICAgICAgICAgc2V0TmV4dElkKChuKSA9PiBuICsgMSkKICAgICAgICAgIH19CiAgICAgICAgPgogICAgICAgICAge3QuYWRkSXRlbX0KICAgICAgICA8L2J1dHRvbj4KICAgICAgICB7cHJvcHMuaW5pdGlhbEl0ZW1zICYmIHByb3BzLmluaXRpYWxJdGVtcy5sZW5ndGggPiAwICYmICgKICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXtpbXBvcnRCb3F9Pnt0LmltcG9ydEJvcX08L2J1dHRvbj4KICAgICAgICApfQogICAgICA8L2Rpdj4KCiAgICAgIDxkaXYgY2xhc3NOYW1lPSJjYXJkIiBzdHlsZT17eyBtYXJnaW5Cb3R0b206ICcxcmVtJyB9fT4KICAgICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICdncmlkJywgZ3JpZFRlbXBsYXRlQ29sdW1uczogJ3JlcGVhdChhdXRvLWZpdCwgbWlubWF4KDE2MHB4LCAxZnIpKScsIGdhcDogJzAuNzVyZW0nIH19PgogICAgICAgICAgPGxhYmVsPjxzcGFuIHN0eWxlPXtsYWJlbFN0eWxlfT57dC5wcm9maXR9PC9zcGFuPjxpbnB1dCB0eXBlPSJudW1iZXIiIHN0eWxlPXtpbnB1dFN0eWxlfSB2YWx1ZT17cHJvZml0UGN0fSBtaW49ezB9IHN0ZXA9ezF9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0UHJvZml0UGN0KE51bWJlcihlLnRhcmdldC52YWx1ZSkpfSAvPjwvbGFiZWw+CiAgICAgICAgICA8bGFiZWw+PHNwYW4gc3R5bGU9e2xhYmVsU3R5bGV9Pnt0LnZhdH08L3NwYW4+PGlucHV0IHR5cGU9Im51bWJlciIgc3R5bGU9e2lucHV0U3R5bGV9IHZhbHVlPXt2YXRQY3R9IG1pbj17MH0gc3RlcD17MX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRWYXRQY3QoTnVtYmVyKGUudGFyZ2V0LnZhbHVlKSl9IC8+PC9sYWJlbD4KICAgICAgICA8L2Rpdj4KICAgICAgICA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLW11dGVkKScsIGZvbnRTaXplOiAnMC44NXJlbScsIG1hcmdpbjogJzAuNXJlbSAwIDAnIH19Pnt0LnZhdERlZmF1bHR9PC9wPgogICAgICAgIDx1bCBzdHlsZT17eyBtYXJnaW46ICcwLjc1cmVtIDAgMCcsIHBhZGRpbmdJbmxpbmVTdGFydDogMCwgbGlzdFN0eWxlOiAnbm9uZScgfX0+CiAgICAgICAgICA8bGkgc3R5bGU9e3sgZGlzcGxheTogJ2ZsZXgnLCBqdXN0aWZ5Q29udGVudDogJ3NwYWNlLWJldHdlZW4nIH19PjxzcGFuPnt0LnN1YnRvdGFsfTwvc3Bhbj48c3Ryb25nIGRpcj0ibHRyIj57Zm10KHN1YnRvdGFsLCAwKX0ge2N1cnJlbmN5fTwvc3Ryb25nPjwvbGk+CiAgICAgICAgICA8bGkgc3R5bGU9e3sgZGlzcGxheTogJ2ZsZXgnLCBqdXN0aWZ5Q29udGVudDogJ3NwYWNlLWJldHdlZW4nIH19PjxzcGFuPnt0LnByb2ZpdEFtb3VudH0gKHtwcm9maXRQY3R9JSk8L3NwYW4+PHN0cm9uZyBkaXI9Imx0ciI+e2ZtdChwcm9maXRBbW91bnQsIDApfSB7Y3VycmVuY3l9PC9zdHJvbmc+PC9saT4KICAgICAgICAgIDxsaSBzdHlsZT17eyBkaXNwbGF5OiAnZmxleCcsIGp1c3RpZnlDb250ZW50OiAnc3BhY2UtYmV0d2VlbicgfX0+PHNwYW4+e3QudmF0QW1vdW50fSAoe3ZhdFBjdH0lKTwvc3Bhbj48c3Ryb25nIGRpcj0ibHRyIj57Zm10KHZhdEFtb3VudCwgMCl9IHtjdXJyZW5jeX08L3N0cm9uZz48L2xpPgogICAgICAgICAgPGxpIHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywganVzdGlmeUNvbnRlbnQ6ICdzcGFjZS1iZXR3ZWVuJywgYm9yZGVyVG9wOiAnMXB4IHNvbGlkIHZhcigtLWJvcmRlciknLCBwYWRkaW5nVG9wOiAnMC40cmVtJywgbWFyZ2luVG9wOiAnMC40cmVtJyB9fT48c3Bhbj57dC5ncmFuZH08L3NwYW4+PHN0cm9uZyBkaXI9Imx0ciI+e2ZtdChncmFuZCwgMCl9IHtjdXJyZW5jeX08L3N0cm9uZz48L2xpPgogICAgICAgIDwvdWw+CiAgICAgICAgPGxhYmVsIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIG1hcmdpblRvcDogJzAuNzVyZW0nIH19PgogICAgICAgICAgPHNwYW4gc3R5bGU9e2xhYmVsU3R5bGV9Pnt0Lm5vdGVzfTwvc3Bhbj4KICAgICAgICAgIDxpbnB1dCBzdHlsZT17aW5wdXRTdHlsZX0gdmFsdWU9e25vdGVzfSBvbkNoYW5nZT17KGUpID0+IHNldE5vdGVzKGUudGFyZ2V0LnZhbHVlKX0gLz4KICAgICAgICA8L2xhYmVsPgogICAgICA8L2Rpdj4KCiAgICAgIDxkaXYgc3R5bGU9e3sgZGlzcGxheTogJ2ZsZXgnLCBnYXA6ICcwLjVyZW0nLCBmbGV4V3JhcDogJ3dyYXAnIH19PgogICAgICAgIDxhCiAgICAgICAgICBocmVmPXtgaHR0cHM6Ly93YS5tZS8/dGV4dD0ke2VuY29kZVVSSUNvbXBvbmVudChzaGFyZVRleHQpfWB9CiAgICAgICAgICB0YXJnZXQ9Il9ibGFuayIKICAgICAgICAgIHJlbD0ibm9yZWZlcnJlciIKICAgICAgICA+CiAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJnb2xkIj57dC5zaGFyZVdhfTwvYnV0dG9uPgogICAgICAgIDwvYT4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17cHJpbnRQZGZ9Pnt0LnByaW50UGRmfTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXtleHBvcnRFeGNlbH0+e3QuZXhwb3J0WGx9PC9idXR0b24+CiAgICAgICAge3Byb3BzLm9uQ3JlYXRlQ2VydGlmaWNhdGUgJiYgKAogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgIGNsYXNzTmFtZT0icHJpbWFyeSIKICAgICAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgICAgIGlmIChpdGVtcy5sZW5ndGggPT09IDApIHsKICAgICAgICAgICAgICAgIHNldE1zZyh0Lm5vSXRlbXMpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgcHJvcHMub25DcmVhdGVDZXJ0aWZpY2F0ZSEocXVvdGVEYXRhKCkpCiAgICAgICAgICAgICAgc2V0TXNnKHQuY2VydERvbmUpCiAgICAgICAgICAgIH19CiAgICAgICAgICA+CiAgICAgICAgICAgIHt0LmNyZWF0ZUNlcnR9CiAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICApfQogICAgICAgIHtwcm9wcy5vblNhdmUgJiYgKAogICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIG9uQ2xpY2s9eygpID0+IHByb3BzLm9uU2F2ZSEocXVvdGVEYXRhKCkpfT57dC5zYXZlfTwvYnV0dG9uPgogICAgICAgICl9CiAgICAgIDwvZGl2PgogICAgICB7bXNnICYmIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tbXV0ZWQpJyB9fT57bXNnfTwvcD59CiAgICA8L2Rpdj4KICApCn0KCmV4cG9ydCBjb25zdCBNT0RVTEUgPSB7CiAgaWQ6ICdxdW90ZXMnLAogIG5hdlNlY3Rpb246ICd0b29scycgYXMgY29uc3QsCiAgb3JkZXI6IDExLAogIHRpdGxlS2V5OiAnbmF2UXVvdGVzJywKICBjb21wb25lbnQ6IFF1b3Rlc01vZHVsZSwKfQo=
+// CVEDR quote builder — items + quantities + prices → professional quote
+// with profit % + VAT (Egypt default 14%, from project country), WhatsApp
+// share, PDF (print) + Excel export (live formulas), import from BOQ,
+// create certificate from quote. Self-contained: props only.
+import { useMemo, useState } from 'react'
+import { STRINGS } from './strings.ts'
+import { downloadXlsx, type XlsxCell } from './xlsx.ts'
+
+export interface QuoteItem {
+  id: number
+  desc: string
+  qty: number
+  unit: string
+  unitPrice: number
+}
+
+export interface QuoteData {
+  quoteNo: string
+  client: string
+  project: string
+  date: string
+  currency: string
+  items: QuoteItem[]
+  profitPct: number
+  vatPct: number
+  notes: string
+  validityDays: number
+}
+
+export interface QuotesProps {
+  lang?: string
+  guest?: boolean
+  project?: { name?: string; country?: string; currency?: string } | null
+  /** BOQ items to import (wired by the integration phase). */
+  initialItems?: QuoteItem[]
+  onCreateCertificate?: (quote: QuoteData) => void
+  onSave?: (quote: QuoteData) => void
+}
+
+type Lang = 'ar' | 'en' | 'es' | 'fr' | 'hi'
+
+function resolveLang(p?: string): Lang {
+  const l = (p ?? (typeof document !== 'undefined' ? document.documentElement.lang : 'ar')) as Lang
+  return ['ar', 'en', 'es', 'fr', 'hi'].includes(l) ? l : 'ar'
+}
+
+function defaultVat(country?: string): number {
+  const c = (country ?? 'Egypt').toLowerCase()
+  if (c.includes('egypt') || c.includes('مصر')) return 14
+  if (c.includes('saudi') || c.includes('السعودية') || c.includes('uae') || c.includes('الإمارات')) return 15
+  return 14
+}
+
+function defaultCurrency(country?: string): string {
+  const c = (country ?? 'Egypt').toLowerCase()
+  if (c.includes('saudi') || c.includes('السعودية')) return 'SAR'
+  if (c.includes('uae') || c.includes('الإمارات')) return 'AED'
+  return 'EGP'
+}
+
+const inputStyle: React.CSSProperties = {
+  width: '100%',
+  font: 'inherit',
+  padding: '0.45rem 0.6rem',
+  borderRadius: 8,
+  border: '1px solid var(--border)',
+  background: 'var(--card)',
+  color: 'var(--text)',
+}
+
+const labelStyle: React.CSSProperties = {
+  display: 'block',
+  fontSize: '0.9rem',
+  fontWeight: 600,
+  marginBottom: '0.25rem',
+}
+
+const fmt = (n: number, d = 2) =>
+  n.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: d })
+
+export function QuotesModule(props: QuotesProps) {
+  const lang = resolveLang(props.lang)
+  const t = STRINGS[lang]
+  const country = props.project?.country ?? 'Egypt'
+  const [quoteNo, setQuoteNo] = useState(() => `Q-${new Date().toISOString().slice(0, 10)}-01`)
+  const [client, setClient] = useState('')
+  const [projectName, setProjectName] = useState(props.project?.name ?? '')
+  const [date, setDate] = useState(() => new Date().toISOString().slice(0, 10))
+  const [currency, setCurrency] = useState(props.project?.currency ?? defaultCurrency(country))
+  const [items, setItems] = useState<QuoteItem[]>(props.initialItems ?? [])
+  const [nextId, setNextId] = useState((props.initialItems?.length ?? 0) + 1)
+  const [profitPct, setProfitPct] = useState(10)
+  const [vatPct, setVatPct] = useState(defaultVat(country))
+  const [notes, setNotes] = useState('')
+  const [validityDays, setValidityDays] = useState(30)
+  const [msg, setMsg] = useState('')
+
+  const subtotal = useMemo(() => items.reduce((s, i) => s + i.qty * i.unitPrice, 0), [items])
+  const profitAmount = (subtotal * profitPct) / 100
+  const vatAmount = ((subtotal + profitAmount) * vatPct) / 100
+  const grand = subtotal + profitAmount + vatAmount
+
+  const quoteData = (): QuoteData => ({
+    quoteNo, client, project: projectName, date, currency, items, profitPct, vatPct, notes, validityDays,
+  })
+
+  const updateItem = (id: number, patch: Partial<QuoteItem>) =>
+    setItems((prev) => prev.map((i) => (i.id === id ? { ...i, ...patch } : i)))
+
+  const importBoq = () => {
+    if (props.initialItems && props.initialItems.length > 0) {
+      setItems((prev) => [...prev, ...props.initialItems!.map((it, k) => ({ ...it, id: nextId + k }))])
+      setNextId((n) => n + (props.initialItems?.length ?? 0))
+      setMsg(t.imported)
+    }
+  }
+
+  const shareText = [
+    `CVEDR — ${t.quoteTitle} ${quoteNo}`,
+    `${t.client}: ${client || '—'} · ${t.project}: ${projectName || '—'} · ${t.date}: ${date}`,
+    ...items.map((i, k) => `${k + 1}. ${i.desc} — ${fmt(i.qty)} ${i.unit} × ${fmt(i.unitPrice)} = ${fmt(i.qty * i.unitPrice, 0)} ${currency}`),
+    `${t.subtotal}: ${fmt(subtotal, 0)} ${currency}`,
+    `${t.profitAmount} (${profitPct}%): ${fmt(profitAmount, 0)} ${currency}`,
+    `${t.vatAmount} (${vatPct}%): ${fmt(vatAmount, 0)} ${currency}`,
+    `${t.grand}: ${fmt(grand, 0)} ${currency}`,
+  ].join('\n')
+
+  const exportExcel = () => {
+    if (items.length === 0) {
+      setMsg(t.noItems)
+      return
+    }
+    const header: XlsxCell[] = [t.item, t.description, t.qty, t.unit, t.unitPrice, t.amount]
+    const rows: XlsxCell[][] = [header]
+    items.forEach((i, k) => {
+      const r = k + 2
+      rows.push([k + 1, i.desc, i.qty, i.unit, i.unitPrice, { f: `C${r}*E${r}`, v: i.qty * i.unitPrice }])
+    })
+    const last = items.length + 1
+    const rSub = last + 1
+    const rProf = last + 2
+    const rVat = last + 3
+    const rGrand = last + 4
+    rows.push([t.subtotal, '', '', '', '', { f: `SUM(F2:F${last})`, v: subtotal }])
+    rows.push([`${t.profitAmount} (${profitPct}%)`, '', '', '', '', { f: `F${rSub}*${profitPct}/100`, v: profitAmount }])
+    rows.push([`${t.vatAmount} (${vatPct}%)`, '', '', '', '', { f: `(F${rSub}+F${rProf})*${vatPct}/100`, v: vatAmount }])
+    rows.push([t.grand, '', '', '', '', { f: `F${rSub}+F${rProf}+F${rVat}`, v: grand }])
+    void rGrand
+    downloadXlsx(`cvedr-quote-${quoteNo}.xlsx`, [
+      { name: t.quoteTitle, rows, wideCols: [1, 5] },
+    ])
+    setMsg('')
+  }
+
+  const printPdf = () => {
+    if (items.length === 0) {
+      setMsg(t.noItems)
+      return
+    }
+    const w = window.open('', '_blank')
+    if (!w) return
+    const rowsHtml = items
+      .map(
+        (i, k) =>
+          `<tr><td>${k + 1}</td><td>${i.desc}</td><td>${fmt(i.qty)}</td><td>${i.unit}</td><td>${fmt(i.unitPrice)}</td><td>${fmt(i.qty * i.unitPrice, 0)}</td></tr>`,
+      )
+      .join('')
+    w.document.write(
+      `<!DOCTYPE html><html><head><meta charset="utf-8"><title>${t.quoteTitle} ${quoteNo}</title><style>body{font-family:system-ui,Arial,sans-serif;margin:2rem;color:#1a2433}h1{color:#0b1f3a}table{width:100%;border-collapse:collapse;margin:1rem 0}th,td{border:1px solid #999;padding:.4rem .6rem;text-align:start}th{background:#0b1f3a;color:#fff}.tot{font-weight:700}@media print{button{display:none}}</style></head><body><h1>CVEDR — ${t.quoteTitle}</h1><p>${t.quoteNo}: ${quoteNo} · ${t.date}: ${date}<br>${t.client}: ${client || '—'} · ${t.project}: ${projectName || '—'}</p><table><tr><th>${t.item}</th><th>${t.description}</th><th>${t.qty}</th><th>${t.unit}</th><th>${t.unitPrice}</th><th>${t.amount}</th></tr>${rowsHtml}</table><p class="tot">${t.subtotal}: ${fmt(subtotal, 0)} ${currency}<br>${t.profitAmount} (${profitPct}%): ${fmt(profitAmount, 0)} ${currency}<br>${t.vatAmount} (${vatPct}%): ${fmt(vatAmount, 0)} ${currency}<br>${t.grand}: ${fmt(grand, 0)} ${currency}</p>${notes ? `<p>${t.notes}: ${notes}</p>` : ''}<p>${t.validity}: ${validityDays} — CVEDR</p><button onclick="window.print()">🖨 ${t.printPdf}</button></body></html>`,
+    )
+    w.document.close()
+  }
+
+  return (
+    <div>
+      <h1 style={{ marginTop: 0 }}>{t.title}</h1>
+      <p style={{ color: 'var(--muted)' }}>{t.subtitle}</p>
+      <p style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>{t.exampleNote}</p>
+
+      <div className="card" style={{ marginBottom: '1rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '0.75rem' }}>
+          <label><span style={labelStyle}>{t.quoteNo}</span><input style={inputStyle} value={quoteNo} onChange={(e) => setQuoteNo(e.target.value)} /></label>
+          <label><span style={labelStyle}>{t.date}</span><input type="date" style={inputStyle} value={date} onChange={(e) => setDate(e.target.value)} /></label>
+          <label><span style={labelStyle}>{t.client}</span><input style={inputStyle} value={client} onChange={(e) => setClient(e.target.value)} /></label>
+          <label><span style={labelStyle}>{t.project}</span><input style={inputStyle} value={projectName} onChange={(e) => setProjectName(e.target.value)} /></label>
+          <label><span style={labelStyle}>{t.currency}</span>
+            <select style={inputStyle} value={currency} onChange={(e) => setCurrency(e.target.value)}>
+              {['EGP', 'SAR', 'AED', 'USD', 'EUR'].map((c) => <option key={c} value={c}>{c}</option>)}
+            </select>
+          </label>
+          <label><span style={labelStyle}>{t.validity}</span><input type="number" style={inputStyle} value={validityDays} min={1} onChange={(e) => setValidityDays(Number(e.target.value))} /></label>
+        </div>
+      </div>
+
+      {items.length === 0 && <p style={{ color: 'var(--muted)' }}>{t.empty}</p>}
+      {items.map((i) => (
+        <div key={i.id} className="card" style={{ marginBottom: '0.75rem' }}>
+          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'end' }}>
+            <label style={{ flex: '2 1 200px' }}>
+              <span style={labelStyle}>{t.description}</span>
+              <input style={inputStyle} value={i.desc} onChange={(e) => updateItem(i.id, { desc: e.target.value })} />
+            </label>
+            <label style={{ flex: '0 0 80px' }}>
+              <span style={labelStyle}>{t.qty}</span>
+              <input type="number" style={inputStyle} value={i.qty} min={0} step={0.1} onChange={(e) => updateItem(i.id, { qty: Number(e.target.value) })} />
+            </label>
+            <label style={{ flex: '0 0 70px' }}>
+              <span style={labelStyle}>{t.unit}</span>
+              <input style={inputStyle} value={i.unit} onChange={(e) => updateItem(i.id, { unit: e.target.value })} />
+            </label>
+            <label style={{ flex: '0 0 110px' }}>
+              <span style={labelStyle}>{t.unitPrice}</span>
+              <input type="number" style={inputStyle} value={i.unitPrice} min={0} step={1} onChange={(e) => updateItem(i.id, { unitPrice: Number(e.target.value) })} />
+            </label>
+            <span style={{ fontWeight: 700, whiteSpace: 'nowrap' }} dir="ltr">
+              {fmt(i.qty * i.unitPrice, 0)} {currency}
+            </span>
+            <button type="button" onClick={() => setItems((prev) => prev.filter((x) => x.id !== i.id))}>
+              {t.remove}
+            </button>
+          </div>
+        </div>
+      ))}
+
+      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '1rem' }}>
+        <button
+          type="button"
+          className="primary"
+          onClick={() => {
+            setItems((prev) => [...prev, { id: nextId, desc: '', qty: 1, unit: 'm²', unitPrice: 0 }])
+            setNextId((n) => n + 1)
+          }}
+        >
+          {t.addItem}
+        </button>
+        {props.initialItems && props.initialItems.length > 0 && (
+          <button type="button" onClick={importBoq}>{t.importBoq}</button>
+        )}
+      </div>
+
+      <div className="card" style={{ marginBottom: '1rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '0.75rem' }}>
+          <label><span style={labelStyle}>{t.profit}</span><input type="number" style={inputStyle} value={profitPct} min={0} step={1} onChange={(e) => setProfitPct(Number(e.target.value))} /></label>
+          <label><span style={labelStyle}>{t.vat}</span><input type="number" style={inputStyle} value={vatPct} min={0} step={1} onChange={(e) => setVatPct(Number(e.target.value))} /></label>
+        </div>
+        <p style={{ color: 'var(--muted)', fontSize: '0.85rem', margin: '0.5rem 0 0' }}>{t.vatDefault}</p>
+        <ul style={{ margin: '0.75rem 0 0', paddingInlineStart: 0, listStyle: 'none' }}>
+          <li style={{ display: 'flex', justifyContent: 'space-between' }}><span>{t.subtotal}</span><strong dir="ltr">{fmt(subtotal, 0)} {currency}</strong></li>
+          <li style={{ display: 'flex', justifyContent: 'space-between' }}><span>{t.profitAmount} ({profitPct}%)</span><strong dir="ltr">{fmt(profitAmount, 0)} {currency}</strong></li>
+          <li style={{ display: 'flex', justifyContent: 'space-between' }}><span>{t.vatAmount} ({vatPct}%)</span><strong dir="ltr">{fmt(vatAmount, 0)} {currency}</strong></li>
+          <li style={{ display: 'flex', justifyContent: 'space-between', borderTop: '1px solid var(--border)', paddingTop: '0.4rem', marginTop: '0.4rem' }}><span>{t.grand}</span><strong dir="ltr">{fmt(grand, 0)} {currency}</strong></li>
+        </ul>
+        <label style={{ display: 'block', marginTop: '0.75rem' }}>
+          <span style={labelStyle}>{t.notes}</span>
+          <input style={inputStyle} value={notes} onChange={(e) => setNotes(e.target.value)} />
+        </label>
+      </div>
+
+      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+        <a
+          href={`https://wa.me/?text=${encodeURIComponent(shareText)}`}
+          target="_blank"
+          rel="noreferrer"
+        >
+          <button type="button" className="gold">{t.shareWa}</button>
+        </a>
+        <button type="button" onClick={printPdf}>{t.printPdf}</button>
+        <button type="button" onClick={exportExcel}>{t.exportXl}</button>
+        {props.onCreateCertificate && (
+          <button
+            type="button"
+            className="primary"
+            onClick={() => {
+              if (items.length === 0) {
+                setMsg(t.noItems)
+                return
+              }
+              props.onCreateCertificate!(quoteData())
+              setMsg(t.certDone)
+            }}
+          >
+            {t.createCert}
+          </button>
+        )}
+        {props.onSave && (
+          <button type="button" onClick={() => props.onSave!(quoteData())}>{t.save}</button>
+        )}
+      </div>
+      {msg && <p style={{ color: 'var(--muted)' }}>{msg}</p>}
+    </div>
+  )
+}
+
+export const MODULE = {
+  id: 'quotes',
+  navSection: 'tools' as const,
+  order: 11,
+  titleKey: 'navQuotes',
+  component: QuotesModule,
+}

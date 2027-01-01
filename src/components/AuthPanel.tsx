@@ -1,1 +1,183 @@
-Ly8gQXV0aCBwYW5lbDogbG9naW4gLyBzaWdudXAgKGZpcnN0IGFjY291bnQgPSBhZG1pbikgLyBndWVzdCAvIHJlY292ZXJ5IGNvZGUuCi8vIFJlY292ZXJ5IGNvZGUgaXMgc2hvd24gT05DRSBhdCBzaWdudXA7IG9ubHkgaXRzIFNIQS0yNTYgaGFzaCBpcyBzdG9yZWQuCmltcG9ydCB7IHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgRGljdCwgTGFuZyB9IGZyb20gJy4uL2kxOG4vaW5kZXgudHMnCmltcG9ydCB7IGF1dGgsIHR5cGUgU2Vzc2lvbiB9IGZyb20gJy4uL2F1dGgvYXV0aC50cycKCmludGVyZmFjZSBQcm9wcyB7CiAgdDogRGljdAogIGxhbmc6IExhbmcKICBvblNlc3Npb246IChzOiBTZXNzaW9uKSA9PiB2b2lkCn0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEF1dGhQYW5lbCh7IHQsIG9uU2Vzc2lvbiB9OiBQcm9wcykgewogIGNvbnN0IFttb2RlLCBzZXRNb2RlXSA9IHVzZVN0YXRlPCdsb2dpbicgfCAnc2lnbnVwJyB8ICdyZWNvdmVyeSc+KCdsb2dpbicpCiAgY29uc3QgW2VtYWlsLCBzZXRFbWFpbF0gPSB1c2VTdGF0ZSgnJykKICBjb25zdCBbcGFzc3dvcmQsIHNldFBhc3N3b3JkXSA9IHVzZVN0YXRlKCcnKQogIGNvbnN0IFtuZXdQYXNzd29yZCwgc2V0TmV3UGFzc3dvcmRdID0gdXNlU3RhdGUoJycpCiAgY29uc3QgW2NvZGUsIHNldENvZGVdID0gdXNlU3RhdGUoJycpCiAgY29uc3QgW2Vycm9yLCBzZXRFcnJvcl0gPSB1c2VTdGF0ZSgnJykKICBjb25zdCBbcmVjb3ZlcnlDb2RlLCBzZXRSZWNvdmVyeUNvZGVdID0gdXNlU3RhdGU8c3RyaW5nIHwgbnVsbD4obnVsbCkKICBjb25zdCBbY29kZVZlcmlmaWVkLCBzZXRDb2RlVmVyaWZpZWRdID0gdXNlU3RhdGUoZmFsc2UpCiAgY29uc3QgW2RvbmUsIHNldERvbmVdID0gdXNlU3RhdGUoJycpCgogIGFzeW5jIGZ1bmN0aW9uIHN1Ym1pdChlOiBSZWFjdC5Gb3JtRXZlbnQpIHsKICAgIGUucHJldmVudERlZmF1bHQoKQogICAgc2V0RXJyb3IoJycpCiAgICBzZXREb25lKCcnKQogICAgdHJ5IHsKICAgICAgaWYgKG1vZGUgPT09ICdzaWdudXAnKSB7CiAgICAgICAgY29uc3QgeyByZWNvdmVyeUNvZGU6IHJjIH0gPSBhd2FpdCBhdXRoLnNpZ251cChlbWFpbCwgcGFzc3dvcmQpCiAgICAgICAgc2V0UmVjb3ZlcnlDb2RlKHJjKQogICAgICAgIHNldERvbmUodC5hdXRoU2lnbnVwT2spCiAgICAgICAgb25TZXNzaW9uKHsgYWNjb3VudElkOiAnJywgZW1haWw6IGVtYWlsLnRyaW0oKS50b0xvd2VyQ2FzZSgpLCBpc0FkbWluOiB0cnVlLCBndWVzdDogZmFsc2UgfSkKICAgICAgfSBlbHNlIGlmIChtb2RlID09PSAnbG9naW4nKSB7CiAgICAgICAgY29uc3QgYWNjID0gYXdhaXQgYXV0aC5sb2dpbihlbWFpbCwgcGFzc3dvcmQpCiAgICAgICAgb25TZXNzaW9uKHsgYWNjb3VudElkOiBhY2MuaWQsIGVtYWlsOiBhY2MuZW1haWwsIGlzQWRtaW46IGFjYy5pc0FkbWluLCBndWVzdDogZmFsc2UgfSkKICAgICAgfQogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIGNvbnN0IG1zZyA9IGVyciBpbnN0YW5jZW9mIEVycm9yID8gZXJyLm1lc3NhZ2UgOiAnJwogICAgICBzZXRFcnJvcigKICAgICAgICBtc2cgPT09ICd3ZWFrLXBhc3N3b3JkJyA/IHQuYXV0aFdlYWtQYXNzd29yZAogICAgICAgIDogbXNnID09PSAnZW1haWwtZXhpc3RzJyA/IHQuYXV0aEVtYWlsRXhpc3RzCiAgICAgICAgOiBtc2cgPT09ICdpbnZhbGlkLWVtYWlsJyA/IHQuYXV0aEludmFsaWRFbWFpbAogICAgICAgIDogdC5hdXRoSW52YWxpZCwKICAgICAgKQogICAgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gZ3Vlc3QoKSB7CiAgICBjb25zdCBzID0gYXdhaXQgYXV0aC5sb2dpbkd1ZXN0KCkKICAgIG9uU2Vzc2lvbihzKQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gdmVyaWZ5Q29kZSgpIHsKICAgIHNldEVycm9yKCcnKQogICAgY29uc3Qgb2sgPSBhd2FpdCBhdXRoLnZlcmlmeVJlY292ZXJ5Q29kZShlbWFpbCwgY29kZSkKICAgIGlmIChvaykgewogICAgICBzZXRDb2RlVmVyaWZpZWQodHJ1ZSkKICAgICAgc2V0RG9uZSh0LmF1dGhSZWNvdmVyeU9rKQogICAgfSBlbHNlIHsKICAgICAgc2V0RXJyb3IodC5hdXRoUmVjb3ZlcnlCYWQpCiAgICB9CiAgfQoKICBhc3luYyBmdW5jdGlvbiByZXNldFBhc3N3b3JkKCkgewogICAgc2V0RXJyb3IoJycpCiAgICB0cnkgewogICAgICBjb25zdCBvayA9IGF3YWl0IGF1dGgucmVzZXRQYXNzd29yZFdpdGhDb2RlKGVtYWlsLCBjb2RlLCBuZXdQYXNzd29yZCkKICAgICAgaWYgKG9rKSB7CiAgICAgICAgc2V0RG9uZSh0LmF1dGhSZXNldE9rKQogICAgICAgIHNldE1vZGUoJ2xvZ2luJykKICAgICAgICBzZXRDb2RlVmVyaWZpZWQoZmFsc2UpCiAgICAgICAgc2V0Q29kZSgnJykKICAgICAgICBzZXROZXdQYXNzd29yZCgnJykKICAgICAgfSBlbHNlIHsKICAgICAgICBzZXRFcnJvcih0LmF1dGhSZWNvdmVyeUJhZCkKICAgICAgfQogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIHNldEVycm9yKGVyciBpbnN0YW5jZW9mIEVycm9yICYmIGVyci5tZXNzYWdlID09PSAnd2Vhay1wYXNzd29yZCcgPyB0LmF1dGhXZWFrUGFzc3dvcmQgOiB0LmF1dGhSZWNvdmVyeUJhZCkKICAgIH0KICB9CgogIHJldHVybiAoCiAgICA8c2VjdGlvbiBjbGFzc05hbWU9ImNhcmQiIHN0eWxlPXt7IG1heFdpZHRoOiA0ODAsIG1hcmdpbjogJzAgYXV0bycgfX0+CiAgICAgIDxoMT57dC5hdXRoVGl0bGV9PC9oMT4KICAgICAgPHAgc3R5bGU9e3sgY29sb3I6ICd2YXIoLS1tdXRlZCknIH19Pnt0LmF1dGhTdWJ0aXRsZX08L3A+CgogICAgICB7bW9kZSAhPT0gJ3JlY292ZXJ5JyAmJiAoCiAgICAgICAgPGZvcm0gb25TdWJtaXQ9e3N1Ym1pdH0+CiAgICAgICAgICA8bGFiZWwgc3R5bGU9e3sgZGlzcGxheTogJ2Jsb2NrJywgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfX0+CiAgICAgICAgICAgIHt0LmF1dGhFbWFpbH0KICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgdHlwZT0iZW1haWwiIHJlcXVpcmVkIHZhbHVlPXtlbWFpbH0gb25DaGFuZ2U9eyhlKSA9PiBzZXRFbWFpbChlLnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgc3R5bGU9e3sgZGlzcGxheTogJ2Jsb2NrJywgd2lkdGg6ICcxMDAlJywgcGFkZGluZzogJzAuNXJlbScsIG1hcmdpblRvcDogJzAuMjVyZW0nIH19CiAgICAgICAgICAgICAgZGlyPSJsdHIiCiAgICAgICAgICAgIC8+CiAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgPGxhYmVsIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIG1hcmdpbkJvdHRvbTogJzAuNzVyZW0nIH19PgogICAgICAgICAgICB7dC5hdXRoUGFzc3dvcmR9CiAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgIHR5cGU9InBhc3N3b3JkIiByZXF1aXJlZCB2YWx1ZT17cGFzc3dvcmR9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0UGFzc3dvcmQoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgICAgIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIHdpZHRoOiAnMTAwJScsIHBhZGRpbmc6ICcwLjVyZW0nLCBtYXJnaW5Ub3A6ICcwLjI1cmVtJyB9fQogICAgICAgICAgICAgIGRpcj0ibHRyIgogICAgICAgICAgICAvPgogICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgIDxidXR0b24gdHlwZT0ic3VibWl0IiBjbGFzc05hbWU9InByaW1hcnkiIHN0eWxlPXt7IHdpZHRoOiAnMTAwJScgfX0+CiAgICAgICAgICAgIHttb2RlID09PSAnc2lnbnVwJyA/IHQuYXV0aFNpZ251cCA6IHQuYXV0aExvZ2luQnRufQogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9mb3JtPgogICAgICApfQoKICAgICAge21vZGUgPT09ICdyZWNvdmVyeScgJiYgKAogICAgICAgIDxkaXY+CiAgICAgICAgICA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLW11dGVkKScgfX0+e3QuYXV0aFJlY292ZXJ5SGludH08L3A+CiAgICAgICAgICA8bGFiZWwgc3R5bGU9e3sgZGlzcGxheTogJ2Jsb2NrJywgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfX0+CiAgICAgICAgICAgIHt0LmF1dGhFbWFpbH0KICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgdHlwZT0iZW1haWwiIHJlcXVpcmVkIHZhbHVlPXtlbWFpbH0gb25DaGFuZ2U9eyhlKSA9PiBzZXRFbWFpbChlLnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgc3R5bGU9e3sgZGlzcGxheTogJ2Jsb2NrJywgd2lkdGg6ICcxMDAlJywgcGFkZGluZzogJzAuNXJlbScsIG1hcmdpblRvcDogJzAuMjVyZW0nIH19CiAgICAgICAgICAgICAgZGlyPSJsdHIiCiAgICAgICAgICAgIC8+CiAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgPGxhYmVsIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIG1hcmdpbkJvdHRvbTogJzAuNzVyZW0nIH19PgogICAgICAgICAgICB7dC5hdXRoUmVjb3ZlcnlDb2RlfQogICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICB2YWx1ZT17Y29kZX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRDb2RlKGUudGFyZ2V0LnZhbHVlLnRvVXBwZXJDYXNlKCkpfQogICAgICAgICAgICAgIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIHdpZHRoOiAnMTAwJScsIHBhZGRpbmc6ICcwLjVyZW0nLCBtYXJnaW5Ub3A6ICcwLjI1cmVtJyB9fQogICAgICAgICAgICAgIGRpcj0ibHRyIiBwbGFjZWhvbGRlcj0iWFhYWC1YWFhYIgogICAgICAgICAgICAvPgogICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgIHshY29kZVZlcmlmaWVkID8gKAogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJwcmltYXJ5IiBzdHlsZT17eyB3aWR0aDogJzEwMCUnIH19IG9uQ2xpY2s9eygpID0+IHZvaWQgdmVyaWZ5Q29kZSgpfT4KICAgICAgICAgICAgICB7dC5hdXRoUmVjb3ZlcnlWZXJpZnl9CiAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgKSA6ICgKICAgICAgICAgICAgPD4KICAgICAgICAgICAgICA8bGFiZWwgc3R5bGU9e3sgZGlzcGxheTogJ2Jsb2NrJywgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfX0+CiAgICAgICAgICAgICAgICB7dC5hdXRoTmV3UGFzc3dvcmR9CiAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgdHlwZT0icGFzc3dvcmQiIHZhbHVlPXtuZXdQYXNzd29yZH0gb25DaGFuZ2U9eyhlKSA9PiBzZXROZXdQYXNzd29yZChlLnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgICAgIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIHdpZHRoOiAnMTAwJScsIHBhZGRpbmc6ICcwLjVyZW0nLCBtYXJnaW5Ub3A6ICcwLjI1cmVtJyB9fQogICAgICAgICAgICAgICAgICBkaXI9Imx0ciIKICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJwcmltYXJ5IiBzdHlsZT17eyB3aWR0aDogJzEwMCUnIH19IG9uQ2xpY2s9eygpID0+IHZvaWQgcmVzZXRQYXNzd29yZCgpfT4KICAgICAgICAgICAgICAgIHt0LnNhdmV9CiAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgIDwvPgogICAgICAgICAgKX0KICAgICAgICA8L2Rpdj4KICAgICAgKX0KCiAgICAgIHtlcnJvciAmJiA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLWRhbmdlciknLCBmb250V2VpZ2h0OiA3MDAgfX0gcm9sZT0iYWxlcnQiPntlcnJvcn08L3A+fQogICAgICB7ZG9uZSAmJiA8cCBzdHlsZT17eyBjb2xvcjogJ2dyZWVuJywgZm9udFdlaWdodDogNzAwIH19IHJvbGU9InN0YXR1cyI+e2RvbmV9PC9wPn0KCiAgICAgIHtyZWNvdmVyeUNvZGUgJiYgKAogICAgICAgIDxkaXYgc3R5bGU9e3sgYm9yZGVyOiAnMnB4IHNvbGlkIHZhcigtLWdvbGQpJywgYm9yZGVyUmFkaXVzOiA4LCBwYWRkaW5nOiAnMC43NXJlbScsIG1hcmdpblRvcDogJzFyZW0nIH19PgogICAgICAgICAgPHAgc3R5bGU9e3sgbWFyZ2luOiAnMCAwIDAuMjVyZW0nIH19PjxzdHJvbmc+e3QuYXV0aFJlY292ZXJ5Q29kZX08L3N0cm9uZz48L3A+CiAgICAgICAgICA8Y29kZSBzdHlsZT17eyBmb250U2l6ZTogJzEuMjVyZW0nLCBsZXR0ZXJTcGFjaW5nOiAnMC4xZW0nIH19IGRpcj0ibHRyIj57cmVjb3ZlcnlDb2RlfTwvY29kZT4KICAgICAgICAgIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tZGFuZ2VyKScsIG1hcmdpbjogJzAuNXJlbSAwIDAnIH19Pnt0LmF1dGhSZWNvdmVyeVNob3dPbmNlfTwvcD4KICAgICAgICA8L2Rpdj4KICAgICAgKX0KCiAgICAgIDxkaXYgc3R5bGU9e3sgZGlzcGxheTogJ2ZsZXgnLCBnYXA6ICcwLjVyZW0nLCBmbGV4V3JhcDogJ3dyYXAnLCBtYXJnaW5Ub3A6ICcxcmVtJyB9fT4KICAgICAgICB7bW9kZSA9PT0gJ2xvZ2luJyAmJiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17KCkgPT4gc2V0TW9kZSgnc2lnbnVwJyl9Pnt0LmF1dGhOb0FjY291bnR9PC9idXR0b24+CiAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXsoKSA9PiBzZXRNb2RlKCdyZWNvdmVyeScpfT57dC5hdXRoRm9yZ290fTwvYnV0dG9uPgogICAgICAgICAgPC8+CiAgICAgICAgKX0KICAgICAgICB7bW9kZSAhPT0gJ2xvZ2luJyAmJiAoCiAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17KCkgPT4gc2V0TW9kZSgnbG9naW4nKX0+e3QuYXV0aEhhdmVBY2NvdW50fTwvYnV0dG9uPgogICAgICAgICl9CiAgICAgIDwvZGl2PgoKICAgICAgPGhyIHN0eWxlPXt7IG1hcmdpbjogJzFyZW0gMCcsIGJvcmRlckNvbG9yOiAndmFyKC0tYm9yZGVyKScgfX0gLz4KICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0iZ29sZCIgc3R5bGU9e3sgd2lkdGg6ICcxMDAlJyB9fSBvbkNsaWNrPXsoKSA9PiB2b2lkIGd1ZXN0KCl9PgogICAgICAgIHt0LmF1dGhHdWVzdEJ0bn0KICAgICAgPC9idXR0b24+CiAgICAgIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tbXV0ZWQpJywgZm9udFNpemU6ICcwLjg1cmVtJyB9fT57dC5hdXRoR3Vlc3ROb3RlfTwvcD4KICAgIDwvc2VjdGlvbj4KICApCn0K
+// Auth panel: login / signup (first account = admin) / guest / recovery code.
+// Recovery code is shown ONCE at signup; only its SHA-256 hash is stored.
+import { useState } from 'react'
+import type { Dict, Lang } from '../i18n/index.ts'
+import { auth, type Session } from '../auth/auth.ts'
+
+interface Props {
+  t: Dict
+  lang: Lang
+  onSession: (s: Session) => void
+}
+
+export default function AuthPanel({ t, onSession }: Props) {
+  const [mode, setMode] = useState<'login' | 'signup' | 'recovery'>('login')
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [newPassword, setNewPassword] = useState('')
+  const [code, setCode] = useState('')
+  const [error, setError] = useState('')
+  const [recoveryCode, setRecoveryCode] = useState<string | null>(null)
+  const [codeVerified, setCodeVerified] = useState(false)
+  const [done, setDone] = useState('')
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault()
+    setError('')
+    setDone('')
+    try {
+      if (mode === 'signup') {
+        const { recoveryCode: rc } = await auth.signup(email, password)
+        setRecoveryCode(rc)
+        setDone(t.authSignupOk)
+        onSession({ accountId: '', email: email.trim().toLowerCase(), isAdmin: true, guest: false })
+      } else if (mode === 'login') {
+        const acc = await auth.login(email, password)
+        onSession({ accountId: acc.id, email: acc.email, isAdmin: acc.isAdmin, guest: false })
+      }
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : ''
+      setError(
+        msg === 'weak-password' ? t.authWeakPassword
+        : msg === 'email-exists' ? t.authEmailExists
+        : msg === 'invalid-email' ? t.authInvalidEmail
+        : t.authInvalid,
+      )
+    }
+  }
+
+  async function guest() {
+    const s = await auth.loginGuest()
+    onSession(s)
+  }
+
+  async function verifyCode() {
+    setError('')
+    const ok = await auth.verifyRecoveryCode(email, code)
+    if (ok) {
+      setCodeVerified(true)
+      setDone(t.authRecoveryOk)
+    } else {
+      setError(t.authRecoveryBad)
+    }
+  }
+
+  async function resetPassword() {
+    setError('')
+    try {
+      const ok = await auth.resetPasswordWithCode(email, code, newPassword)
+      if (ok) {
+        setDone(t.authResetOk)
+        setMode('login')
+        setCodeVerified(false)
+        setCode('')
+        setNewPassword('')
+      } else {
+        setError(t.authRecoveryBad)
+      }
+    } catch (err) {
+      setError(err instanceof Error && err.message === 'weak-password' ? t.authWeakPassword : t.authRecoveryBad)
+    }
+  }
+
+  return (
+    <section className="card" style={{ maxWidth: 480, margin: '0 auto' }}>
+      <h1>{t.authTitle}</h1>
+      <p style={{ color: 'var(--muted)' }}>{t.authSubtitle}</p>
+
+      {mode !== 'recovery' && (
+        <form onSubmit={submit}>
+          <label style={{ display: 'block', marginBottom: '0.75rem' }}>
+            {t.authEmail}
+            <input
+              type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
+              style={{ display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              dir="ltr"
+            />
+          </label>
+          <label style={{ display: 'block', marginBottom: '0.75rem' }}>
+            {t.authPassword}
+            <input
+              type="password" required value={password} onChange={(e) => setPassword(e.target.value)}
+              style={{ display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              dir="ltr"
+            />
+          </label>
+          <button type="submit" className="primary" style={{ width: '100%' }}>
+            {mode === 'signup' ? t.authSignup : t.authLoginBtn}
+          </button>
+        </form>
+      )}
+
+      {mode === 'recovery' && (
+        <div>
+          <p style={{ color: 'var(--muted)' }}>{t.authRecoveryHint}</p>
+          <label style={{ display: 'block', marginBottom: '0.75rem' }}>
+            {t.authEmail}
+            <input
+              type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
+              style={{ display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              dir="ltr"
+            />
+          </label>
+          <label style={{ display: 'block', marginBottom: '0.75rem' }}>
+            {t.authRecoveryCode}
+            <input
+              value={code} onChange={(e) => setCode(e.target.value.toUpperCase())}
+              style={{ display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              dir="ltr" placeholder="XXXX-XXXX"
+            />
+          </label>
+          {!codeVerified ? (
+            <button type="button" className="primary" style={{ width: '100%' }} onClick={() => void verifyCode()}>
+              {t.authRecoveryVerify}
+            </button>
+          ) : (
+            <>
+              <label style={{ display: 'block', marginBottom: '0.75rem' }}>
+                {t.authNewPassword}
+                <input
+                  type="password" value={newPassword} onChange={(e) => setNewPassword(e.target.value)}
+                  style={{ display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+                  dir="ltr"
+                />
+              </label>
+              <button type="button" className="primary" style={{ width: '100%' }} onClick={() => void resetPassword()}>
+                {t.save}
+              </button>
+            </>
+          )}
+        </div>
+      )}
+
+      {error && <p style={{ color: 'var(--danger)', fontWeight: 700 }} role="alert">{error}</p>}
+      {done && <p style={{ color: 'green', fontWeight: 700 }} role="status">{done}</p>}
+
+      {recoveryCode && (
+        <div style={{ border: '2px solid var(--gold)', borderRadius: 8, padding: '0.75rem', marginTop: '1rem' }}>
+          <p style={{ margin: '0 0 0.25rem' }}><strong>{t.authRecoveryCode}</strong></p>
+          <code style={{ fontSize: '1.25rem', letterSpacing: '0.1em' }} dir="ltr">{recoveryCode}</code>
+          <p style={{ color: 'var(--danger)', margin: '0.5rem 0 0' }}>{t.authRecoveryShowOnce}</p>
+        </div>
+      )}
+
+      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '1rem' }}>
+        {mode === 'login' && (
+          <>
+            <button type="button" onClick={() => setMode('signup')}>{t.authNoAccount}</button>
+            <button type="button" onClick={() => setMode('recovery')}>{t.authForgot}</button>
+          </>
+        )}
+        {mode !== 'login' && (
+          <button type="button" onClick={() => setMode('login')}>{t.authHaveAccount}</button>
+        )}
+      </div>
+
+      <hr style={{ margin: '1rem 0', borderColor: 'var(--border)' }} />
+      <button type="button" className="gold" style={{ width: '100%' }} onClick={() => void guest()}>
+        {t.authGuestBtn}
+      </button>
+      <p style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>{t.authGuestNote}</p>
+    </section>
+  )
+}

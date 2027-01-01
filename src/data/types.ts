@@ -1,1 +1,331 @@
-Ly8gQ1ZFRFIgZGF0YSBtb2RlbCDigJQgbG9jYWwtZmlyc3QuIEFsbCByZWNvcmQtb25seTogdGhlIGFwcCBuZXZlciBjb21wdXRlcwovLyBiZWFyaW5nIGNhcGFjaXR5LCBuZXZlciBjZXJ0aWZpZXMgY29kZSBjb21wbGlhbmNlLCBuZXZlciBpbnZlbnRzIGVudHJpZXMuCgpleHBvcnQgdHlwZSBMYW5nID0gJ2FyJyB8ICdlbicgfCAnZXMnIHwgJ2ZyJyB8ICdoaScKCmV4cG9ydCB0eXBlIENvdW50cnlDb2RlID0KICB8ICdFRycgfCAnU0EnIHwgJ0FFJyB8ICdRQScgfCAnS1cnIHwgJ0JIJyB8ICdPTScgfCAnSk8nIHwgJ01BJwogIHwgJ0lOJyB8ICdHQicgfCAnVVMnIHwgJ0ZSJyB8ICdFUycgfCAnT1RIRVInCgpleHBvcnQgdHlwZSBMYW5kVW5pdCA9ICdmZWRkYW4nIHwgJ3FpcmF0JyB8ICdtMicgfCAnaGVjdGFyZScgfCAnZG9udW0nIHwgJ3NhaG0nCgpleHBvcnQgdHlwZSBEZXNpZ25Db2RlSWQgPQogIHwgJ0VDUDIwMycgfCAnRUNQMjAyJyB8ICdFQ1AyMDEnIHwgJ0VDUDIwNScgfCAnRUNQMjA0JwogIHwgJ1NCQzMwNCcgfCAnU0JDMzAxJyB8ICdBQ0kzMTgnIHwgJ0VDMicgfCAnRUM3JyB8ICdCUzgxMTAnIHwgJ1FDUzIwMTQnIHwgJ09USEVSJwoKZXhwb3J0IGludGVyZmFjZSBEZXNpZ25Db2RlIHsKICBpZDogRGVzaWduQ29kZUlkCiAgbGFiZWw6IHN0cmluZwogIGVkaXRpb246IHN0cmluZwogIHdpdGhkcmF3bj86IGJvb2xlYW4KfQoKZXhwb3J0IGNvbnN0IERFU0lHTl9DT0RFUzogRGVzaWduQ29kZVtdID0gWwogIHsgaWQ6ICdFQ1AyMDMnLCBsYWJlbDogJ0VDUCAyMDMg4oCUIFJlaW5mb3JjZWQgY29uY3JldGUnLCBlZGl0aW9uOiAnMjAyMCcgfSwKICB7IGlkOiAnRUNQMjAyJywgbGFiZWw6ICdFQ1AgMjAyIOKAlCBTb2lsICYgZm91bmRhdGlvbnMnLCBlZGl0aW9uOiAnMjAwMScgfSwKICB7IGlkOiAnRUNQMjAxJywgbGFiZWw6ICdFQ1AgMjAxIOKAlCBMb2FkcyAoaW5jbC4gc2Vpc21pYyBDaC4gOCknLCBlZGl0aW9uOiAnMjAxMicgfSwKICB7IGlkOiAnRUNQMjA1JywgbGFiZWw6ICdFQ1AgMjA1IOKAlCBTdGVlbCBzdHJ1Y3R1cmVzJywgZWRpdGlvbjogJzIwMDcgKExSRkQpJyB9LAogIHsgaWQ6ICdFQ1AyMDQnLCBsYWJlbDogJ0VDUCAyMDQg4oCUIE1hc29ucnknLCBlZGl0aW9uOiAnMjAwNScgfSwKICB7IGlkOiAnU0JDMzA0JywgbGFiZWw6ICdTQkMgMzA0IOKAlCBDb25jcmV0ZSAoU2F1ZGkpJywgZWRpdGlvbjogJzIwMjQnIH0sCiAgeyBpZDogJ1NCQzMwMScsIGxhYmVsOiAnU0JDIDMwMSDigJQgTG9hZHMgKFNhdWRpKScsIGVkaXRpb246ICcyMDI0JyB9LAogIHsgaWQ6ICdBQ0kzMTgnLCBsYWJlbDogJ0FDSSAzMTgg4oCUIFN0cnVjdHVyYWwgY29uY3JldGUnLCBlZGl0aW9uOiAnMzE4LTE5JyB9LAogIHsgaWQ6ICdFQzInLCBsYWJlbDogJ0V1cm9jb2RlIDIg4oCUIEVOIDE5OTItMS0xJywgZWRpdGlvbjogJzIwMDQnIH0sCiAgeyBpZDogJ0VDNycsIGxhYmVsOiAnRXVyb2NvZGUgNyDigJQgRU4gMTk5NyAoZ2VvdGVjaG5pY2FsKScsIGVkaXRpb246ICcyMDA0JyB9LAogIHsgaWQ6ICdCUzgxMTAnLCBsYWJlbDogJ0JTIDgxMTAg4oCUIFN0cnVjdHVyYWwgY29uY3JldGUnLCBlZGl0aW9uOiAnMTk5NycsIHdpdGhkcmF3bjogdHJ1ZSB9LAogIHsgaWQ6ICdRQ1MyMDE0JywgbGFiZWw6ICdRQ1MgMjAxNCDigJQgUWF0YXIgQ29uc3RydWN0aW9uIFNwZWNzJywgZWRpdGlvbjogJzIwMTQnIH0sCiAgeyBpZDogJ09USEVSJywgbGFiZWw6ICdPdGhlciAvIHByb2plY3Qgc3BlY2lmaWNhdGlvbicsIGVkaXRpb246ICcnIH0sCl0KCmV4cG9ydCB0eXBlIFByb2plY3RUeXBlID0KICB8ICdyZXNpZGVudGlhbCcgfCAnY29tbWVyY2lhbCcgfCAnaW5kdXN0cmlhbCcgfCAnaW5mcmFzdHJ1Y3R1cmUnIHwgJ290aGVyJwoKZXhwb3J0IHR5cGUgU29pbFByb2JsZW1GbGFnID0KICB8ICdleHBhbnNpdmUnIHwgJ2NvbGxhcHNpYmxlJyB8ICdzYWJraGEnIHwgJ29yZ2FuaWMnIHwgJ2ZpbGwnCiAgfCAnc3VsZmF0ZScgfCAnbGlxdWVmYWN0aW9uJwoKZXhwb3J0IGludGVyZmFjZSBTcHRSZWFkaW5nIHsKICBkZXB0aE06IG51bWJlcgogIG46IG51bWJlcgp9CgpleHBvcnQgaW50ZXJmYWNlIFNvaWxMYXllciB7CiAgaWQ6IHN0cmluZwogIHRvcE06IG51bWJlcgogIGJvdHRvbU06IG51bWJlcgogIGRlc2NyaXB0aW9uOiBzdHJpbmcKICB1c2NzOiBzdHJpbmcKfQoKZXhwb3J0IGludGVyZmFjZSBTb2lsUmVmZXJlbmNlIHsKICByZXBvcnRSZWY6IHN0cmluZwogIGF1dGhvcjogc3RyaW5nCiAgcmVwb3J0RGF0ZTogc3RyaW5nCiAgYm9yZWhvbGVzOiB7IGlkOiBzdHJpbmc7IGRlcHRoTTogbnVtYmVyIH1bXQogIGxheWVyczogU29pbExheWVyW10KICBzcHQ6IFNwdFJlYWRpbmdbXQogIHdhdGVyVGFibGVNOiBudW1iZXIgfCBudWxsCiAgd2F0ZXJUYWJsZURhdGU6IHN0cmluZwogIGZvdW5kYXRpb25UeXBlOiBzdHJpbmcKICBmb3VuZGF0aW9uRGVwdGhNOiBudW1iZXIgfCBudWxsCiAgLyoqIEFsbG93YWJsZSBiZWFyaW5nIGNhcGFjaXR5IEFTIFNUQVRFRCBpbiB0aGUgZ2VvdGVjaCByZXBvcnQg4oCUIG5ldmVyIGNvbXB1dGVkLiAqLwogIGJlYXJpbmdDYXBhY2l0eUtwYTogbnVtYmVyIHwgbnVsbAogIGJlYXJpbmdDYXBhY2l0eUF1dGhvcjogc3RyaW5nCiAgYmVhcmluZ0NhcGFjaXR5RGF0ZTogc3RyaW5nCiAgcHJvYmxlbUZsYWdzOiBTb2lsUHJvYmxlbUZsYWdbXQogIG5vdGVzOiBzdHJpbmcKfQoKZXhwb3J0IGZ1bmN0aW9uIGVtcHR5U29pbFJlZmVyZW5jZSgpOiBTb2lsUmVmZXJlbmNlIHsKICByZXR1cm4gewogICAgcmVwb3J0UmVmOiAnJywgYXV0aG9yOiAnJywgcmVwb3J0RGF0ZTogJycsCiAgICBib3JlaG9sZXM6IFtdLCBsYXllcnM6IFtdLCBzcHQ6IFtdLAogICAgd2F0ZXJUYWJsZU06IG51bGwsIHdhdGVyVGFibGVEYXRlOiAnJywKICAgIGZvdW5kYXRpb25UeXBlOiAnJywgZm91bmRhdGlvbkRlcHRoTTogbnVsbCwKICAgIGJlYXJpbmdDYXBhY2l0eUtwYTogbnVsbCwgYmVhcmluZ0NhcGFjaXR5QXV0aG9yOiAnJywgYmVhcmluZ0NhcGFjaXR5RGF0ZTogJycsCiAgICBwcm9ibGVtRmxhZ3M6IFtdLCBub3RlczogJycsCiAgfQp9CgpleHBvcnQgaW50ZXJmYWNlIFByb2plY3QgewogIGlkOiBzdHJpbmcKICBhY2NvdW50SWQ6IHN0cmluZwogIG5hbWU6IHN0cmluZwogIGxvY2F0aW9uOiBzdHJpbmcKICBjb3VudHJ5OiBDb3VudHJ5Q29kZQogIHR5cGU6IFByb2plY3RUeXBlCiAgbGFuZEFyZWE6IG51bWJlciB8IG51bGwKICBsYW5kVW5pdDogTGFuZFVuaXQKICBjb2RlOiBEZXNpZ25Db2RlSWQKICBjb2RlRWRpdGlvbjogc3RyaW5nCiAgY29kZU90aGVyVGV4dDogc3RyaW5nCiAgc29pbDogU29pbFJlZmVyZW5jZQogIGNyZWF0ZWRBdDogc3RyaW5nCiAgdXBkYXRlZEF0OiBzdHJpbmcKfQoKZXhwb3J0IHR5cGUgVHJhZGUgPQogIHwgJ2VuZ2luZWVyJyB8ICdtYXNvbicgfCAnc3RlZWxGaXhlcicgfCAnY2FycGVudGVyJyB8ICdoZWxwZXInCiAgfCAnY29uY3JldGVHYW5nJyB8ICd3ZWxkZXInIHwgJ2VsZWN0cmljaWFuJyB8ICdwbHVtYmVyJyB8ICdwYWludGVyJwogIHwgJ3NjYWZmb2xkZXInIHwgJ29wZXJhdG9yJyB8ICdzdG9yZWtlZXBlcicgfCAnc2FmZXR5T2ZmaWNlcicgfCAnb3RoZXInCgpleHBvcnQgaW50ZXJmYWNlIExhYm91clJvdyB7CiAgaWQ6IHN0cmluZwogIHRyYWRlOiBUcmFkZQogIHRyYWRlT3RoZXI6IHN0cmluZwogIGNvdW50OiBudW1iZXIKICBob3VyczogbnVtYmVyCiAgb3ZlcnRpbWVIb3VyczogbnVtYmVyCiAgc3ViY29udHJhY3Rvcjogc3RyaW5nCn0KCmV4cG9ydCBpbnRlcmZhY2UgRXF1aXBtZW50Um93IHsKICBpZDogc3RyaW5nCiAgbmFtZTogc3RyaW5nCiAgb3duZWQ6IGJvb2xlYW4KICB3b3JraW5nSG91cnM6IG51bWJlcgogIGlkbGVIb3VyczogbnVtYmVyCiAgaWRsZVJlYXNvbjogc3RyaW5nCn0KCmV4cG9ydCBpbnRlcmZhY2UgTWF0ZXJpYWxSb3cgewogIGlkOiBzdHJpbmcKICBuYW1lOiBzdHJpbmcKICBxdWFudGl0eTogbnVtYmVyCiAgdW5pdDogc3RyaW5nCiAgc3VwcGxpZXI6IHN0cmluZwogIGRlbGl2ZXJ5Tm90ZTogc3RyaW5nCiAgc3RhdHVzOiAnYWNjZXB0ZWQnIHwgJ3JlamVjdGVkJwogIHJlamVjdFJlYXNvbjogc3RyaW5nCiAgY29uc3VtZWQ6IGJvb2xlYW4KfQoKZXhwb3J0IGludGVyZmFjZSBXb3JrUm93IHsKICBpZDogc3RyaW5nCiAgc3BlY2lhbHR5OiBzdHJpbmcKICBhY3Rpdml0eTogc3RyaW5nCiAgbG9jYXRpb246IHN0cmluZwogIHF1YW50aXR5OiBudW1iZXIKICB1bml0OiBzdHJpbmcKICBjdW11bGF0aXZlOiBudW1iZXIKICBwZXJjZW50OiBudW1iZXIKICBwbGFubmVkOiBudW1iZXIKfQoKZXhwb3J0IGludGVyZmFjZSBEZWxheVJvdyB7CiAgaWQ6IHN0cmluZwogIHN0YXJ0VGltZTogc3RyaW5nCiAgZW5kVGltZTogc3RyaW5nCiAgY2F1c2U6IHN0cmluZwogIGluZm9ybWVkV2hvOiBzdHJpbmcKICBpbmZvcm1lZFdoZW46IHN0cmluZwp9CgpleHBvcnQgaW50ZXJmYWNlIEluc3BlY3Rpb25Sb3cgewogIGlkOiBzdHJpbmcKICBkZXNjcmlwdGlvbjogc3RyaW5nCiAgcmVzdWx0OiAncGFzcycgfCAnZmFpbCcgfCAncGVuZGluZycKICBzbHVtcE1tOiBudW1iZXIgfCBudWxsCiAgY3ViZXNDYXN0OiBudW1iZXIKICBjdWJlSWRzOiBzdHJpbmcKfQoKZXhwb3J0IGludGVyZmFjZSBQaG90b01ldGEgewogIGlkOiBzdHJpbmcKICBuYW1lOiBzdHJpbmcKICBkYXRhVXJsOiBzdHJpbmcKICB0YWtlbkF0OiBzdHJpbmcKICBhY3Rpdml0eVJlZjogc3RyaW5nCiAgLyoqIEdQUyBpcyBzdG9yZWQgb25seSB3aGVuIHRoZSBkZXZpY2UgcHJvdmlkZXMgaXQ7IG5ldmVyIGludmVudGVkLiAqLwogIGxhdDogbnVtYmVyIHwgbnVsbAogIGxuZzogbnVtYmVyIHwgbnVsbAp9CgpleHBvcnQgdHlwZSBTcGVjaWFsdHkgPSAnY2l2aWwnIHwgJ2VsZWN0cmljYWwnIHwgJ21lY2hhbmljYWwnIHwgJ3BsdW1iaW5nJyB8ICdvdGhlcicKCmV4cG9ydCB0eXBlIFJlcG9ydFN0YXR1cyA9ICdkcmFmdCcgfCAnc3VibWl0dGVkJyB8ICdhcHByb3ZlZCcgfCAncmVqZWN0ZWQnCgpleHBvcnQgaW50ZXJmYWNlIFJlcG9ydCB7CiAgaWQ6IHN0cmluZwogIGFjY291bnRJZDogc3RyaW5nCiAgcHJvamVjdElkOiBzdHJpbmcKICBudW1iZXI6IG51bWJlcgogIGRhdGU6IHN0cmluZwogIHNoaWZ0U3RhcnQ6IHN0cmluZwogIHNoaWZ0RW5kOiBzdHJpbmcKICBhdXRob3I6IHN0cmluZwogIGNsaWVudDogc3RyaW5nCiAgY29uc3VsdGFudDogc3RyaW5nCiAgY29udHJhY3Rvcjogc3RyaW5nCiAgd2VhdGhlckFtOiBzdHJpbmcKICB3ZWF0aGVyUG06IHN0cmluZwogIHRlbXBlcmF0dXJlQzogbnVtYmVyIHwgbnVsbAogIHJhaW5mYWxsTW06IG51bWJlciB8IG51bGwKICB3aW5kOiBzdHJpbmcKICB3ZWF0aGVySG91cnNMb3N0OiBudW1iZXIKICBsYWJvdXI6IExhYm91clJvd1tdCiAgZXF1aXBtZW50OiBFcXVpcG1lbnRSb3dbXQogIG1hdGVyaWFsczogTWF0ZXJpYWxSb3dbXQogIHdvcms6IFdvcmtSb3dbXQogIHNwZWNpYWx0aWVzOiBTcGVjaWFsdHlbXQogIGRlbGF5czogRGVsYXlSb3dbXQogIGluc3RydWN0aW9uczogc3RyaW5nCiAgcmZpczogc3RyaW5nCiAgdmlzaXRvcnM6IHN0cmluZwogIGluc3BlY3Rpb25zOiBJbnNwZWN0aW9uUm93W10KICBzYWZldHlUb29sYm94OiBzdHJpbmcKICBzYWZldHlJbmNpZGVudHM6IHN0cmluZwogIHNvaWxBc0ZvdW5kOiBzdHJpbmcKICBzb2lsV2F0ZXJNOiBudW1iZXIgfCBudWxsCiAgZm91bmRpbmdBY2NlcHRlZEJ5OiBzdHJpbmcKICBmb3VuZGluZ0FjY2VwdGVkQXQ6IHN0cmluZwogIHBob3RvczogUGhvdG9NZXRhW10KICB0b21vcnJvd1BsYW46IHN0cmluZwogIHNpZ25hdHVyZXM6IHsgbmFtZTogc3RyaW5nOyByb2xlOiBzdHJpbmc7IGF0OiBzdHJpbmcgfVtdCiAgc3RhdHVzOiBSZXBvcnRTdGF0dXMKICByZWplY3Rpb25SZWFzb246IHN0cmluZwogIGFpRHJhZnQ6IGJvb2xlYW4KICBjcmVhdGVkQXQ6IHN0cmluZwogIHVwZGF0ZWRBdDogc3RyaW5nCiAgLyoqIFZlcnNpb25lZCBjb3JyZWN0aW9ucyBhcmUgYWRkZW5kYSwgbmV2ZXIgc2lsZW50IG92ZXJ3cml0ZXMuICovCiAgYWRkZW5kYTogeyBhdDogc3RyaW5nOyBieTogc3RyaW5nOyB0ZXh0OiBzdHJpbmcgfVtdCn0KCmV4cG9ydCBpbnRlcmZhY2UgU3RvY2tJdGVtIHsKICBpZDogc3RyaW5nCiAgYWNjb3VudElkOiBzdHJpbmcKICBwcm9qZWN0SWQ6IHN0cmluZwogIG5hbWU6IHN0cmluZwogIHVuaXQ6IHN0cmluZwogIGJhbGFuY2U6IG51bWJlcgogIGxvd0F0OiBudW1iZXIKICB1cGRhdGVkQXQ6IHN0cmluZwp9CgpleHBvcnQgaW50ZXJmYWNlIEJvcUl0ZW0gewogIGlkOiBzdHJpbmcKICBhY2NvdW50SWQ6IHN0cmluZwogIHByb2plY3RJZDogc3RyaW5nCiAgY29kZTogc3RyaW5nCiAgZGVzY3JpcHRpb246IHN0cmluZwogIHVuaXQ6IHN0cmluZwogIHF0eVBsYW5uZWQ6IG51bWJlcgogIHF0eURvbmU6IG51bWJlcgogIHJhdGU6IG51bWJlcgogIHVwZGF0ZWRBdDogc3RyaW5nCn0KCmV4cG9ydCBpbnRlcmZhY2UgQ2VydGlmaWNhdGUgewogIGlkOiBzdHJpbmcKICBhY2NvdW50SWQ6IHN0cmluZwogIHByb2plY3RJZDogc3RyaW5nCiAgbnVtYmVyOiBudW1iZXIKICBkYXRlOiBzdHJpbmcKICBib3FJdGVtSWRzOiBzdHJpbmdbXQogIGFtb3VudDogbnVtYmVyCiAgdmF0UmF0ZTogbnVtYmVyCiAgdmF0QW1vdW50OiBudW1iZXIKICB0b3RhbDogbnVtYmVyCiAgc3RhdHVzOiAnZHJhZnQnIHwgJ2lzc3VlZCcgfCAncGFpZCcKICBjcmVhdGVkQXQ6IHN0cmluZwp9CgpleHBvcnQgaW50ZXJmYWNlIFF1b3RlSXRlbSB7CiAgaWQ6IHN0cmluZwogIGRlc2NyaXB0aW9uOiBzdHJpbmcKICBxdWFudGl0eTogbnVtYmVyCiAgdW5pdDogc3RyaW5nCiAgdW5pdFByaWNlOiBudW1iZXIKfQoKZXhwb3J0IGludGVyZmFjZSBRdW90ZSB7CiAgaWQ6IHN0cmluZwogIGFjY291bnRJZDogc3RyaW5nCiAgcHJvamVjdElkOiBzdHJpbmcgfCBudWxsCiAgdGl0bGU6IHN0cmluZwogIGNsaWVudDogc3RyaW5nCiAgZGF0ZTogc3RyaW5nCiAgaXRlbXM6IFF1b3RlSXRlbVtdCiAgcHJvZml0UGN0OiBudW1iZXIKICB2YXRSYXRlOiBudW1iZXIKICBzdWJ0b3RhbDogbnVtYmVyCiAgcHJvZml0QW1vdW50OiBudW1iZXIKICB2YXRBbW91bnQ6IG51bWJlcgogIHRvdGFsOiBudW1iZXIKICBzdGF0dXM6ICdkcmFmdCcgfCAnc2VudCcgfCAnYWNjZXB0ZWQnCiAgY3JlYXRlZEF0OiBzdHJpbmcKfQoKZXhwb3J0IGludGVyZmFjZSBBY2NvdW50IHsKICBpZDogc3RyaW5nCiAgZW1haWw6IHN0cmluZwogIC8qKiBTSEEtMjU2IGhleCBvZiB0aGUgcGFzc3dvcmQuIE5ldmVyIHN0b3JlIGEgcGxhaW50ZXh0IHBhc3N3b3JkLiAqLwogIHBhc3N3b3JkSGFzaDogc3RyaW5nCiAgaXNBZG1pbjogYm9vbGVhbgogIGNyZWF0ZWRBdDogc3RyaW5nCiAgLyoqIFNIQS0yNTYgaGV4IG9mIHRoZSByZWNvdmVyeSBjb2RlOyBudWxsIHdoZW4gbm8gY29kZSBpcyBzZXQuICovCiAgcmVjb3ZlcnlIYXNoOiBzdHJpbmcgfCBudWxsCiAgcmVjb3ZlcnlDcmVhdGVkQXQ6IHN0cmluZyB8IG51bGwKfQoKZXhwb3J0IHR5cGUgQ29sbGVjdGlvbk5hbWUgPQogIHwgJ3Byb2plY3RzJyB8ICdyZXBvcnRzJyB8ICdzdG9jaycgfCAnYm9xJyB8ICdjZXJ0aWZpY2F0ZXMnIHwgJ3F1b3RlcycKCmV4cG9ydCB0eXBlIEFueVJlY29yZCA9CiAgfCBQcm9qZWN0IHwgUmVwb3J0IHwgU3RvY2tJdGVtIHwgQm9xSXRlbSB8IENlcnRpZmljYXRlIHwgUXVvdGUKCmV4cG9ydCBmdW5jdGlvbiB1aWQoKTogc3RyaW5nIHsKICBpZiAodHlwZW9mIGNyeXB0byAhPT0gJ3VuZGVmaW5lZCcgJiYgJ3JhbmRvbVVVSUQnIGluIGNyeXB0bykgcmV0dXJuIGNyeXB0by5yYW5kb21VVUlEKCkKICByZXR1cm4gYGlkLSR7RGF0ZS5ub3coKS50b1N0cmluZygzNil9LSR7TWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc2xpY2UoMiwgMTApfWAKfQoKZXhwb3J0IGZ1bmN0aW9uIHRvZGF5SVNPKCk6IHN0cmluZyB7CiAgY29uc3QgZCA9IG5ldyBEYXRlKCkKICBjb25zdCB5ID0gZC5nZXRGdWxsWWVhcigpCiAgY29uc3QgbSA9IFN0cmluZyhkLmdldE1vbnRoKCkgKyAxKS5wYWRTdGFydCgyLCAnMCcpCiAgY29uc3QgZGF5ID0gU3RyaW5nKGQuZ2V0RGF0ZSgpKS5wYWRTdGFydCgyLCAnMCcpCiAgcmV0dXJuIGAke3l9LSR7bX0tJHtkYXl9YAp9CgpleHBvcnQgZnVuY3Rpb24gbm93SVNPKCk6IHN0cmluZyB7CiAgcmV0dXJuIG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKQp9Cg==
+// CVEDR data model — local-first. All record-only: the app never computes
+// bearing capacity, never certifies code compliance, never invents entries.
+
+export type Lang = 'ar' | 'en' | 'es' | 'fr' | 'hi'
+
+export type CountryCode =
+  | 'EG' | 'SA' | 'AE' | 'QA' | 'KW' | 'BH' | 'OM' | 'JO' | 'MA'
+  | 'IN' | 'GB' | 'US' | 'FR' | 'ES' | 'OTHER'
+
+export type LandUnit = 'feddan' | 'qirat' | 'm2' | 'hectare' | 'donum' | 'sahm'
+
+export type DesignCodeId =
+  | 'ECP203' | 'ECP202' | 'ECP201' | 'ECP205' | 'ECP204'
+  | 'SBC304' | 'SBC301' | 'ACI318' | 'EC2' | 'EC7' | 'BS8110' | 'QCS2014' | 'OTHER'
+
+export interface DesignCode {
+  id: DesignCodeId
+  label: string
+  edition: string
+  withdrawn?: boolean
+}
+
+export const DESIGN_CODES: DesignCode[] = [
+  { id: 'ECP203', label: 'ECP 203 — Reinforced concrete', edition: '2020' },
+  { id: 'ECP202', label: 'ECP 202 — Soil & foundations', edition: '2001' },
+  { id: 'ECP201', label: 'ECP 201 — Loads (incl. seismic Ch. 8)', edition: '2012' },
+  { id: 'ECP205', label: 'ECP 205 — Steel structures', edition: '2007 (LRFD)' },
+  { id: 'ECP204', label: 'ECP 204 — Masonry', edition: '2005' },
+  { id: 'SBC304', label: 'SBC 304 — Concrete (Saudi)', edition: '2024' },
+  { id: 'SBC301', label: 'SBC 301 — Loads (Saudi)', edition: '2024' },
+  { id: 'ACI318', label: 'ACI 318 — Structural concrete', edition: '318-19' },
+  { id: 'EC2', label: 'Eurocode 2 — EN 1992-1-1', edition: '2004' },
+  { id: 'EC7', label: 'Eurocode 7 — EN 1997 (geotechnical)', edition: '2004' },
+  { id: 'BS8110', label: 'BS 8110 — Structural concrete', edition: '1997', withdrawn: true },
+  { id: 'QCS2014', label: 'QCS 2014 — Qatar Construction Specs', edition: '2014' },
+  { id: 'OTHER', label: 'Other / project specification', edition: '' },
+]
+
+export type ProjectType =
+  | 'residential' | 'commercial' | 'industrial' | 'infrastructure' | 'other'
+
+export type SoilProblemFlag =
+  | 'expansive' | 'collapsible' | 'sabkha' | 'organic' | 'fill'
+  | 'sulfate' | 'liquefaction'
+
+export interface SptReading {
+  depthM: number
+  n: number
+}
+
+export interface SoilLayer {
+  id: string
+  topM: number
+  bottomM: number
+  description: string
+  uscs: string
+}
+
+export interface SoilReference {
+  reportRef: string
+  author: string
+  reportDate: string
+  boreholes: { id: string; depthM: number }[]
+  layers: SoilLayer[]
+  spt: SptReading[]
+  waterTableM: number | null
+  waterTableDate: string
+  foundationType: string
+  foundationDepthM: number | null
+  /** Allowable bearing capacity AS STATED in the geotech report — never computed. */
+  bearingCapacityKpa: number | null
+  bearingCapacityAuthor: string
+  bearingCapacityDate: string
+  problemFlags: SoilProblemFlag[]
+  notes: string
+}
+
+export function emptySoilReference(): SoilReference {
+  return {
+    reportRef: '', author: '', reportDate: '',
+    boreholes: [], layers: [], spt: [],
+    waterTableM: null, waterTableDate: '',
+    foundationType: '', foundationDepthM: null,
+    bearingCapacityKpa: null, bearingCapacityAuthor: '', bearingCapacityDate: '',
+    problemFlags: [], notes: '',
+  }
+}
+
+export interface Project {
+  id: string
+  accountId: string
+  name: string
+  location: string
+  country: CountryCode
+  type: ProjectType
+  landArea: number | null
+  landUnit: LandUnit
+  code: DesignCodeId
+  codeEdition: string
+  codeOtherText: string
+  soil: SoilReference
+  createdAt: string
+  updatedAt: string
+}
+
+export type Trade =
+  | 'engineer' | 'mason' | 'steelFixer' | 'carpenter' | 'helper'
+  | 'concreteGang' | 'welder' | 'electrician' | 'plumber' | 'painter'
+  | 'scaffolder' | 'operator' | 'storekeeper' | 'safetyOfficer' | 'other'
+
+export interface LabourRow {
+  id: string
+  trade: Trade
+  tradeOther: string
+  count: number
+  hours: number
+  overtimeHours: number
+  subcontractor: string
+}
+
+export interface EquipmentRow {
+  id: string
+  name: string
+  owned: boolean
+  workingHours: number
+  idleHours: number
+  idleReason: string
+}
+
+export interface MaterialRow {
+  id: string
+  name: string
+  quantity: number
+  unit: string
+  supplier: string
+  deliveryNote: string
+  status: 'accepted' | 'rejected'
+  rejectReason: string
+  consumed: boolean
+}
+
+export interface WorkRow {
+  id: string
+  specialty: string
+  activity: string
+  location: string
+  quantity: number
+  unit: string
+  cumulative: number
+  percent: number
+  planned: number
+}
+
+export interface DelayRow {
+  id: string
+  startTime: string
+  endTime: string
+  cause: string
+  informedWho: string
+  informedWhen: string
+}
+
+export interface InspectionRow {
+  id: string
+  description: string
+  result: 'pass' | 'fail' | 'pending'
+  slumpMm: number | null
+  cubesCast: number
+  cubeIds: string
+}
+
+export interface PhotoMeta {
+  id: string
+  name: string
+  dataUrl: string
+  takenAt: string
+  activityRef: string
+  /** GPS is stored only when the device provides it; never invented. */
+  lat: number | null
+  lng: number | null
+}
+
+export type Specialty = 'civil' | 'electrical' | 'mechanical' | 'plumbing' | 'other'
+
+export type ReportStatus = 'draft' | 'submitted' | 'approved' | 'rejected'
+
+export interface Report {
+  id: string
+  accountId: string
+  projectId: string
+  number: number
+  date: string
+  shiftStart: string
+  shiftEnd: string
+  author: string
+  client: string
+  consultant: string
+  contractor: string
+  weatherAm: string
+  weatherPm: string
+  temperatureC: number | null
+  rainfallMm: number | null
+  wind: string
+  weatherHoursLost: number
+  labour: LabourRow[]
+  equipment: EquipmentRow[]
+  materials: MaterialRow[]
+  work: WorkRow[]
+  specialties: Specialty[]
+  delays: DelayRow[]
+  instructions: string
+  rfis: string
+  visitors: string
+  inspections: InspectionRow[]
+  safetyToolbox: string
+  safetyIncidents: string
+  soilAsFound: string
+  soilWaterM: number | null
+  foundingAcceptedBy: string
+  foundingAcceptedAt: string
+  photos: PhotoMeta[]
+  tomorrowPlan: string
+  signatures: { name: string; role: string; at: string }[]
+  status: ReportStatus
+  rejectionReason: string
+  aiDraft: boolean
+  createdAt: string
+  updatedAt: string
+  /** Versioned corrections are addenda, never silent overwrites. */
+  addenda: { at: string; by: string; text: string }[]
+}
+
+export interface StockItem {
+  id: string
+  accountId: string
+  projectId: string
+  name: string
+  unit: string
+  balance: number
+  lowAt: number
+  updatedAt: string
+}
+
+export interface BoqItem {
+  id: string
+  accountId: string
+  projectId: string
+  code: string
+  description: string
+  unit: string
+  qtyPlanned: number
+  qtyDone: number
+  rate: number
+  updatedAt: string
+}
+
+export interface Certificate {
+  id: string
+  accountId: string
+  projectId: string
+  number: number
+  date: string
+  boqItemIds: string[]
+  amount: number
+  vatRate: number
+  vatAmount: number
+  total: number
+  status: 'draft' | 'issued' | 'paid'
+  createdAt: string
+}
+
+export interface QuoteItem {
+  id: string
+  description: string
+  quantity: number
+  unit: string
+  unitPrice: number
+}
+
+export interface Quote {
+  id: string
+  accountId: string
+  projectId: string | null
+  title: string
+  client: string
+  date: string
+  items: QuoteItem[]
+  profitPct: number
+  vatRate: number
+  subtotal: number
+  profitAmount: number
+  vatAmount: number
+  total: number
+  status: 'draft' | 'sent' | 'accepted'
+  createdAt: string
+}
+
+export interface Account {
+  id: string
+  email: string
+  /** SHA-256 hex of the password. Never store a plaintext password. */
+  passwordHash: string
+  isAdmin: boolean
+  createdAt: string
+  /** SHA-256 hex of the recovery code; null when no code is set. */
+  recoveryHash: string | null
+  recoveryCreatedAt: string | null
+}
+
+export type CollectionName =
+  | 'projects' | 'reports' | 'stock' | 'boq' | 'certificates' | 'quotes'
+
+export type AnyRecord =
+  | Project | Report | StockItem | BoqItem | Certificate | Quote
+
+export function uid(): string {
+  if (typeof crypto !== 'undefined' && 'randomUUID' in crypto) return crypto.randomUUID()
+  return `id-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`
+}
+
+export function todayISO(): string {
+  const d = new Date()
+  const y = d.getFullYear()
+  const m = String(d.getMonth() + 1).padStart(2, '0')
+  const day = String(d.getDate()).padStart(2, '0')
+  return `${y}-${m}-${day}`
+}
+
+export function nowISO(): string {
+  return new Date().toISOString()
+}

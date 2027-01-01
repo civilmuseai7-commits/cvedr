@@ -1,1 +1,217 @@
-Ly8gQ1ZFRFIg4oCUIEFib3V0IG1vZHVsZTogItmG2KjYsNmHINi52YYg2YPZitmBINiq2YUg2KjZhtin2KEg2KfZhNmF2YjZgti5Ii4KLy8gRm9vdGVyIGxpbmssIHZpc2libGUgdG8gZXZlcnlvbmUgaW5jbHVkaW5nIGd1ZXN0cy4gU2VsZi1jb250YWluZWQ6IGl0Ci8vIGltcG9ydHMgbm90aGluZyBmcm9tIHNyYy9kYXRhLyo7IGl0IG9ubHkgbmVlZHMgdGhlIGN1cnJlbnQgbGFuZ3VhZ2UsCi8vIHdoaWNoIHRoZSBpbnRlZ3JhdGlvbiBwaGFzZSBwYXNzZXMgYXMgYSBwcm9wIChmYWxscyBiYWNrIHRvCi8vIGRvY3VtZW50LmRvY3VtZW50RWxlbWVudC5sYW5nLCB0aGVuIEFyYWJpYykuCi8vIEluc3BpcmF0aW9uIG9ubHk6IGNvbXBldGl0b3Igc2l0ZXMgYXJlIGxpc3RlZCBmb3Igc3R1ZHksIG5ldmVyIGNvcGllZC4KCmltcG9ydCB7IFNUUklOR1MgfSBmcm9tICcuL3N0cmluZ3MudHMnCgpleHBvcnQgdHlwZSBBYm91dExhbmcgPSAnYXInIHwgJ2VuJyB8ICdlcycgfCAnZnInIHwgJ2hpJwoKZXhwb3J0IGNvbnN0IE1PRFVMRSA9IHsKICBpZDogJ2Fib3V0JywKICBuYXZTZWN0aW9uOiAnc2V0dGluZ3MnIGFzIGNvbnN0LAogIG9yZGVyOiA5MCwKICB0aXRsZUtleTogJ25hdkFib3V0JywKICBjb21wb25lbnQ6IEFib3V0UGFnZSwKfQoKaW50ZXJmYWNlIFNpdGVMaW5rIHsKICBuYW1lOiBzdHJpbmcKICB1cmw6IHN0cmluZwogIG5vdGU/OiBzdHJpbmcKfQoKY29uc3QgQUlfVE9PTFM6IHN0cmluZ1tdID0gWwogICdNdXNlJywKICAnbjhuJywKICAnR2VtaW5pIChHb29nbGUgQUkgU3R1ZGlvKScsCiAgJ0dyb3EnLAogICdPcGVuUm91dGVyICsgRGVlcFNlZWsgKyBHZW1tYSAoZWFybHkgY29ycmVjdG9yLCByZXBsYWNlZCknLAogICdDbGF1ZGUnLAogICdDaGF0R1BUJywKICAnS2ltaScsCiAgJ0luc3RpbmN0JywKICAnTG92YWJsZScsCiAgJ01ldGEgQUknLAogICdHcm9rIChvcHRpb25hbCByZXZpZXdlciknLAogICdHb29nbGUgU2hlZXRzICsgR21haWwgKG9wdGlvbmFsLCBkaXNhYmxlZCknLAogICdGYWNlYm9vayDigJQgRGFpbHkgU2l0ZSBSZXBvcnQgcGFnZScsCl0KCmNvbnN0IFNJVEVTX0FSOiBTaXRlTGlua1tdID0gWwogIHsgbmFtZTogJ0NvbnN0cnVjdElOUycsIHVybDogJ2h0dHBzOi8vY29uc3RydWN0aW5zLmNvbS9zb2x1dGlvbnMvZGFpbHktc2l0ZS1yZXBvcnQtYXBwJyB9LAogIHsgbmFtZTogJ0Fya2FuICjYo9ix2YPYp9mGKScsIHVybDogJ2h0dHBzOi8vYXJrYW5jcy5jb20vYXIvcGxhdGZvcm0vZGFpbHktbG9ncycgfSwKICB7IG5hbWU6ICdTdHJ1Y3RhIOKAlCBFQSBUZWNoJywgdXJsOiAnaHR0cHM6Ly9lYXRlY2hzb2Z0d2FyZS5jb20vYXIvcHJvamVjdC5waHA/aWQ9c3RydWN0YScgfSwKICB7IG5hbWU6ICdBbC1CdW55YW4gQWwtTWFyc291cyAo2KfZhNio2YbZitin2YYg2KfZhNmF2LHYtdmI2LUpJywgdXJsOiAnaHR0cHM6Ly9hbGJ1bnlhbi5hcHAvJyB9LAogIHsgbmFtZTogJ011cWF3aWwgKNmF2YLYp9mI2YQpJywgdXJsOiAnaHR0cHM6Ly9tdXFhd2lsLnByby9hcicgfSwKICB7IG5hbWU6ICdUYTNtaXIgKNiq2LnZhdmK2LEpJywgdXJsOiAnaHR0cHM6Ly90YTNtaXIuY29tL2VuJyB9LAogIHsgbmFtZTogJ1NoZnJhaCDigJQgTWl0bWFyICjYtNmB2LHYqSAvINmF2ZDYt9mF2KfYsSknLCB1cmw6ICdodHRwczovL3NoZnJhaC5jb20vZW5naW5lZXJpbmctY29uc3RydWN0aW9uLXN5c3RlbXMvJyB9LAogIHsgbmFtZTogJ08gQUknLCB1cmw6ICdodHRwczovL29haS5zYS9hci9zZWN0b3JzL2NvbnN0cnVjdGlvbicgfSwKICB7IG5hbWU6ICdDb25zdHJ1Y3Rpb24gQnVkZHkg4oCUIEpveWJveScsIHVybDogJ2h0dHBzOi8vd3d3LmpveWJveS5hZS9hci9wcm9kdWN0cy9jb25zdHJ1Y3Rpb24tbWFuYWdlbWVudC1zb2Z0d2FyZS11YWUnIH0sCiAgeyBuYW1lOiAnSWRhcmVoICjYpdiv2KfYsdipKScsIHVybDogJ2h0dHBzOi8vcG0uaWRhcmVoLmNvbS8nIH0sCl0KCmNvbnN0IFNJVEVTX0VOOiBTaXRlTGlua1tdID0gWwogIHsgbmFtZTogJ1Jha2VuJywgdXJsOiAnaHR0cHM6Ly93d3cucmFrZW5hcHAuY29tL2ZlYXR1cmVzL2RhaWx5LXJlcG9ydHMnIH0sCiAgeyBuYW1lOiAnUHJvY29yZSAoRGFpbHkgTG9nKScsIHVybDogJ2h0dHBzOi8vd3d3LnByb2NvcmUuY29tL2ZyLWNhL3F1YWxpdGUtZXQtc2VjdXJpdGUvcmFwcG9ydC1qb3VybmFsaWVyJywgbm90ZTogJ3Byb2NvcmUuY29tJyB9LAogIHsgbmFtZTogJ0ZpZWxkd2lyZSAoSGlsdGkpJywgdXJsOiAnaHR0cHM6Ly93d3cuZmllbGR3aXJlLmNvbScgfSwKICB7IG5hbWU6ICdBdXRvZGVzayBGb3JtYSBCdWlsZCcsIHVybDogJ2h0dHBzOi8vY29uc3RydWN0aW9uLmF1dG9kZXNrLmNvbScgfSwKICB7IG5hbWU6ICdTaXRlbWF0ZSBEYXNocGl2b3QnLCB1cmw6ICdodHRwczovL3NpdGVtYXRlLmNvbScgfSwKICB7IG5hbWU6ICdIQ1NTIEhlYXZ5Sm9iJywgdXJsOiAnaHR0cHM6Ly93d3cuaGNzcy5jb20vcHJvZHVjdHMvY29uc3RydWN0aW9uLXByb2plY3QtbWFuYWdlbWVudC1zb2Z0d2FyZS8nIH0sCiAgeyBuYW1lOiAnQ29tcGFueUNhbScsIHVybDogJ2h0dHBzOi8vd3d3LmNvbnN0cnVjdGlvbnBsYWNlbWVudHMuY29tL2Jlc3QtY29uc3RydWN0aW9uLWRhaWx5LXJlcG9ydC1zb2Z0d2FyZS8nLCBub3RlOiAnY29tcGFueWNhbS5jb20gKGxpc3RlZCBpbiBjb21wYXJpc29uKScgfSwKICB7IG5hbWU6ICdDb250cmFjdG9yIEZvcmVtYW4nLCB1cmw6ICdodHRwczovL2NvbnRyYWN0b3Jmb3JlbWFuLmNvbS85LW1vYmlsZS1kYWlseS1yZXBvcnQtYXBwcy1mb3ItY29uc3RydWN0aW9uLycgfSwKICB7IG5hbWU6ICdEYWlseUJ1aWxkJywgdXJsOiAnaHR0cHM6Ly9hcHBzLmFwcGxlLmNvbS9pcS9hcHAvZGFpbHlidWlsZC1kYWlseS1yZXBvcnRzL2lkNjc1Nzg2MjIyMicgfSwKICB7IG5hbWU6ICdTaXRlIERpYXJ5IChTY3JpcHQgJiBHbyknLCB1cmw6ICdodHRwczovL2FwcHMuYXBwbGUuY29tL2lxL2FwcC9zaXRlLWRpYXJ5LWNvbnN0cnVjdGlvbi9pZDE0NTMzNzA2MTgnIH0sCl0KCmNvbnN0IFNJVEVTX0VTOiBTaXRlTGlua1tdID0gWwogIHsgbmFtZTogJ0lLRVJQIOKAlCBCaXTDoWNvcmEgZGUgb2JyYScsIHVybDogJ2h0dHBzOi8vaWtlcnAuY29tL2RvY3VtZW50YWNpb24vY29uc3RydWNjaW9uL2JpdGFjb3JhLWRlLW9icmEnIH0sCiAgeyBuYW1lOiAnQmF1VGFzaycsIHVybDogJ2h0dHBzOi8vQmF1VGFzay5kZS9lcy9mdW5jaW9uZXMvcGFydGVzLWRlLXRyYWJham8vJyB9LAogIHsgbmFtZTogJ0NhbnRpZXJlQ2FtJywgdXJsOiAnaHR0cHM6Ly9jYW50aWVyZWNhbS5jb20vZXMvJyB9LAogIHsgbmFtZTogJ0J1c2luZXNzIE9TIOKAlCBEaWFyaW8gZGUgb2JyYScsIHVybDogJ2h0dHBzOi8vYm9zLmNvZGUtNDQuY29tL2VzL2ZlYXR1cmVzL2NzLWpvdXJuYWwvJyB9LAogIHsgbmFtZTogJ0ZpZHJlbCcsIHVybDogJ2h0dHBzOi8vZmlkcmVsLmNvbS9lcy9wbGF0Zm9ybS93b3Jrc2l0ZS9zaXRlLW1hbmFnZXJzJyB9LAogIHsgbmFtZTogJ1NpdGVCb3NzJywgdXJsOiAnaHR0cHM6Ly9zaXRlYm9zcy5lcy8nIH0sCiAgeyBuYW1lOiAnS29udHJ5eCcsIHVybDogJ2h0dHBzOi8vd3d3LmtvbnRyeXguYXBwLycgfSwKICB7IG5hbWU6ICdHZW9kb2NzJywgdXJsOiAnaHR0cHM6Ly9nZW9kb2NzLmlvL2VzL2FyZWFzL2NvbnN0cnVjdGlvbicgfSwKICB7IG5hbWU6ICdCaXRhY29ySUEnLCB1cmw6ICdodHRwczovL3d3dy5mYWNlYm9vay5jb20vcmVlbC8xMDMyMjI0NzU5Mjc3NTk1LycsIG5vdGU6ICdiaXRhY29yaWEuY29tJyB9LAogIHsgbmFtZTogJ09uZUVzdGltYXRlJywgdXJsOiAnaHR0cHM6Ly9vbmVlc3RpbWF0ZS5haS9lcy9zb2Z0d2FyZS1wcmVzdXB1ZXN0b3MtY29uc3RydWNjaW9uJyB9LApdCgpjb25zdCBTSVRFU19GUjogU2l0ZUxpbmtbXSA9IFsKICB7IG5hbWU6ICdNZXRyYWsnLCB1cmw6ICdodHRwczovL21ldHJhay5haS9mci9jb25zdHJ1Y3Rpb24tZGFpbHktcmVwb3J0LXNvZnR3YXJlJyB9LAogIHsgbmFtZTogJ0NvbnN0cmlnbycsIHVybDogJ2h0dHBzOi8vY29uc3RyaWdvLmZyL3Byb2R1aXQvcmFwcG9ydHMtY2hlY2stbGlzdHMtY2hhbnRpZXInIH0sCiAgeyBuYW1lOiAnU0VESSBSZXBvcnQgKFRlYW1Qcm9qZXQpJywgdXJsOiAnaHR0cHM6Ly90ZWFtcHJvamV0LmNvbS9zZWRpLXJlcG9ydC8nIH0sCiAgeyBuYW1lOiAnUGxhbml4IFNvZnQnLCB1cmw6ICdodHRwczovL3d3dy5wbGFuaXgtc29mdC5jb20vJyB9LAogIHsgbmFtZTogJ0ZpZWxkd2lyZSAoRlIpJywgdXJsOiAnaHR0cHM6Ly9hcHBzLmFwcGxlLmNvbS90dC9hcHAvZmllbGR3aXJlLWNvbnN0cnVjdGlvbi1hcHAvaWQ3ODAxNjU1MTc/bD1mci1GUicsIG5vdGU6ICdmaWVsZHdpcmUuY29tJyB9LAogIHsgbmFtZTogJ1Byb2NvcmUgKEZSLUNBKScsIHVybDogJ2h0dHBzOi8vd3d3LnByb2NvcmUuY29tL2ZyLWNhL3F1YWxpdGUtZXQtc2VjdXJpdGUvcmFwcG9ydC1qb3VybmFsaWVyJyB9LAogIHsgbmFtZTogJ0ZpbmFsY2FkJywgdXJsOiAnaHR0cHM6Ly9waG90b3JlcG9ydC5hcHAvZnIvYmxvZy9hcHBsaWNhdGlvbi1yYXBwb3J0LWNoYW50aWVyLWNvbXBhcmF0aWYvJywgbm90ZTogJ2ZpbmFsY2FkLmNvbSAobGlzdGVkIGluIGNvbXBhcmlzb24pJyB9LAogIHsgbmFtZTogJ0FyY2hpUmVwb3J0JywgdXJsOiAnaHR0cHM6Ly9waG90b3JlcG9ydC5hcHAvZnIvYmxvZy9hcHBsaWNhdGlvbi1yYXBwb3J0LWNoYW50aWVyLWNvbXBhcmF0aWYvJywgbm90ZTogJ2FyY2hpcmVwb3J0LmNvbSAobGlzdGVkIGluIGNvbXBhcmlzb24pJyB9LAogIHsgbmFtZTogJ0tpemVvIEZvcm1zJywgdXJsOiAnaHR0cHM6Ly9waG90b3JlcG9ydC5hcHAvZnIvYmxvZy9hcHBsaWNhdGlvbi1yYXBwb3J0LWNoYW50aWVyLWNvbXBhcmF0aWYvJywgbm90ZTogJ2tpemVvLmNvbSAobGlzdGVkIGluIGNvbXBhcmlzb24pJyB9LAogIHsgbmFtZTogJ0FyY2hpcGFkJywgdXJsOiAnaHR0cHM6Ly9hcmNoaXBhZC5jb20vZnIvbWVpbGxldXItbG9naWNpZWwtc3VpdmktZGUtY2hhbnRpZXIvJyB9LApdCgpjb25zdCBTSVRFU19ISTogU2l0ZUxpbmtbXSA9IFsKICB7IG5hbWU6ICdUcmFja292bycsIHVybDogJ2h0dHBzOi8vdHJhY2tvdm8uYXBwL3NpdGUtbWFuYWdlbWVudC1zb2Z0d2FyZS1mb3ItY29uc3RydWN0aW9uLycgfSwKICB7IG5hbWU6ICdTaXRlVGFsbHknLCB1cmw6ICdodHRwczovL3BsYXkuZ29vZ2xlLmNvbS9zdG9yZS9hcHBzL2RldGFpbHM/aWQ9Y29tLnNpdGV0YWxseS5tb2JpbGUnLCBub3RlOiAnc2l0ZXRhbGx5LmFwcCcgfSwKICB7IG5hbWU6ICdOaXJtYWFuJywgdXJsOiAnaHR0cHM6Ly9uaXJtYWFuc2l0ZS5jb20vJyB9LAogIHsgbmFtZTogJ01hbm9qIFZlbnR1cmUgKE1WIEJ1aWxkZXJzKScsIHVybDogJ2h0dHBzOi8vbWFub2p2ZW50dXJlLmNvbS9jb25zdHJ1Y3Rpb24tYnVpbGRlci1zb2Z0d2FyZS8nIH0sCiAgeyBuYW1lOiAnSXR0aWdhICjgrofgrp/gr43grp/grr/grpXgr4gpJywgdXJsOiAnaHR0cHM6Ly93d3cuaXR0aWdhLmNvbS8nIH0sCiAgeyBuYW1lOiAnRmllbGRPUycsIHVybDogJ2h0dHBzOi8vZmllbGRvcy1tbGR5bmFtaWMubmV0bGlmeS5hcHAvJyB9LAogIHsgbmFtZTogJ0NyZXdTZW5zZScsIHVybDogJ2h0dHBzOi8vd3d3LmNyZXdzZW5zZS5pbi9mZWF0dXJlcycgfSwKICB7IG5hbWU6ICdOaXJtYW5LaGF0YSAo4KSo4KS/4KSw4KWN4KSu4KS+4KSjIOCkluCkvuCkpOCkviknLCB1cmw6ICdodHRwczovL25pcm1hbmtoYXRhLmluLycgfSwKICB7IG5hbWU6ICdQb3dlcnBsYXknLCB1cmw6ICdodHRwczovL3BsYXkuZ29vZ2xlLmNvbS9zdG9yZS9hcHBzL2RldGFpbHM/aWQ9aW4ucG93ZXJwbGF5LmFuZHJvaWQuZmllbGRhcHAmaGw9ZW5fVVMmZ2w9U0UnIH0sCiAgeyBuYW1lOiAnUHJvSFEnLCB1cmw6ICdodHRwczovL3Byb2hxLmFpL3ZzL3Bvd2VycGxheS8nIH0sCl0KCmNvbnN0IENPREVTX1NPVVJDRVM6IHN0cmluZ1tdID0gWwogICdFQ1AgMjAzIChjb25jcmV0ZSkgLyBFQ1AgMjAyIChzb2lsICYgZm91bmRhdGlvbnMpIC8gRUNQIDIwMSAobG9hZHMpJywKICAnU0JDIOKAlCBTYXVkaSBCdWlsZGluZyBDb2RlJywKICAnQUNJIDMxOCcsCiAgJ0JTIDgxMTAgKHdpdGhkcmF3biDigJQgbGVnYWN5IHByb2plY3RzIG9ubHkpJywKICAnVW5pZmllZCBCdWlsZGluZyBMYXcgTm8uIDExOSBvZiAyMDA4IChFZ3lwdCknLAogICdQRFBMIOKAlCBQZXJzb25hbCBEYXRhIFByb3RlY3Rpb24gTGF3IE5vLiAxNTEgb2YgMjAyMCAoRWd5cHQpJywKICAnRS1zaWduYXR1cmUgTGF3IE5vLiAxNSBvZiAyMDA0IChFZ3lwdCknLAogICdIb3JlbWEgKGdlb3RlY2huaWNhbCBwcmFjdGljZSknLAogICdUZXJ6YWdoaSAmIFBlY2sgKFNQVCB0YWJsZXMpJywKICAnSUJDIFRhYmxlIDE4MDYuMiAocHJlc3VtcHRpdmUgYmVhcmluZyB2YWx1ZXMpJywKICAnQlMgODAwNCAocHJlc3VtcHRpdmUgYmVhcmluZyB2YWx1ZXMpJywKXQoKY29uc3QgQkVOQ0hNQVJLUzogc3RyaW5nW10gPSBbJ1NpbWlsYXJXZWInLCAnQ2FsY3VsYXRvckVkZ2UnLCAnRW5nQXNzaXN0JywgJ0FyYWJFbmdKb2JzJywgJ1NpdGUtRW5naW5lZXIubmV0J10KCmZ1bmN0aW9uIHJlc29sdmVMYW5nKHByb3BMYW5nPzogQWJvdXRMYW5nKTogQWJvdXRMYW5nIHsKICBpZiAocHJvcExhbmcpIHJldHVybiBwcm9wTGFuZwogIGNvbnN0IGRvY0xhbmcgPSB0eXBlb2YgZG9jdW1lbnQgIT09ICd1bmRlZmluZWQnID8gZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LmxhbmcgOiAnJwogIGlmIChkb2NMYW5nID09PSAnYXInIHx8IGRvY0xhbmcgPT09ICdlbicgfHwgZG9jTGFuZyA9PT0gJ2VzJyB8fCBkb2NMYW5nID09PSAnZnInIHx8IGRvY0xhbmcgPT09ICdoaScpIHsKICAgIHJldHVybiBkb2NMYW5nCiAgfQogIHJldHVybiAnYXInCn0KCmZ1bmN0aW9uIFNpdGVHcm91cCh7IHRpdGxlLCBzaXRlcyB9OiB7IHRpdGxlOiBzdHJpbmc7IHNpdGVzOiBTaXRlTGlua1tdIH0pIHsKICByZXR1cm4gKAogICAgPGRpdj4KICAgICAgPGgzPnt0aXRsZX08L2gzPgogICAgICA8dWw+CiAgICAgICAge3NpdGVzLm1hcCgocykgPT4gKAogICAgICAgICAgPGxpIGtleT17cy5uYW1lfT4KICAgICAgICAgICAgPGEgaHJlZj17cy51cmx9IHRhcmdldD0iX2JsYW5rIiByZWw9Im5vcmVmZXJyZXIiPgogICAgICAgICAgICAgIHtzLm5hbWV9CiAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAge3Mubm90ZSA/IGAg4oCUICR7cy5ub3RlfWAgOiAnJ30KICAgICAgICAgIDwvbGk+CiAgICAgICAgKSl9CiAgICAgIDwvdWw+CiAgICA8L2Rpdj4KICApCn0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEFib3V0UGFnZSh7IGxhbmcgfTogeyBsYW5nPzogQWJvdXRMYW5nIH0pIHsKICBjb25zdCBsID0gcmVzb2x2ZUxhbmcobGFuZykKICBjb25zdCB0ID0gU1RSSU5HU1tsXQogIGNvbnN0IHN0ZXBzID0gW3Quc3RlcDEsIHQuc3RlcDIsIHQuc3RlcDMsIHQuc3RlcDQsIHQuc3RlcDUsIHQuc3RlcDYsIHQuc3RlcDddCgogIHJldHVybiAoCiAgICA8YXJ0aWNsZT4KICAgICAgPGgxPnt0LnRpdGxlfTwvaDE+CiAgICAgIDxwPgogICAgICAgIDxzdHJvbmc+e3QuYWlTdGF0ZW1lbnR9PC9zdHJvbmc+CiAgICAgIDwvcD4KCiAgICAgIDxoMj57dC5zdGVwc1RpdGxlfTwvaDI+CiAgICAgIDxvbD4KICAgICAgICB7c3RlcHMubWFwKChzKSA9PiAoCiAgICAgICAgICA8bGkga2V5PXtzfT57c308L2xpPgogICAgICAgICkpfQogICAgICA8L29sPgoKICAgICAgPGgyPnt0LnNvdXJjZXNUaXRsZX08L2gyPgoKICAgICAgPGgzPnt0LnRvb2xzVGl0bGV9PC9oMz4KICAgICAgPHA+e3QudG9vbHNOb3RlfTwvcD4KICAgICAgPHVsPgogICAgICAgIHtBSV9UT09MUy5tYXAoKHRvb2wpID0+ICgKICAgICAgICAgIDxsaSBrZXk9e3Rvb2x9Pnt0b29sfTwvbGk+CiAgICAgICAgKSl9CiAgICAgIDwvdWw+CgogICAgICA8aDM+e3Quc2l0ZXNUaXRsZX08L2gzPgogICAgICA8cD57dC5zaXRlc0ludHJvfTwvcD4KICAgICAgPFNpdGVHcm91cCB0aXRsZT17dC5ncm91cEFyfSBzaXRlcz17U0lURVNfQVJ9IC8+CiAgICAgIDxTaXRlR3JvdXAgdGl0bGU9e3QuZ3JvdXBFbn0gc2l0ZXM9e1NJVEVTX0VOfSAvPgogICAgICA8U2l0ZUdyb3VwIHRpdGxlPXt0Lmdyb3VwRXN9IHNpdGVzPXtTSVRFU19FU30gLz4KICAgICAgPFNpdGVHcm91cCB0aXRsZT17dC5ncm91cEZyfSBzaXRlcz17U0lURVNfRlJ9IC8+CiAgICAgIDxTaXRlR3JvdXAgdGl0bGU9e3QuZ3JvdXBIaX0gc2l0ZXM9e1NJVEVTX0hJfSAvPgoKICAgICAgPGgzPnt0LmNvZGVzVGl0bGV9PC9oMz4KICAgICAgPHA+e3QuY29kZXNJbnRyb308L3A+CiAgICAgIDx1bD4KICAgICAgICB7Q09ERVNfU09VUkNFUy5tYXAoKGMpID0+ICgKICAgICAgICAgIDxsaSBrZXk9e2N9PntjfTwvbGk+CiAgICAgICAgKSl9CiAgICAgIDwvdWw+CgogICAgICA8aDM+e3QuYmVuY2htYXJrc1RpdGxlfTwvaDM+CiAgICAgIDx1bD4KICAgICAgICB7QkVOQ0hNQVJLUy5tYXAoKGIpID0+ICgKICAgICAgICAgIDxsaSBrZXk9e2J9PntifTwvbGk+CiAgICAgICAgKSl9CiAgICAgIDwvdWw+CgogICAgICA8aDM+e3QucGxhbm5lZFRpdGxlfTwvaDM+CiAgICAgIDxwPnt0LnBsYW5uZWRUZXh0fTwvcD4KCiAgICAgIDxoMz57dC5pbnNwaXJhdGlvblRpdGxlfTwvaDM+CiAgICAgIDxwPnt0Lmluc3BpcmF0aW9uVGV4dH08L3A+CgogICAgICA8aDI+e3QuZGlzY2xhaW1lcnNUaXRsZX08L2gyPgogICAgICA8dWw+CiAgICAgICAgPGxpPnt0LmRpc2MxfTwvbGk+CiAgICAgICAgPGxpPnt0LmRpc2MyfTwvbGk+CiAgICAgICAgPGxpPnt0LmRpc2MzfTwvbGk+CiAgICAgIDwvdWw+CiAgICA8L2FydGljbGU+CiAgKQp9Cg==
+// CVEDR — About module: "نبذه عن كيف تم بناء الموقع".
+// Footer link, visible to everyone including guests. Self-contained: it
+// imports nothing from src/data/*; it only needs the current language,
+// which the integration phase passes as a prop (falls back to
+// document.documentElement.lang, then Arabic).
+// Inspiration only: competitor sites are listed for study, never copied.
+
+import { STRINGS } from './strings.ts'
+
+export type AboutLang = 'ar' | 'en' | 'es' | 'fr' | 'hi'
+
+export const MODULE = {
+  id: 'about',
+  navSection: 'settings' as const,
+  order: 90,
+  titleKey: 'navAbout',
+  component: AboutPage,
+}
+
+interface SiteLink {
+  name: string
+  url: string
+  note?: string
+}
+
+const AI_TOOLS: string[] = [
+  'Muse',
+  'n8n',
+  'Gemini (Google AI Studio)',
+  'Groq',
+  'OpenRouter + DeepSeek + Gemma (early corrector, replaced)',
+  'Claude',
+  'ChatGPT',
+  'Kimi',
+  'Instinct',
+  'Lovable',
+  'Meta AI',
+  'Grok (optional reviewer)',
+  'Google Sheets + Gmail (optional, disabled)',
+  'Facebook — Daily Site Report page',
+]
+
+const SITES_AR: SiteLink[] = [
+  { name: 'ConstructINS', url: 'https://constructins.com/solutions/daily-site-report-app' },
+  { name: 'Arkan (أركان)', url: 'https://arkancs.com/ar/platform/daily-logs' },
+  { name: 'Structa — EA Tech', url: 'https://eatechsoftware.com/ar/project.php?id=structa' },
+  { name: 'Al-Bunyan Al-Marsous (البنيان المرصوص)', url: 'https://albunyan.app/' },
+  { name: 'Muqawil (مقاول)', url: 'https://muqawil.pro/ar' },
+  { name: 'Ta3mir (تعمير)', url: 'https://ta3mir.com/en' },
+  { name: 'Shfrah — Mitmar (شفرة / مِطمار)', url: 'https://shfrah.com/engineering-construction-systems/' },
+  { name: 'O AI', url: 'https://oai.sa/ar/sectors/construction' },
+  { name: 'Construction Buddy — Joyboy', url: 'https://www.joyboy.ae/ar/products/construction-management-software-uae' },
+  { name: 'Idareh (إدارة)', url: 'https://pm.idareh.com/' },
+]
+
+const SITES_EN: SiteLink[] = [
+  { name: 'Raken', url: 'https://www.rakenapp.com/features/daily-reports' },
+  { name: 'Procore (Daily Log)', url: 'https://www.procore.com/fr-ca/qualite-et-securite/rapport-journalier', note: 'procore.com' },
+  { name: 'Fieldwire (Hilti)', url: 'https://www.fieldwire.com' },
+  { name: 'Autodesk Forma Build', url: 'https://construction.autodesk.com' },
+  { name: 'Sitemate Dashpivot', url: 'https://sitemate.com' },
+  { name: 'HCSS HeavyJob', url: 'https://www.hcss.com/products/construction-project-management-software/' },
+  { name: 'CompanyCam', url: 'https://www.constructionplacements.com/best-construction-daily-report-software/', note: 'companycam.com (listed in comparison)' },
+  { name: 'Contractor Foreman', url: 'https://contractorforeman.com/9-mobile-daily-report-apps-for-construction/' },
+  { name: 'DailyBuild', url: 'https://apps.apple.com/iq/app/dailybuild-daily-reports/id6757862222' },
+  { name: 'Site Diary (Script & Go)', url: 'https://apps.apple.com/iq/app/site-diary-construction/id1453370618' },
+]
+
+const SITES_ES: SiteLink[] = [
+  { name: 'IKERP — Bitácora de obra', url: 'https://ikerp.com/documentacion/construccion/bitacora-de-obra' },
+  { name: 'BauTask', url: 'https://BauTask.de/es/funciones/partes-de-trabajo/' },
+  { name: 'CantiereCam', url: 'https://cantierecam.com/es/' },
+  { name: 'Business OS — Diario de obra', url: 'https://bos.code-44.com/es/features/cs-journal/' },
+  { name: 'Fidrel', url: 'https://fidrel.com/es/platform/worksite/site-managers' },
+  { name: 'SiteBoss', url: 'https://siteboss.es/' },
+  { name: 'Kontryx', url: 'https://www.kontryx.app/' },
+  { name: 'Geodocs', url: 'https://geodocs.io/es/areas/construction' },
+  { name: 'BitacorIA', url: 'https://www.facebook.com/reel/1032224759277595/', note: 'bitacoria.com' },
+  { name: 'OneEstimate', url: 'https://oneestimate.ai/es/software-presupuestos-construccion' },
+]
+
+const SITES_FR: SiteLink[] = [
+  { name: 'Metrak', url: 'https://metrak.ai/fr/construction-daily-report-software' },
+  { name: 'Constrigo', url: 'https://constrigo.fr/produit/rapports-check-lists-chantier' },
+  { name: 'SEDI Report (TeamProjet)', url: 'https://teamprojet.com/sedi-report/' },
+  { name: 'Planix Soft', url: 'https://www.planix-soft.com/' },
+  { name: 'Fieldwire (FR)', url: 'https://apps.apple.com/tt/app/fieldwire-construction-app/id780165517?l=fr-FR', note: 'fieldwire.com' },
+  { name: 'Procore (FR-CA)', url: 'https://www.procore.com/fr-ca/qualite-et-securite/rapport-journalier' },
+  { name: 'Finalcad', url: 'https://photoreport.app/fr/blog/application-rapport-chantier-comparatif/', note: 'finalcad.com (listed in comparison)' },
+  { name: 'ArchiReport', url: 'https://photoreport.app/fr/blog/application-rapport-chantier-comparatif/', note: 'archireport.com (listed in comparison)' },
+  { name: 'Kizeo Forms', url: 'https://photoreport.app/fr/blog/application-rapport-chantier-comparatif/', note: 'kizeo.com (listed in comparison)' },
+  { name: 'Archipad', url: 'https://archipad.com/fr/meilleur-logiciel-suivi-de-chantier/' },
+]
+
+const SITES_HI: SiteLink[] = [
+  { name: 'Trackovo', url: 'https://trackovo.app/site-management-software-for-construction/' },
+  { name: 'SiteTally', url: 'https://play.google.com/store/apps/details?id=com.sitetally.mobile', note: 'sitetally.app' },
+  { name: 'Nirmaan', url: 'https://nirmaansite.com/' },
+  { name: 'Manoj Venture (MV Builders)', url: 'https://manojventure.com/construction-builder-software/' },
+  { name: 'Ittiga (இட்டிகை)', url: 'https://www.ittiga.com/' },
+  { name: 'FieldOS', url: 'https://fieldos-mldynamic.netlify.app/' },
+  { name: 'CrewSense', url: 'https://www.crewsense.in/features' },
+  { name: 'NirmanKhata (निर्माण खाता)', url: 'https://nirmankhata.in/' },
+  { name: 'Powerplay', url: 'https://play.google.com/store/apps/details?id=in.powerplay.android.fieldapp&hl=en_US&gl=SE' },
+  { name: 'ProHQ', url: 'https://prohq.ai/vs/powerplay/' },
+]
+
+const CODES_SOURCES: string[] = [
+  'ECP 203 (concrete) / ECP 202 (soil & foundations) / ECP 201 (loads)',
+  'SBC — Saudi Building Code',
+  'ACI 318',
+  'BS 8110 (withdrawn — legacy projects only)',
+  'Unified Building Law No. 119 of 2008 (Egypt)',
+  'PDPL — Personal Data Protection Law No. 151 of 2020 (Egypt)',
+  'E-signature Law No. 15 of 2004 (Egypt)',
+  'Horema (geotechnical practice)',
+  'Terzaghi & Peck (SPT tables)',
+  'IBC Table 1806.2 (presumptive bearing values)',
+  'BS 8004 (presumptive bearing values)',
+]
+
+const BENCHMARKS: string[] = ['SimilarWeb', 'CalculatorEdge', 'EngAssist', 'ArabEngJobs', 'Site-Engineer.net']
+
+function resolveLang(propLang?: AboutLang): AboutLang {
+  if (propLang) return propLang
+  const docLang = typeof document !== 'undefined' ? document.documentElement.lang : ''
+  if (docLang === 'ar' || docLang === 'en' || docLang === 'es' || docLang === 'fr' || docLang === 'hi') {
+    return docLang
+  }
+  return 'ar'
+}
+
+function SiteGroup({ title, sites }: { title: string; sites: SiteLink[] }) {
+  return (
+    <div>
+      <h3>{title}</h3>
+      <ul>
+        {sites.map((s) => (
+          <li key={s.name}>
+            <a href={s.url} target="_blank" rel="noreferrer">
+              {s.name}
+            </a>
+            {s.note ? ` — ${s.note}` : ''}
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+export default function AboutPage({ lang }: { lang?: AboutLang }) {
+  const l = resolveLang(lang)
+  const t = STRINGS[l]
+  const steps = [t.step1, t.step2, t.step3, t.step4, t.step5, t.step6, t.step7]
+
+  return (
+    <article>
+      <h1>{t.title}</h1>
+      <p>
+        <strong>{t.aiStatement}</strong>
+      </p>
+
+      <h2>{t.stepsTitle}</h2>
+      <ol>
+        {steps.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ol>
+
+      <h2>{t.sourcesTitle}</h2>
+
+      <h3>{t.toolsTitle}</h3>
+      <p>{t.toolsNote}</p>
+      <ul>
+        {AI_TOOLS.map((tool) => (
+          <li key={tool}>{tool}</li>
+        ))}
+      </ul>
+
+      <h3>{t.sitesTitle}</h3>
+      <p>{t.sitesIntro}</p>
+      <SiteGroup title={t.groupAr} sites={SITES_AR} />
+      <SiteGroup title={t.groupEn} sites={SITES_EN} />
+      <SiteGroup title={t.groupEs} sites={SITES_ES} />
+      <SiteGroup title={t.groupFr} sites={SITES_FR} />
+      <SiteGroup title={t.groupHi} sites={SITES_HI} />
+
+      <h3>{t.codesTitle}</h3>
+      <p>{t.codesIntro}</p>
+      <ul>
+        {CODES_SOURCES.map((c) => (
+          <li key={c}>{c}</li>
+        ))}
+      </ul>
+
+      <h3>{t.benchmarksTitle}</h3>
+      <ul>
+        {BENCHMARKS.map((b) => (
+          <li key={b}>{b}</li>
+        ))}
+      </ul>
+
+      <h3>{t.plannedTitle}</h3>
+      <p>{t.plannedText}</p>
+
+      <h3>{t.inspirationTitle}</h3>
+      <p>{t.inspirationText}</p>
+
+      <h2>{t.disclaimersTitle}</h2>
+      <ul>
+        <li>{t.disc1}</li>
+        <li>{t.disc2}</li>
+        <li>{t.disc3}</li>
+      </ul>
+    </article>
+  )
+}

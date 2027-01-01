@@ -1,1 +1,124 @@
-Ly8gU2V0dGluZ3M6IGNvdW50cnktYWRhcHRpdmUgZGVmYXVsdHMgKGNvdW50cnkgc3dpdGNoIHVwZGF0ZXMgY29kZSwKLy8gY3VycmVuY3ksIHRheCksIEFJIHNlbmQgbW9kZSAoZGlyZWN0IHByaW1hcnkgLyBuOG4gZmFsbGJhY2spLCByZWNvdmVyeQovLyBjb2RlIG1hbmFnZW1lbnQgKG5ldyBjb2RlIGNhbmNlbHMgdGhlIG9sZCBvbmUpLCBndWVzdC1kYXRhIHdpcGUuCi8vIFNldHRpbmdzIGFyZSBzdG9yZWQgbG9jYWxseSBwZXIgYWNjb3VudDsgbm8gcGF5bWVudCBVSSBleGlzdHMgYnkgZGVzaWduLgppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgRGljdCB9IGZyb20gJy4uL2kxOG4vaW5kZXgudHMnCmltcG9ydCB0eXBlIHsgQ291bnRyeUNvZGUgfSBmcm9tICcuLi9kYXRhL3R5cGVzLnRzJwppbXBvcnQgeyBDT1VOVFJJRVMsIGNvdW50cnlEZWZhdWx0cyB9IGZyb20gJy4uL2RhdGEvY291bnRyaWVzLnRzJwppbXBvcnQgeyBrdiB9IGZyb20gJy4uL2RhdGEvaWRiLnRzJwppbXBvcnQgeyBhdXRoLCB0eXBlIFNlc3Npb24gfSBmcm9tICcuLi9hdXRoL2F1dGgudHMnCmltcG9ydCB7IHN0b3JlIH0gZnJvbSAnLi4vZGF0YS9zdG9yZS50cycKCmV4cG9ydCBpbnRlcmZhY2UgU2V0dGluZ3MgewogIGNvdW50cnk6IENvdW50cnlDb2RlCiAgYWlTZW5kTW9kZTogJ2RpcmVjdCcgfCAnbjhuJwogIHdlYmhvb2tVcmw6IHN0cmluZwp9Cgpjb25zdCBERUZBVUxUX1NFVFRJTkdTOiBTZXR0aW5ncyA9IHsgY291bnRyeTogJ0VHJywgYWlTZW5kTW9kZTogJ2RpcmVjdCcsIHdlYmhvb2tVcmw6ICcnIH0KCmFzeW5jIGZ1bmN0aW9uIGxvYWRTZXR0aW5ncyhhY2NvdW50SWQ6IHN0cmluZyk6IFByb21pc2U8U2V0dGluZ3M+IHsKICByZXR1cm4gKGF3YWl0IGt2LmdldDxTZXR0aW5ncz4oYCR7YWNjb3VudElkfTpzZXR0aW5nc2ApKSA/PyB7IC4uLkRFRkFVTFRfU0VUVElOR1MgfQp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBTZXR0aW5nc1BhbmVsKHsgdCwgc2Vzc2lvbiB9OiB7IHQ6IERpY3Q7IHNlc3Npb246IFNlc3Npb24gfSkgewogIGNvbnN0IFtzLCBzZXRTXSA9IHVzZVN0YXRlPFNldHRpbmdzPihERUZBVUxUX1NFVFRJTkdTKQogIGNvbnN0IFtzYXZlZCwgc2V0U2F2ZWRdID0gdXNlU3RhdGUoZmFsc2UpCiAgY29uc3QgW25ld0NvZGUsIHNldE5ld0NvZGVdID0gdXNlU3RhdGU8c3RyaW5nIHwgbnVsbD4obnVsbCkKICBjb25zdCBbZ3Vlc3RXaXBlZCwgc2V0R3Vlc3RXaXBlZF0gPSB1c2VTdGF0ZShmYWxzZSkKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGxldCBhbGl2ZSA9IHRydWUKICAgIHZvaWQgbG9hZFNldHRpbmdzKHNlc3Npb24uYWNjb3VudElkKS50aGVuKChsb2FkZWQpID0+IHsgaWYgKGFsaXZlKSBzZXRTKGxvYWRlZCkgfSkKICAgIHJldHVybiAoKSA9PiB7IGFsaXZlID0gZmFsc2UgfQogIH0sIFtzZXNzaW9uLmFjY291bnRJZF0pCgogIGNvbnN0IGRlZmF1bHRzID0gY291bnRyeURlZmF1bHRzKHMuY291bnRyeSkKCiAgYXN5bmMgZnVuY3Rpb24gc2F2ZSgpIHsKICAgIGF3YWl0IGt2LnNldChgJHtzZXNzaW9uLmFjY291bnRJZH06c2V0dGluZ3NgLCBzKQogICAgc2V0U2F2ZWQodHJ1ZSkKICAgIHNldFRpbWVvdXQoKCkgPT4gc2V0U2F2ZWQoZmFsc2UpLCAyMDAwKQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gbWFrZU5ld0NvZGUoKSB7CiAgICBjb25zdCBjb2RlID0gYXdhaXQgYXV0aC5uZXdSZWNvdmVyeUNvZGUoc2Vzc2lvbi5hY2NvdW50SWQpCiAgICBzZXROZXdDb2RlKGNvZGUpCiAgfQoKICByZXR1cm4gKAogICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJjYXJkIj4KICAgICAgPGgxPnt0LnNldFRpdGxlfTwvaDE+CiAgICAgIDxwPgogICAgICAgIDxzdHJvbmc+e3Quc2V0QWNjb3VudH06PC9zdHJvbmc+eycgJ30KICAgICAgICB7c2Vzc2lvbi5ndWVzdCA/IHQuZ3Vlc3RNb2RlIDogc2Vzc2lvbi5lbWFpbH0KICAgICAgICB7c2Vzc2lvbi5pc0FkbWluID8gYCDCtyAke3QuYXV0aEFkbWluQmFkZ2V9YCA6ICcnfQogICAgICA8L3A+CiAgICAgIHtzZXNzaW9uLmd1ZXN0ICYmIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tbXV0ZWQpJyB9fT57dC5zZXRHdWVzdERhdGF9PC9wPn0KCiAgICAgIDxsYWJlbCBzdHlsZT17eyBkaXNwbGF5OiAnYmxvY2snLCBtYXJnaW5Cb3R0b206ICcwLjc1cmVtJyB9fT4KICAgICAgICB7dC5zZXRDb3VudHJ5fQogICAgICAgIDxzZWxlY3QKICAgICAgICAgIHZhbHVlPXtzLmNvdW50cnl9CiAgICAgICAgICBvbkNoYW5nZT17KGUpID0+IHNldFMoeyAuLi5zLCBjb3VudHJ5OiBlLnRhcmdldC52YWx1ZSBhcyBDb3VudHJ5Q29kZSB9KX0KICAgICAgICAgIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIHdpZHRoOiAnMTAwJScsIHBhZGRpbmc6ICcwLjVyZW0nLCBtYXJnaW5Ub3A6ICcwLjI1cmVtJyB9fQogICAgICAgID4KICAgICAgICAgIHtDT1VOVFJJRVMubWFwKChjKSA9PiAoCiAgICAgICAgICAgIDxvcHRpb24ga2V5PXtjLmNvZGV9IHZhbHVlPXtjLmNvZGV9PntjLm5hbWVBcn0gLyB7Yy5uYW1lRW59PC9vcHRpb24+CiAgICAgICAgICApKX0KICAgICAgICA8L3NlbGVjdD4KICAgICAgPC9sYWJlbD4KICAgICAgPHAgc3R5bGU9e3sgY29sb3I6ICd2YXIoLS1tdXRlZCknIH19PgogICAgICAgIHt0LnNldEN1cnJlbmN5fToge2RlZmF1bHRzLmN1cnJlbmN5fSAoe2RlZmF1bHRzLmN1cnJlbmN5QXJ9KSDCtyB7dC5zZXRUYXh9OiB7ZGVmYXVsdHMudGF4TGFiZWx9CiAgICAgIDwvcD4KCiAgICAgIDxmaWVsZHNldCBzdHlsZT17eyBib3JkZXI6ICcxcHggc29saWQgdmFyKC0tYm9yZGVyKScsIGJvcmRlclJhZGl1czogOCwgcGFkZGluZzogJzAuNzVyZW0nLCBtYXJnaW5Cb3R0b206ICcwLjc1cmVtJyB9fT4KICAgICAgICA8bGVnZW5kIHN0eWxlPXt7IGZvbnRXZWlnaHQ6IDcwMCB9fT57dC5zZXRBaU1vZGV9PC9sZWdlbmQ+CiAgICAgICAgPGxhYmVsIHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC40cmVtJywgYWxpZ25JdGVtczogJ2NlbnRlcicsIG1hcmdpbkJvdHRvbTogJzAuNXJlbScgfX0+CiAgICAgICAgICA8aW5wdXQgdHlwZT0icmFkaW8iIG5hbWU9ImFpTW9kZSIgY2hlY2tlZD17cy5haVNlbmRNb2RlID09PSAnZGlyZWN0J30gb25DaGFuZ2U9eygpID0+IHNldFMoeyAuLi5zLCBhaVNlbmRNb2RlOiAnZGlyZWN0JyB9KX0gLz4KICAgICAgICAgIHt0LnNldEFpRGlyZWN0fQogICAgICAgIDwvbGFiZWw+CiAgICAgICAgPGxhYmVsIHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC40cmVtJywgYWxpZ25JdGVtczogJ2NlbnRlcicgfX0+CiAgICAgICAgICA8aW5wdXQgdHlwZT0icmFkaW8iIG5hbWU9ImFpTW9kZSIgY2hlY2tlZD17cy5haVNlbmRNb2RlID09PSAnbjhuJ30gb25DaGFuZ2U9eygpID0+IHNldFMoeyAuLi5zLCBhaVNlbmRNb2RlOiAnbjhuJyB9KX0gLz4KICAgICAgICAgIHt0LnNldEFpTjhufQogICAgICAgIDwvbGFiZWw+CiAgICAgICAge3MuYWlTZW5kTW9kZSA9PT0gJ244bicgJiYgKAogICAgICAgICAgPGxhYmVsIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIG1hcmdpblRvcDogJzAuNzVyZW0nIH19PgogICAgICAgICAgICB7dC5zZXRXZWJob29rfQogICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICB2YWx1ZT17cy53ZWJob29rVXJsfSBvbkNoYW5nZT17KGUpID0+IHNldFMoeyAuLi5zLCB3ZWJob29rVXJsOiBlLnRhcmdldC52YWx1ZSB9KX0KICAgICAgICAgICAgICBzdHlsZT17eyBkaXNwbGF5OiAnYmxvY2snLCB3aWR0aDogJzEwMCUnLCBwYWRkaW5nOiAnMC41cmVtJywgbWFyZ2luVG9wOiAnMC4yNXJlbScgfX0KICAgICAgICAgICAgICBkaXI9Imx0ciIgcGxhY2Vob2xkZXI9Imh0dHBzOi8v4oCmL3dlYmhvb2sv4oCmIgogICAgICAgICAgICAvPgogICAgICAgICAgPC9sYWJlbD4KICAgICAgICApfQogICAgICA8L2ZpZWxkc2V0PgoKICAgICAgeyFzZXNzaW9uLmd1ZXN0ICYmICgKICAgICAgICA8ZmllbGRzZXQgc3R5bGU9e3sgYm9yZGVyOiAnMXB4IHNvbGlkIHZhcigtLWJvcmRlciknLCBib3JkZXJSYWRpdXM6IDgsIHBhZGRpbmc6ICcwLjc1cmVtJywgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfX0+CiAgICAgICAgICA8bGVnZW5kIHN0eWxlPXt7IGZvbnRXZWlnaHQ6IDcwMCB9fT57dC5zZXRSZWNvdmVyeX08L2xlZ2VuZD4KICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXsoKSA9PiB2b2lkIG1ha2VOZXdDb2RlKCl9Pnt0LnNldE5ld1JlY292ZXJ5Q29kZX08L2J1dHRvbj4KICAgICAgICAgIHtuZXdDb2RlICYmICgKICAgICAgICAgICAgPGRpdiBzdHlsZT17eyBib3JkZXI6ICcycHggc29saWQgdmFyKC0tZ29sZCknLCBib3JkZXJSYWRpdXM6IDgsIHBhZGRpbmc6ICcwLjc1cmVtJywgbWFyZ2luVG9wOiAnMC43NXJlbScgfX0+CiAgICAgICAgICAgICAgPGNvZGUgc3R5bGU9e3sgZm9udFNpemU6ICcxLjI1cmVtJywgbGV0dGVyU3BhY2luZzogJzAuMWVtJyB9fSBkaXI9Imx0ciI+e25ld0NvZGV9PC9jb2RlPgogICAgICAgICAgICAgIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tZGFuZ2VyKScsIG1hcmdpbjogJzAuNXJlbSAwIDAnIH19Pnt0LmF1dGhSZWNvdmVyeVNob3dPbmNlfTwvcD4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICApfQogICAgICAgIDwvZmllbGRzZXQ+CiAgICAgICl9CgogICAgICB7c2Vzc2lvbi5ndWVzdCAmJiAoCiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIG9uQ2xpY2s9eygpID0+IHsgdm9pZCBzdG9yZS53aXBlQWNjb3VudChzZXNzaW9uLmFjY291bnRJZCkudGhlbigoKSA9PiBzZXRHdWVzdFdpcGVkKHRydWUpKSB9fT4KICAgICAgICAgIHt0LnNldFdpcGVHdWVzdH0KICAgICAgICA8L2J1dHRvbj4KICAgICAgKX0KICAgICAge2d1ZXN0V2lwZWQgJiYgPHAgc3R5bGU9e3sgY29sb3I6ICdncmVlbicgfX0+e3Quc3luY1BhbmVsRW1wdHl9PC9wPn0KCiAgICAgIDxkaXYgc3R5bGU9e3sgbWFyZ2luVG9wOiAnMXJlbScgfX0+CiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0icHJpbWFyeSIgb25DbGljaz17KCkgPT4gdm9pZCBzYXZlKCl9Pnt0LnNldFNhdmV9PC9idXR0b24+CiAgICAgICAge3NhdmVkICYmIDxwIHN0eWxlPXt7IGNvbG9yOiAnZ3JlZW4nIH19IHJvbGU9InN0YXR1cyI+e3Quc2V0U2F2ZWR9PC9wPn0KICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CiAgKQp9Cg==
+// Settings: country-adaptive defaults (country switch updates code,
+// currency, tax), AI send mode (direct primary / n8n fallback), recovery
+// code management (new code cancels the old one), guest-data wipe.
+// Settings are stored locally per account; no payment UI exists by design.
+import { useEffect, useState } from 'react'
+import type { Dict } from '../i18n/index.ts'
+import type { CountryCode } from '../data/types.ts'
+import { COUNTRIES, countryDefaults } from '../data/countries.ts'
+import { kv } from '../data/idb.ts'
+import { auth, type Session } from '../auth/auth.ts'
+import { store } from '../data/store.ts'
+
+export interface Settings {
+  country: CountryCode
+  aiSendMode: 'direct' | 'n8n'
+  webhookUrl: string
+}
+
+const DEFAULT_SETTINGS: Settings = { country: 'EG', aiSendMode: 'direct', webhookUrl: '' }
+
+async function loadSettings(accountId: string): Promise<Settings> {
+  return (await kv.get<Settings>(`${accountId}:settings`)) ?? { ...DEFAULT_SETTINGS }
+}
+
+export default function SettingsPanel({ t, session }: { t: Dict; session: Session }) {
+  const [s, setS] = useState<Settings>(DEFAULT_SETTINGS)
+  const [saved, setSaved] = useState(false)
+  const [newCode, setNewCode] = useState<string | null>(null)
+  const [guestWiped, setGuestWiped] = useState(false)
+
+  useEffect(() => {
+    let alive = true
+    void loadSettings(session.accountId).then((loaded) => { if (alive) setS(loaded) })
+    return () => { alive = false }
+  }, [session.accountId])
+
+  const defaults = countryDefaults(s.country)
+
+  async function save() {
+    await kv.set(`${session.accountId}:settings`, s)
+    setSaved(true)
+    setTimeout(() => setSaved(false), 2000)
+  }
+
+  async function makeNewCode() {
+    const code = await auth.newRecoveryCode(session.accountId)
+    setNewCode(code)
+  }
+
+  return (
+    <section className="card">
+      <h1>{t.setTitle}</h1>
+      <p>
+        <strong>{t.setAccount}:</strong>{' '}
+        {session.guest ? t.guestMode : session.email}
+        {session.isAdmin ? ` · ${t.authAdminBadge}` : ''}
+      </p>
+      {session.guest && <p style={{ color: 'var(--muted)' }}>{t.setGuestData}</p>}
+
+      <label style={{ display: 'block', marginBottom: '0.75rem' }}>
+        {t.setCountry}
+        <select
+          value={s.country}
+          onChange={(e) => setS({ ...s, country: e.target.value as CountryCode })}
+          style={{ display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+        >
+          {COUNTRIES.map((c) => (
+            <option key={c.code} value={c.code}>{c.nameAr} / {c.nameEn}</option>
+          ))}
+        </select>
+      </label>
+      <p style={{ color: 'var(--muted)' }}>
+        {t.setCurrency}: {defaults.currency} ({defaults.currencyAr}) · {t.setTax}: {defaults.taxLabel}
+      </p>
+
+      <fieldset style={{ border: '1px solid var(--border)', borderRadius: 8, padding: '0.75rem', marginBottom: '0.75rem' }}>
+        <legend style={{ fontWeight: 700 }}>{t.setAiMode}</legend>
+        <label style={{ display: 'flex', gap: '0.4rem', alignItems: 'center', marginBottom: '0.5rem' }}>
+          <input type="radio" name="aiMode" checked={s.aiSendMode === 'direct'} onChange={() => setS({ ...s, aiSendMode: 'direct' })} />
+          {t.setAiDirect}
+        </label>
+        <label style={{ display: 'flex', gap: '0.4rem', alignItems: 'center' }}>
+          <input type="radio" name="aiMode" checked={s.aiSendMode === 'n8n'} onChange={() => setS({ ...s, aiSendMode: 'n8n' })} />
+          {t.setAiN8n}
+        </label>
+        {s.aiSendMode === 'n8n' && (
+          <label style={{ display: 'block', marginTop: '0.75rem' }}>
+            {t.setWebhook}
+            <input
+              value={s.webhookUrl} onChange={(e) => setS({ ...s, webhookUrl: e.target.value })}
+              style={{ display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              dir="ltr" placeholder="https://…/webhook/…"
+            />
+          </label>
+        )}
+      </fieldset>
+
+      {!session.guest && (
+        <fieldset style={{ border: '1px solid var(--border)', borderRadius: 8, padding: '0.75rem', marginBottom: '0.75rem' }}>
+          <legend style={{ fontWeight: 700 }}>{t.setRecovery}</legend>
+          <button type="button" onClick={() => void makeNewCode()}>{t.setNewRecoveryCode}</button>
+          {newCode && (
+            <div style={{ border: '2px solid var(--gold)', borderRadius: 8, padding: '0.75rem', marginTop: '0.75rem' }}>
+              <code style={{ fontSize: '1.25rem', letterSpacing: '0.1em' }} dir="ltr">{newCode}</code>
+              <p style={{ color: 'var(--danger)', margin: '0.5rem 0 0' }}>{t.authRecoveryShowOnce}</p>
+            </div>
+          )}
+        </fieldset>
+      )}
+
+      {session.guest && (
+        <button type="button" onClick={() => { void store.wipeAccount(session.accountId).then(() => setGuestWiped(true)) }}>
+          {t.setWipeGuest}
+        </button>
+      )}
+      {guestWiped && <p style={{ color: 'green' }}>{t.syncPanelEmpty}</p>}
+
+      <div style={{ marginTop: '1rem' }}>
+        <button type="button" className="primary" onClick={() => void save()}>{t.setSave}</button>
+        {saved && <p style={{ color: 'green' }} role="status">{t.setSaved}</p>}
+      </div>
+    </section>
+  )
+}

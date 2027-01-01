@@ -1,1 +1,315 @@
-Ly8gQ1ZFRFIg4oCUIEFkbWluIHNldHRpbmdzIFVJIChhZG1pbi1vbmx5KS4KLy8gU2VsZi1jb250YWluZWQ6IHJlY2VpdmVzIHNldHRpbmdzICsgb25TYXZlIHZpYSBwcm9wcywgb3ducyBubyBhcHAgZGF0YS4KLy8gQVBJIGtleXMgYXJlIHBhc3N3b3JkIGlucHV0czogdGhlIGZ1bGwga2V5IGlzIE5FVkVSIGRpc3BsYXllZC4gV2hlbiBhIGtleQovLyBpcyBhbHJlYWR5IHNhdmVkLCBvbmx5IGl0cyBtYXNrZWQgZW5kaW5nICjigKYgKyBsYXN0IDQgY2hhcnMpIGlzIHNob3duLgovLyBLZXlzIGFyZSBzdG9yZWQgYnkgdGhlIHBhcmVudCAoU3VwYWJhc2Ugc2V0dGluZ3Mgcm93IG9yIGxvY2FsU3RvcmFnZSksCi8vIG5ldmVyIHdyaXR0ZW4gdG8gYW55IGZpbGUuIE5vIHJlYWwga2V5cyBpbiB0aGlzIGNvZGUuCgppbXBvcnQgeyB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JwppbXBvcnQgdHlwZSB7IEFpQ29ubmVjdGlvblNldHRpbmdzLCBBaVNlbmRNb2RlIH0gZnJvbSAnLi9haUNsaWVudC50cycKCmV4cG9ydCBpbnRlcmZhY2UgQWRtaW5TZXR0aW5nc0RhdGEgZXh0ZW5kcyBBaUNvbm5lY3Rpb25TZXR0aW5ncyB7CiAgLyoqIEZ1bGwgR2VtaW5pIGtleSB2YWx1ZSAoaGVsZCBpbiBtZW1vcnkgb25seTsgbmV2ZXIgcmVuZGVyZWQgYXMgdGV4dCkuICovCiAgZ2VtaW5pS2V5OiBzdHJpbmcKICAvKiogRnVsbCBHcm9xIGtleSB2YWx1ZSAoaGVsZCBpbiBtZW1vcnkgb25seTsgbmV2ZXIgcmVuZGVyZWQgYXMgdGV4dCkuICovCiAgZ3JvcUtleTogc3RyaW5nCn0KCmV4cG9ydCBpbnRlcmZhY2UgQWRtaW5TZXR0aW5nc1Byb3BzIHsKICBzZXR0aW5nczogQWRtaW5TZXR0aW5nc0RhdGEKICBvblNhdmU6IChzZXR0aW5nczogQWRtaW5TZXR0aW5nc0RhdGEpID0+IHZvaWQKICBsYW5nPzogJ2FyJyB8ICdlbicgfCAnZXMnIHwgJ2ZyJyB8ICdoaScKfQoKLyoqIFNob3cgb25seSB0aGUgbWFza2VkIGVuZGluZyBvZiBhIGtleSwgZS5nLiAi4oCmQS1rZyIuIE5ldmVyIHRoZSBmdWxsIGtleS4gKi8KZXhwb3J0IGZ1bmN0aW9uIG1hc2tLZXkoa2V5OiBzdHJpbmcpOiBzdHJpbmcgewogIGlmICgha2V5KSByZXR1cm4gJycKICBjb25zdCB0YWlsID0ga2V5LnNsaWNlKC00KQogIHJldHVybiBg4oCmJHt0YWlsfWAKfQoKY29uc3QgU1RSOiBSZWNvcmQ8CiAgTm9uTnVsbGFibGU8QWRtaW5TZXR0aW5nc1Byb3BzWydsYW5nJ10+LAogIFJlY29yZDxzdHJpbmcsIHN0cmluZz4KPiA9IHsKICBhcjogewogICAgdGl0bGU6ICfYpdi52K/Yp9iv2KfYqiDYp9mE2YXYs9ik2YjZhCDigJQg2KfZhNiw2YPYp9ihINin2YTYp9i12LfZhtin2LnZiicsCiAgICBhZG1pbk9ubHk6ICfZh9iw2Ycg2KfZhNil2LnYr9in2K/Yp9iqINmE2YTZhdiz2KTZiNmEINmB2YLYty4g2KfZhNmF2YHYp9iq2YrYrSDZhNinINiq2LjZh9ixINij2KjYr9in2Ysg2YPYp9mF2YTYqSDZiNmE2Kcg2KrZj9it2YHYuCDZgdmKINij2Yog2YXZhNmBLicsCiAgICBzZW5kTW9kZTogJ9i32LHZitmC2Kkg2KXYsdiz2KfZhCDYp9mE2KrZgtix2YrYsSDZhNmE2LDZg9in2KEg2KfZhNin2LXYt9mG2KfYudmKJywKICAgIGRpcmVjdDogJ9mF2KjYp9i02LEgKNin2YTYo9iz2KfYsyknLAogICAgZGlyZWN0SGVscDogJ9mK2LHYs9mEINin2YTYqtmC2LHZitixINil2YTZiSBDbG91ZGZsYXJlIFdvcmtlcjogR2VtaW5pINmK2YPYqtio2Iwg2KvZhSBHcm9xINmK2LHYp9is2LnYjCDYq9mFIEdlbWluaSDZiti12K3YrS4g2KfZhNmF2YHYp9iq2YrYrSDZhdit2YHZiNi42Kkg2YPYo9iz2LHYp9ixINmB2YogV29ya2VyINmI2YTYpyDYqti42YfYsSDZgdmKINin2YTZhdiq2LXZgditLicsCiAgICBuOG46ICduOG4gKNin2K3YqtmK2KfYt9mKKScsCiAgICBuOG5IZWxwOiAn2YrYsdiz2YQg2KfZhNiq2YLYsdmK2LEg2KXZhNmJIFdlYmhvb2sg2YHZiiBuOG4uINin2K3YqtmK2KfYt9mKINmB2YLYtyDigJQg2KrYrNix2KjYqSBuOG4g2KfZhNmF2KzYp9mG2YrYqSDYqtmG2KrZh9mKINit2YjYp9mE2YogMjAyNy0wMS0xNC4nLAogICAgd29ya2VyVXJsOiAn2LHYp9io2Lcg2KfZhNmAIFdvcmtlcicsCiAgICB3b3JrZXJVcmxQaDogJ2h0dHBzOi8vY3ZlZHItYWkuPHN1YmRvbWFpbj4ud29ya2Vycy5kZXYnLAogICAgd2ViaG9va1VybDogJ9ix2KfYqNi3IFdlYmhvb2sg2YHZiiBuOG4nLAogICAgd2ViaG9va1VybFBoOiAnaHR0cHM6Ly9jdmVkci5hcHAubjhuLmNsb3VkL3dlYmhvb2svY3ZlZHItYXBpLTlmM2s3ZDInLAogICAgZ2VtaW5pS2V5OiAn2YXZgdiq2KfYrSBHZW1pbmkgKEdvb2dsZSBBSSBTdHVkaW8g4oCUINmF2KzYp9mG2YopJywKICAgIGdyb3FLZXk6ICfZhdmB2KrYp9itIEdyb3EgKNmF2KzYp9mG2YopJywKICAgIGtleVNhdmVkOiAn2YXYrdmB2YjYuNiMINmK2YbYqtmH2Yog2KjZgCcsCiAgICBrZXlFbXB0eTogJ9i62YrYsSDZhdi22KjZiNi3JywKICAgIGtleVBsYWNlaG9sZGVyOiAn2KfZhNi12YIg2KfZhNmF2YHYqtin2K0g2YfZhtinICjZhNmGINmK2LjZh9ixINmD2KfZhdmE2KfZiyDYo9io2K/Yp9mLKScsCiAgICBrZXlDaGFuZ2U6ICfYqti62YrZitixJywKICAgIGtleUNsZWFyOiAn2YXYs9itJywKICAgIGtleUhlbHA6ICfYp9mE2YXZgdiq2KfYrSDZitmP2K3Zgdi4INmB2Yog2LXZgSDYp9mE2KXYudiv2KfYr9in2KogKFN1cGFiYXNlKSDYo9mIINmB2Yog2YfYsNinINin2YTYrNmH2KfYsiDZgdmC2LfYjCDZiNmE2Kcg2YrZj9i52LHYtiDZg9in2YXZhNin2Ysg2YTYo9it2K8uJywKICAgIHNhdmU6ICfYrdmB2Lgg2KfZhNil2LnYr9in2K/Yp9iqJywKICAgIHNhdmVkOiAn2KrZhSDYp9mE2K3Zgdi4LicsCiAgfSwKICBlbjogewogICAgdGl0bGU6ICdBZG1pbiBzZXR0aW5ncyDigJQgQUknLAogICAgYWRtaW5Pbmx5OiAnQWRtaW4gb25seS4gS2V5cyBhcmUgbmV2ZXIgc2hvd24gaW4gZnVsbCBhbmQgbmV2ZXIgc2F2ZWQgdG8gYW55IGZpbGUuJywKICAgIHNlbmRNb2RlOiAnSG93IHJlcG9ydHMgYXJlIHNlbnQgdG8gQUknLAogICAgZGlyZWN0OiAnRGlyZWN0IChwcmltYXJ5KScsCiAgICBkaXJlY3RIZWxwOiAnU2VuZHMgdGhlIHJlcG9ydCB0byB0aGUgQ2xvdWRmbGFyZSBXb3JrZXI6IEdlbWluaSB3cml0ZXMsIEdyb3EgcmV2aWV3cywgR2VtaW5pIGNvcnJlY3RzLiBLZXlzIGFyZSBzdG9yZWQgYXMgV29ya2VyIHNlY3JldHMgYW5kIG5ldmVyIGFwcGVhciBpbiB0aGUgYnJvd3Nlci4nLAogICAgbjhuOiAnbjhuIChmYWxsYmFjayknLAogICAgbjhuSGVscDogJ1NlbmRzIHRoZSByZXBvcnQgdG8gdGhlIG44biB3ZWJob29rLiBGYWxsYmFjayBvbmx5IOKAlCB0aGUgbjhuIGZyZWUgdHJpYWwgZW5kcyBhcm91bmQgMjAyNy0wMS0xNC4nLAogICAgd29ya2VyVXJsOiAnV29ya2VyIFVSTCcsCiAgICB3b3JrZXJVcmxQaDogJ2h0dHBzOi8vY3ZlZHItYWkuPHN1YmRvbWFpbj4ud29ya2Vycy5kZXYnLAogICAgd2ViaG9va1VybDogJ244biB3ZWJob29rIFVSTCcsCiAgICB3ZWJob29rVXJsUGg6ICdodHRwczovL2N2ZWRyLmFwcC5uOG4uY2xvdWQvd2ViaG9vay9jdmVkci1hcGktOWYzazdkMicsCiAgICBnZW1pbmlLZXk6ICdHZW1pbmkga2V5IChHb29nbGUgQUkgU3R1ZGlvIOKAlCBmcmVlKScsCiAgICBncm9xS2V5OiAnR3JvcSBrZXkgKGZyZWUpJywKICAgIGtleVNhdmVkOiAnU2F2ZWQsIGVuZHMgd2l0aCcsCiAgICBrZXlFbXB0eTogJ05vdCBzZXQnLAogICAga2V5UGxhY2Vob2xkZXI6ICdQYXN0ZSB0aGUga2V5IGhlcmUgKG5ldmVyIHNob3duIGluIGZ1bGwpJywKICAgIGtleUNoYW5nZTogJ0NoYW5nZScsCiAgICBrZXlDbGVhcjogJ0NsZWFyJywKICAgIGtleUhlbHA6ICdUaGUga2V5IGlzIHN0b3JlZCBvbmx5IGluIHRoZSBzZXR0aW5ncyByb3cgKFN1cGFiYXNlKSBvciBvbiB0aGlzIGRldmljZSwgYW5kIGlzIG5ldmVyIHNob3duIGluIGZ1bGwgdG8gYW55b25lLicsCiAgICBzYXZlOiAnU2F2ZSBzZXR0aW5ncycsCiAgICBzYXZlZDogJ1NhdmVkLicsCiAgfSwKICBlczogewogICAgdGl0bGU6ICdBanVzdGVzIGRlbCBhZG1pbmlzdHJhZG9yIOKAlCBJQScsCiAgICBhZG1pbk9ubHk6ICdTb2xvIHBhcmEgZWwgYWRtaW5pc3RyYWRvci4gTGFzIGNsYXZlcyBudW5jYSBzZSBtdWVzdHJhbiBjb21wbGV0YXMgbmkgc2UgZ3VhcmRhbiBlbiBuaW5nw7puIGFyY2hpdm8uJywKICAgIHNlbmRNb2RlOiAnQ8OzbW8gc2UgZW52w61hbiBsb3MgaW5mb3JtZXMgYSBsYSBJQScsCiAgICBkaXJlY3Q6ICdEaXJlY3RvIChwcmluY2lwYWwpJywKICAgIGRpcmVjdEhlbHA6ICdFbnbDrWEgZWwgaW5mb3JtZSBhbCBDbG91ZGZsYXJlIFdvcmtlcjogR2VtaW5pIGVzY3JpYmUsIEdyb3EgcmV2aXNhLCBHZW1pbmkgY29ycmlnZS4gTGFzIGNsYXZlcyBzZSBndWFyZGFuIGNvbW8gc2VjcmV0b3MgZGVsIFdvcmtlciB5IG51bmNhIGFwYXJlY2VuIGVuIGVsIG5hdmVnYWRvci4nLAogICAgbjhuOiAnbjhuIChyZXNwYWxkbyknLAogICAgbjhuSGVscDogJ0VudsOtYSBlbCBpbmZvcm1lIGFsIHdlYmhvb2sgZGUgbjhuLiBTb2xvIGNvbW8gcmVzcGFsZG86IGxhIHBydWViYSBncmF0dWl0YSBkZSBuOG4gdGVybWluYSBhbHJlZGVkb3IgZGVsIDIwMjctMDEtMTQuJywKICAgIHdvcmtlclVybDogJ1VSTCBkZWwgV29ya2VyJywKICAgIHdvcmtlclVybFBoOiAnaHR0cHM6Ly9jdmVkci1haS48c3ViZG9tYWluPi53b3JrZXJzLmRldicsCiAgICB3ZWJob29rVXJsOiAnVVJMIGRlbCB3ZWJob29rIGRlIG44bicsCiAgICB3ZWJob29rVXJsUGg6ICdodHRwczovL2N2ZWRyLmFwcC5uOG4uY2xvdWQvd2ViaG9vay9jdmVkci1hcGktOWYzazdkMicsCiAgICBnZW1pbmlLZXk6ICdDbGF2ZSBkZSBHZW1pbmkgKEdvb2dsZSBBSSBTdHVkaW8g4oCUIGdyYXRpcyknLAogICAgZ3JvcUtleTogJ0NsYXZlIGRlIEdyb3EgKGdyYXRpcyknLAogICAga2V5U2F2ZWQ6ICdHdWFyZGFkYSwgdGVybWluYSBlbicsCiAgICBrZXlFbXB0eTogJ05vIGNvbmZpZ3VyYWRhJywKICAgIGtleVBsYWNlaG9sZGVyOiAnUGVndWUgbGEgY2xhdmUgYXF1w60gKG51bmNhIHNlIG11ZXN0cmEgY29tcGxldGEpJywKICAgIGtleUNoYW5nZTogJ0NhbWJpYXInLAogICAga2V5Q2xlYXI6ICdCb3JyYXInLAogICAga2V5SGVscDogJ0xhIGNsYXZlIHNvbG8gc2UgZ3VhcmRhIGVuIGxhIGZpbGEgZGUgYWp1c3RlcyAoU3VwYWJhc2UpIG8gZW4gZXN0ZSBkaXNwb3NpdGl2bywgeSBudW5jYSBzZSBtdWVzdHJhIGNvbXBsZXRhLicsCiAgICBzYXZlOiAnR3VhcmRhciBhanVzdGVzJywKICAgIHNhdmVkOiAnR3VhcmRhZG8uJywKICB9LAogIGZyOiB7CiAgICB0aXRsZTogJ1BhcmFtw6h0cmVzIGFkbWluIOKAlCBJQScsCiAgICBhZG1pbk9ubHk6ICdBZG1pbiB1bmlxdWVtZW50LiBMZXMgY2zDqXMgbmUgc29udCBqYW1haXMgYWZmaWNow6llcyBlbiBlbnRpZXIgbmkgZW5yZWdpc3Ryw6llcyBkYW5zIHVuIGZpY2hpZXIuJywKICAgIHNlbmRNb2RlOiAnRW52b2kgZGVzIHJhcHBvcnRzIHZlcnMgbOKAmUlBJywKICAgIGRpcmVjdDogJ0RpcmVjdCAocHJpbmNpcGFsKScsCiAgICBkaXJlY3RIZWxwOiAnRW52b2llIGxlIHJhcHBvcnQgYXUgQ2xvdWRmbGFyZSBXb3JrZXIgOiBHZW1pbmkgcsOpZGlnZSwgR3JvcSByZWxpdCwgR2VtaW5pIGNvcnJpZ2UuIExlcyBjbMOpcyBzb250IHN0b2Nrw6llcyBjb21tZSBzZWNyZXRzIGR1IFdvcmtlciBldCBu4oCZYXBwYXJhaXNzZW50IGphbWFpcyBkYW5zIGxlIG5hdmlnYXRldXIuJywKICAgIG44bjogJ244biAoc2Vjb3VycyknLAogICAgbjhuSGVscDogJ0Vudm9pZSBsZSByYXBwb3J0IGF1IHdlYmhvb2sgbjhuLiBTZWNvdXJzIHVuaXF1ZW1lbnQg4oCUIGzigJllc3NhaSBncmF0dWl0IG44biBzZSB0ZXJtaW5lIHZlcnMgbGUgMjAyNy0wMS0xNC4nLAogICAgd29ya2VyVXJsOiAnVVJMIGR1IFdvcmtlcicsCiAgICB3b3JrZXJVcmxQaDogJ2h0dHBzOi8vY3ZlZHItYWkuPHN1YmRvbWFpbj4ud29ya2Vycy5kZXYnLAogICAgd2ViaG9va1VybDogJ1VSTCBkdSB3ZWJob29rIG44bicsCiAgICB3ZWJob29rVXJsUGg6ICdodHRwczovL2N2ZWRyLmFwcC5uOG4uY2xvdWQvd2ViaG9vay9jdmVkci1hcGktOWYzazdkMicsCiAgICBnZW1pbmlLZXk6ICdDbMOpIEdlbWluaSAoR29vZ2xlIEFJIFN0dWRpbyDigJQgZ3JhdHVpdCknLAogICAgZ3JvcUtleTogJ0Nsw6kgR3JvcSAoZ3JhdHVpdGUpJywKICAgIGtleVNhdmVkOiAnRW5yZWdpc3Ryw6llLCBzZSB0ZXJtaW5lIHBhcicsCiAgICBrZXlFbXB0eTogJ05vbiBkw6lmaW5pZScsCiAgICBrZXlQbGFjZWhvbGRlcjogJ0NvbGxleiBsYSBjbMOpIGljaSAoamFtYWlzIGFmZmljaMOpZSBlbiBlbnRpZXIpJywKICAgIGtleUNoYW5nZTogJ01vZGlmaWVyJywKICAgIGtleUNsZWFyOiAnRWZmYWNlcicsCiAgICBrZXlIZWxwOiAnTGEgY2zDqSBlc3Qgc3RvY2vDqWUgdW5pcXVlbWVudCBkYW5zIGxhIGxpZ25lIGRlIHBhcmFtw6h0cmVzIChTdXBhYmFzZSkgb3Ugc3VyIGNldCBhcHBhcmVpbCwgZXQgbuKAmWVzdCBqYW1haXMgYWZmaWNow6llIGVuIGVudGllci4nLAogICAgc2F2ZTogJ0VucmVnaXN0cmVyJywKICAgIHNhdmVkOiAnRW5yZWdpc3Ryw6kuJywKICB9LAogIGhpOiB7CiAgICB0aXRsZTogJ+Ckj+CkoeCkruCkv+CkqCDgpLjgpYfgpJ/gpL/gpILgpJfgpY3gpLgg4oCUIEFJJywKICAgIGFkbWluT25seTogJ+CkleClh+CkteCksiDgpI/gpKHgpK7gpL/gpKgg4KSV4KWHIOCksuCkv+Ckj+ClpCDgpJXgpYHgpILgpJzgpL/gpK/gpL7gpIEg4KSV4KSt4KWAIOCkquClguCksOClgCDgpKjgpLngpYDgpIIg4KSm4KS/4KSW4KS+4KSIIOCknOCkvuCkpOClgOCkgiDgpJTgpLAg4KSV4KS/4KS44KWAIOCkq+CkvOCkvuCkh+CksiDgpK7gpYfgpIIg4KS44KS54KWH4KSc4KWAIOCkqOCkueClgOCkgiDgpJzgpL7gpKTgpYDgpILgpaQnLAogICAgc2VuZE1vZGU6ICfgpLDgpL/gpKrgpYvgpLDgpY3gpJ8gQUkg4KSV4KWLIOCkleCliOCkuOClhyDgpK3gpYfgpJzgpYAg4KSc4KS+4KSPJywKICAgIGRpcmVjdDogJ+CkuOClgOCkp+CkviAo4KSu4KWB4KSW4KWN4KSvKScsCiAgICBkaXJlY3RIZWxwOiAn4KSw4KS/4KSq4KWL4KSw4KWN4KSfIENsb3VkZmxhcmUgV29ya2VyIOCkleCliyDgpK3gpYfgpJzgpKTgpL4g4KS54KWIOiBHZW1pbmkg4KSy4KS/4KSW4KSk4KS+IOCkueCliCwgR3JvcSDgpLjgpK7gpYDgpJXgpY3gpLfgpL4g4KSV4KSw4KSk4KS+IOCkueCliCwgR2VtaW5pIOCkuOClgeCkp+CkvuCksOCkpOCkviDgpLngpYjgpaQg4KSV4KWB4KSC4KSc4KS/4KSv4KS+4KSBIFdvcmtlciBzZWNyZXRzIOCkleClhyDgpLDgpYLgpKog4KSu4KWH4KSCIOCksOCkueCkpOClgCDgpLngpYjgpIIg4KSU4KSwIOCkrOCljeCksOCkvuCkieCknOCkvOCksCDgpK7gpYfgpIIg4KSV4KSt4KWAIOCkqOCkueClgOCkgiDgpKbgpL/gpJbgpKTgpYDgpILgpaQnLAogICAgbjhuOiAnbjhuICjgpKzgpYjgpJXgpIXgpKopJywKICAgIG44bkhlbHA6ICfgpLDgpL/gpKrgpYvgpLDgpY3gpJ8gbjhuIHdlYmhvb2sg4KSV4KWLIOCkreClh+CknOCkpOCkviDgpLngpYjgpaQg4KSV4KWH4KS14KSyIOCkrOCliOCkleCkheCkqiDigJQgbjhuIOCkqOCkv+Ckg+CktuClgeCksuCljeCklSDgpKrgpLDgpYDgpJXgpY3gpLfgpKMg4KSy4KSX4KSt4KSXIDIwMjctMDEtMTQg4KSV4KWLIOCkuOCkruCkvuCkquCljeCkpCDgpLngpYvgpKTgpL4g4KS54KWI4KWkJywKICAgIHdvcmtlclVybDogJ1dvcmtlciBVUkwnLAogICAgd29ya2VyVXJsUGg6ICdodHRwczovL2N2ZWRyLWFpLjxzdWJkb21haW4+LndvcmtlcnMuZGV2JywKICAgIHdlYmhvb2tVcmw6ICduOG4gd2ViaG9vayBVUkwnLAogICAgd2ViaG9va1VybFBoOiAnaHR0cHM6Ly9jdmVkci5hcHAubjhuLmNsb3VkL3dlYmhvb2svY3ZlZHItYXBpLTlmM2s3ZDInLAogICAgZ2VtaW5pS2V5OiAnR2VtaW5pIOCkleClgeCkguCknOClgCAoR29vZ2xlIEFJIFN0dWRpbyDigJQg4KSo4KS/4KSD4KS24KWB4KSy4KWN4KSVKScsCiAgICBncm9xS2V5OiAnR3JvcSDgpJXgpYHgpILgpJzgpYAgKOCkqOCkv+Ckg+CktuClgeCksuCljeCklSknLAogICAga2V5U2F2ZWQ6ICfgpLjgpLngpYfgpJzgpYAg4KSX4KSILCDgpIXgpILgpKQg4KSu4KWH4KSCJywKICAgIGtleUVtcHR5OiAn4KS44KWH4KSfIOCkqOCkueClgOCkgiDgpLngpYgnLAogICAga2V5UGxhY2Vob2xkZXI6ICfgpJXgpYHgpILgpJzgpYAg4KSv4KS54KS+4KSBIOCkmuCkv+CkquCkleCkvuCkj+CkgSAo4KSV4KSt4KWAIOCkquClguCksOClgCDgpKjgpLngpYDgpIIg4KSm4KS/4KSW4KWH4KSX4KWAKScsCiAgICBrZXlDaGFuZ2U6ICfgpKzgpKbgpLLgpYfgpIInLAogICAga2V5Q2xlYXI6ICfgpLngpJ/gpL7gpI/gpIEnLAogICAga2V5SGVscDogJ+CkleClgeCkguCknOClgCDgpJXgpYfgpLXgpLIg4KS44KWH4KSf4KS/4KSC4KSX4KWN4KS4IOCkquCkguCkleCljeCkpOCkvyAoU3VwYWJhc2UpIOCkr+CkviDgpIfgpLgg4KSh4KS/4KS14KS+4KSH4KS4IOCkruClh+CkgiDgpLjgpLngpYfgpJzgpYAg4KSc4KS+4KSk4KWAIOCkueCliCwg4KSU4KSwIOCkleCkreClgCDgpKrgpYLgpLDgpYAg4KSo4KS54KWA4KSCIOCkpuCkv+CkluCkvuCkiCDgpJzgpL7gpKTgpYDgpaQnLAogICAgc2F2ZTogJ+CkuOClh+Ckn+Ckv+CkguCkl+CljeCkuCDgpLjgpLngpYfgpJzgpYfgpIInLAogICAgc2F2ZWQ6ICfgpLjgpLngpYfgpJzgpL4g4KSX4KSv4KS+4KWkJywKICB9LAp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBBZG1pblNldHRpbmdzKHsgc2V0dGluZ3MsIG9uU2F2ZSwgbGFuZyA9ICdhcicgfTogQWRtaW5TZXR0aW5nc1Byb3BzKSB7CiAgY29uc3QgdCA9IFNUUltsYW5nXQogIGNvbnN0IFttb2RlLCBzZXRNb2RlXSA9IHVzZVN0YXRlPEFpU2VuZE1vZGU+KHNldHRpbmdzLmFpU2VuZE1vZGUpCiAgY29uc3QgW3dvcmtlclVybCwgc2V0V29ya2VyVXJsXSA9IHVzZVN0YXRlKHNldHRpbmdzLndvcmtlclVybCkKICBjb25zdCBbbjhuV2ViaG9va1VybCwgc2V0TjhuV2ViaG9va1VybF0gPSB1c2VTdGF0ZShzZXR0aW5ncy5uOG5XZWJob29rVXJsKQogIC8vIEtleXM6IGtlZXAgdGhlIHNhdmVkIHZhbHVlIGluIHN0YXRlIChuZXZlciByZW5kZXJlZCBhcyB0ZXh0KS4gRWRpdGluZwogIC8vIHN0YXJ0cyBmcm9tIGVtcHR5IHNvIHRoZSBvbGQgdmFsdWUgaXMgbmV2ZXIgcGxhY2VkIGluIGFuIGlucHV0LgogIGNvbnN0IFtnZW1pbmlLZXksIHNldEdlbWluaUtleV0gPSB1c2VTdGF0ZShzZXR0aW5ncy5nZW1pbmlLZXkpCiAgY29uc3QgW2dyb3FLZXksIHNldEdyb3FLZXldID0gdXNlU3RhdGUoc2V0dGluZ3MuZ3JvcUtleSkKICBjb25zdCBbZWRpdGluZ0dlbWluaSwgc2V0RWRpdGluZ0dlbWluaV0gPSB1c2VTdGF0ZShzZXR0aW5ncy5nZW1pbmlLZXkgPT09ICcnKQogIGNvbnN0IFtlZGl0aW5nR3JvcSwgc2V0RWRpdGluZ0dyb3FdID0gdXNlU3RhdGUoc2V0dGluZ3MuZ3JvcUtleSA9PT0gJycpCiAgY29uc3QgW2dlbWluaURyYWZ0LCBzZXRHZW1pbmlEcmFmdF0gPSB1c2VTdGF0ZSgnJykKICBjb25zdCBbZ3JvcURyYWZ0LCBzZXRHcm9xRHJhZnRdID0gdXNlU3RhdGUoJycpCiAgY29uc3QgW3NhdmVkTXNnLCBzZXRTYXZlZE1zZ10gPSB1c2VTdGF0ZShmYWxzZSkKCiAgY29uc3QgZmllbGRTdHlsZTogUmVhY3QuQ1NTUHJvcGVydGllcyA9IHsKICAgIHdpZHRoOiAnMTAwJScsCiAgICBmb250OiAnaW5oZXJpdCcsCiAgICBwYWRkaW5nOiAnMC41cmVtJywKICAgIGJvcmRlclJhZGl1czogNiwKICAgIGJvcmRlcjogJzFweCBzb2xpZCB2YXIoLS1ib3JkZXIsICNjY2MpJywKICAgIGJveFNpemluZzogJ2JvcmRlci1ib3gnLAogIH0KCiAgZnVuY3Rpb24gc2F2ZSgpIHsKICAgIG9uU2F2ZSh7CiAgICAgIGFpU2VuZE1vZGU6IG1vZGUsCiAgICAgIHdvcmtlclVybDogd29ya2VyVXJsLnRyaW0oKSwKICAgICAgbjhuV2ViaG9va1VybDogbjhuV2ViaG9va1VybC50cmltKCksCiAgICAgIGdlbWluaUtleTogZWRpdGluZ0dlbWluaSA/IGdlbWluaURyYWZ0LnRyaW0oKSA6IGdlbWluaUtleSwKICAgICAgZ3JvcUtleTogZWRpdGluZ0dyb3EgPyBncm9xRHJhZnQudHJpbSgpIDogZ3JvcUtleSwKICAgIH0pCiAgICBpZiAoZWRpdGluZ0dlbWluaSkgewogICAgICBzZXRHZW1pbmlLZXkoZ2VtaW5pRHJhZnQudHJpbSgpKQogICAgICBzZXRFZGl0aW5nR2VtaW5pKGZhbHNlKQogICAgICBzZXRHZW1pbmlEcmFmdCgnJykKICAgIH0KICAgIGlmIChlZGl0aW5nR3JvcSkgewogICAgICBzZXRHcm9xS2V5KGdyb3FEcmFmdC50cmltKCkpCiAgICAgIHNldEVkaXRpbmdHcm9xKGZhbHNlKQogICAgICBzZXRHcm9xRHJhZnQoJycpCiAgICB9CiAgICBzZXRTYXZlZE1zZyh0cnVlKQogIH0KCiAgZnVuY3Rpb24ga2V5Um93KAogICAgbGFiZWw6IHN0cmluZywKICAgIHNhdmVkVmFsdWU6IHN0cmluZywKICAgIGVkaXRpbmc6IGJvb2xlYW4sCiAgICBkcmFmdDogc3RyaW5nLAogICAgc2V0RHJhZnQ6ICh2OiBzdHJpbmcpID0+IHZvaWQsCiAgICBzdGFydEVkaXQ6ICgpID0+IHZvaWQsCiAgICBjbGVhcjogKCkgPT4gdm9pZCwKICApIHsKICAgIHJldHVybiAoCiAgICAgIDxkaXYgc3R5bGU9e3sgbWFyZ2luQm90dG9tOiAnMXJlbScgfX0+CiAgICAgICAgPGxhYmVsIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIGZvbnRXZWlnaHQ6IDcwMCwgbWFyZ2luQm90dG9tOiAnMC4yNXJlbScgfX0+e2xhYmVsfTwvbGFiZWw+CiAgICAgICAge2VkaXRpbmcgPyAoCiAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgdHlwZT0icGFzc3dvcmQiCiAgICAgICAgICAgIHZhbHVlPXtkcmFmdH0KICAgICAgICAgICAgYXV0b0NvbXBsZXRlPSJvZmYiCiAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0RHJhZnQoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgICBwbGFjZWhvbGRlcj17dC5rZXlQbGFjZWhvbGRlcn0KICAgICAgICAgICAgc3R5bGU9e2ZpZWxkU3R5bGV9CiAgICAgICAgICAgIGFyaWEtbGFiZWw9e2xhYmVsfQogICAgICAgICAgLz4KICAgICAgICApIDogKAogICAgICAgICAgPGRpdiBzdHlsZT17eyBkaXNwbGF5OiAnZmxleCcsIGdhcDogJzAuNXJlbScsIGFsaWduSXRlbXM6ICdjZW50ZXInLCBmbGV4V3JhcDogJ3dyYXAnIH19PgogICAgICAgICAgICA8c3Bhbj4KICAgICAgICAgICAgICB7c2F2ZWRWYWx1ZSA/IGAke3Qua2V5U2F2ZWR9ICR7bWFza0tleShzYXZlZFZhbHVlKX1gIDogdC5rZXlFbXB0eX0KICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJnb2xkIiBvbkNsaWNrPXtzdGFydEVkaXR9Pnt0LmtleUNoYW5nZX08L2J1dHRvbj4KICAgICAgICAgICAge3NhdmVkVmFsdWUgIT09ICcnICYmICgKICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17Y2xlYXJ9Pnt0LmtleUNsZWFyfTwvYnV0dG9uPgogICAgICAgICAgICApfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgKX0KICAgICAgICA8cCBzdHlsZT17eyBtYXJnaW46ICcwLjI1cmVtIDAgMCcsIGZvbnRTaXplOiAnMC44NXJlbScsIGNvbG9yOiAndmFyKC0tbXV0ZWQpJyB9fT57dC5rZXlIZWxwfTwvcD4KICAgICAgPC9kaXY+CiAgICApCiAgfQoKICByZXR1cm4gKAogICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJjYXJkIj4KICAgICAgPGgyPnt0LnRpdGxlfTwvaDI+CiAgICAgIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tbXV0ZWQpJyB9fT57dC5hZG1pbk9ubHl9PC9wPgoKICAgICAgPGZpZWxkc2V0IHN0eWxlPXt7IGJvcmRlcjogJzFweCBzb2xpZCB2YXIoLS1ib3JkZXIsICNjY2MpJywgYm9yZGVyUmFkaXVzOiA4LCBtYXJnaW5Cb3R0b206ICcxcmVtJyB9fT4KICAgICAgICA8bGVnZW5kIHN0eWxlPXt7IGZvbnRXZWlnaHQ6IDcwMCB9fT57dC5zZW5kTW9kZX08L2xlZ2VuZD4KICAgICAgICA8bGFiZWwgc3R5bGU9e3sgZGlzcGxheTogJ2Jsb2NrJywgbWFyZ2luQm90dG9tOiAnMC41cmVtJyB9fT4KICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICB0eXBlPSJyYWRpbyIKICAgICAgICAgICAgbmFtZT0iYWlTZW5kTW9kZSIKICAgICAgICAgICAgY2hlY2tlZD17bW9kZSA9PT0gJ2RpcmVjdCd9CiAgICAgICAgICAgIG9uQ2hhbmdlPXsoKSA9PiBzZXRNb2RlKCdkaXJlY3QnKX0KICAgICAgICAgIC8+eycgJ30KICAgICAgICAgIHt0LmRpcmVjdH0KICAgICAgICAgIDxzcGFuIHN0eWxlPXt7IGRpc3BsYXk6ICdibG9jaycsIGZvbnRTaXplOiAnMC44NXJlbScsIGNvbG9yOiAndmFyKC0tbXV0ZWQpJyB9fT57dC5kaXJlY3RIZWxwfTwvc3Bhbj4KICAgICAgICA8L2xhYmVsPgogICAgICAgIDxsYWJlbCBzdHlsZT17eyBkaXNwbGF5OiAnYmxvY2snIH19PgogICAgICAgICAgPGlucHV0CiAgICAgICAgICAgIHR5cGU9InJhZGlvIgogICAgICAgICAgICBuYW1lPSJhaVNlbmRNb2RlIgogICAgICAgICAgICBjaGVja2VkPXttb2RlID09PSAnbjhuJ30KICAgICAgICAgICAgb25DaGFuZ2U9eygpID0+IHNldE1vZGUoJ244bicpfQogICAgICAgICAgLz57JyAnfQogICAgICAgICAge3QubjhufQogICAgICAgICAgPHNwYW4gc3R5bGU9e3sgZGlzcGxheTogJ2Jsb2NrJywgZm9udFNpemU6ICcwLjg1cmVtJywgY29sb3I6ICd2YXIoLS1tdXRlZCknIH19Pnt0Lm44bkhlbHB9PC9zcGFuPgogICAgICAgIDwvbGFiZWw+CiAgICAgIDwvZmllbGRzZXQ+CgogICAgICA8ZGl2IHN0eWxlPXt7IG1hcmdpbkJvdHRvbTogJzFyZW0nIH19PgogICAgICAgIDxsYWJlbCBodG1sRm9yPSJjdmVkci13b3JrZXItdXJsIiBzdHlsZT17eyBkaXNwbGF5OiAnYmxvY2snLCBmb250V2VpZ2h0OiA3MDAsIG1hcmdpbkJvdHRvbTogJzAuMjVyZW0nIH19PgogICAgICAgICAge3Qud29ya2VyVXJsfQogICAgICAgIDwvbGFiZWw+CiAgICAgICAgPGlucHV0CiAgICAgICAgICBpZD0iY3ZlZHItd29ya2VyLXVybCIKICAgICAgICAgIHR5cGU9InVybCIKICAgICAgICAgIGRpcj0ibHRyIgogICAgICAgICAgdmFsdWU9e3dvcmtlclVybH0KICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0V29ya2VyVXJsKGUudGFyZ2V0LnZhbHVlKX0KICAgICAgICAgIHBsYWNlaG9sZGVyPXt0LndvcmtlclVybFBofQogICAgICAgICAgc3R5bGU9e2ZpZWxkU3R5bGV9CiAgICAgICAgLz4KICAgICAgPC9kaXY+CgogICAgICA8ZGl2IHN0eWxlPXt7IG1hcmdpbkJvdHRvbTogJzFyZW0nIH19PgogICAgICAgIDxsYWJlbCBodG1sRm9yPSJjdmVkci1uOG4tdXJsIiBzdHlsZT17eyBkaXNwbGF5OiAnYmxvY2snLCBmb250V2VpZ2h0OiA3MDAsIG1hcmdpbkJvdHRvbTogJzAuMjVyZW0nIH19PgogICAgICAgICAge3Qud2ViaG9va1VybH0KICAgICAgICA8L2xhYmVsPgogICAgICAgIDxpbnB1dAogICAgICAgICAgaWQ9ImN2ZWRyLW44bi11cmwiCiAgICAgICAgICB0eXBlPSJ1cmwiCiAgICAgICAgICBkaXI9Imx0ciIKICAgICAgICAgIHZhbHVlPXtuOG5XZWJob29rVXJsfQogICAgICAgICAgb25DaGFuZ2U9eyhlKSA9PiBzZXROOG5XZWJob29rVXJsKGUudGFyZ2V0LnZhbHVlKX0KICAgICAgICAgIHBsYWNlaG9sZGVyPXt0LndlYmhvb2tVcmxQaH0KICAgICAgICAgIHN0eWxlPXtmaWVsZFN0eWxlfQogICAgICAgIC8+CiAgICAgIDwvZGl2PgoKICAgICAge2tleVJvdyh0LmdlbWluaUtleSwgZ2VtaW5pS2V5LCBlZGl0aW5nR2VtaW5pLCBnZW1pbmlEcmFmdCwgc2V0R2VtaW5pRHJhZnQsICgpID0+IHsKICAgICAgICBzZXRHZW1pbmlEcmFmdCgnJykKICAgICAgICBzZXRFZGl0aW5nR2VtaW5pKHRydWUpCiAgICAgIH0sICgpID0+IHsKICAgICAgICBzZXRHZW1pbmlLZXkoJycpCiAgICAgICAgc2V0R2VtaW5pRHJhZnQoJycpCiAgICAgICAgc2V0RWRpdGluZ0dlbWluaSh0cnVlKQogICAgICB9KX0KICAgICAge2tleVJvdyh0Lmdyb3FLZXksIGdyb3FLZXksIGVkaXRpbmdHcm9xLCBncm9xRHJhZnQsIHNldEdyb3FEcmFmdCwgKCkgPT4gewogICAgICAgIHNldEdyb3FEcmFmdCgnJykKICAgICAgICBzZXRFZGl0aW5nR3JvcSh0cnVlKQogICAgICB9LCAoKSA9PiB7CiAgICAgICAgc2V0R3JvcUtleSgnJykKICAgICAgICBzZXRHcm9xRHJhZnQoJycpCiAgICAgICAgc2V0RWRpdGluZ0dyb3EodHJ1ZSkKICAgICAgfSl9CgogICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJwcmltYXJ5IiBvbkNsaWNrPXtzYXZlfT57dC5zYXZlfTwvYnV0dG9uPgogICAgICB7c2F2ZWRNc2cgJiYgPHAgcm9sZT0ic3RhdHVzIiBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLW11dGVkKScgfX0+e3Quc2F2ZWR9PC9wPn0KICAgIDwvc2VjdGlvbj4KICApCn0K
+// CVEDR — Admin settings UI (admin-only).
+// Self-contained: receives settings + onSave via props, owns no app data.
+// API keys are password inputs: the full key is NEVER displayed. When a key
+// is already saved, only its masked ending (… + last 4 chars) is shown.
+// Keys are stored by the parent (Supabase settings row or localStorage),
+// never written to any file. No real keys in this code.
+
+import { useState } from 'react'
+import type { AiConnectionSettings, AiSendMode } from './aiClient.ts'
+
+export interface AdminSettingsData extends AiConnectionSettings {
+  /** Full Gemini key value (held in memory only; never rendered as text). */
+  geminiKey: string
+  /** Full Groq key value (held in memory only; never rendered as text). */
+  groqKey: string
+}
+
+export interface AdminSettingsProps {
+  settings: AdminSettingsData
+  onSave: (settings: AdminSettingsData) => void
+  lang?: 'ar' | 'en' | 'es' | 'fr' | 'hi'
+}
+
+/** Show only the masked ending of a key, e.g. "…A-kg". Never the full key. */
+export function maskKey(key: string): string {
+  if (!key) return ''
+  const tail = key.slice(-4)
+  return `…${tail}`
+}
+
+const STR: Record<
+  NonNullable<AdminSettingsProps['lang']>,
+  Record<string, string>
+> = {
+  ar: {
+    title: 'إعدادات المسؤول — الذكاء الاصطناعي',
+    adminOnly: 'هذه الإعدادات للمسؤول فقط. المفاتيح لا تظهر أبداً كاملة ولا تُحفظ في أي ملف.',
+    sendMode: 'طريقة إرسال التقرير للذكاء الاصطناعي',
+    direct: 'مباشر (الأساس)',
+    directHelp: 'يرسل التقرير إلى Cloudflare Worker: Gemini يكتب، ثم Groq يراجع، ثم Gemini يصحح. المفاتيح محفوظة كأسرار في Worker ولا تظهر في المتصفح.',
+    n8n: 'n8n (احتياطي)',
+    n8nHelp: 'يرسل التقرير إلى Webhook في n8n. احتياطي فقط — تجربة n8n المجانية تنتهي حوالي 2027-01-14.',
+    workerUrl: 'رابط الـ Worker',
+    workerUrlPh: 'https://cvedr-ai.<subdomain>.workers.dev',
+    webhookUrl: 'رابط Webhook في n8n',
+    webhookUrlPh: 'https://cvedr.app.n8n.cloud/webhook/cvedr-api-9f3k7d2',
+    geminiKey: 'مفتاح Gemini (Google AI Studio — مجاني)',
+    groqKey: 'مفتاح Groq (مجاني)',
+    keySaved: 'محفوظ، ينتهي بـ',
+    keyEmpty: 'غير مضبوط',
+    keyPlaceholder: 'الصق المفتاح هنا (لن يظهر كاملاً أبداً)',
+    keyChange: 'تغيير',
+    keyClear: 'مسح',
+    keyHelp: 'المفتاح يُحفظ في صف الإعدادات (Supabase) أو في هذا الجهاز فقط، ولا يُعرض كاملاً لأحد.',
+    save: 'حفظ الإعدادات',
+    saved: 'تم الحفظ.',
+  },
+  en: {
+    title: 'Admin settings — AI',
+    adminOnly: 'Admin only. Keys are never shown in full and never saved to any file.',
+    sendMode: 'How reports are sent to AI',
+    direct: 'Direct (primary)',
+    directHelp: 'Sends the report to the Cloudflare Worker: Gemini writes, Groq reviews, Gemini corrects. Keys are stored as Worker secrets and never appear in the browser.',
+    n8n: 'n8n (fallback)',
+    n8nHelp: 'Sends the report to the n8n webhook. Fallback only — the n8n free trial ends around 2027-01-14.',
+    workerUrl: 'Worker URL',
+    workerUrlPh: 'https://cvedr-ai.<subdomain>.workers.dev',
+    webhookUrl: 'n8n webhook URL',
+    webhookUrlPh: 'https://cvedr.app.n8n.cloud/webhook/cvedr-api-9f3k7d2',
+    geminiKey: 'Gemini key (Google AI Studio — free)',
+    groqKey: 'Groq key (free)',
+    keySaved: 'Saved, ends with',
+    keyEmpty: 'Not set',
+    keyPlaceholder: 'Paste the key here (never shown in full)',
+    keyChange: 'Change',
+    keyClear: 'Clear',
+    keyHelp: 'The key is stored only in the settings row (Supabase) or on this device, and is never shown in full to anyone.',
+    save: 'Save settings',
+    saved: 'Saved.',
+  },
+  es: {
+    title: 'Ajustes del administrador — IA',
+    adminOnly: 'Solo para el administrador. Las claves nunca se muestran completas ni se guardan en ningún archivo.',
+    sendMode: 'Cómo se envían los informes a la IA',
+    direct: 'Directo (principal)',
+    directHelp: 'Envía el informe al Cloudflare Worker: Gemini escribe, Groq revisa, Gemini corrige. Las claves se guardan como secretos del Worker y nunca aparecen en el navegador.',
+    n8n: 'n8n (respaldo)',
+    n8nHelp: 'Envía el informe al webhook de n8n. Solo como respaldo: la prueba gratuita de n8n termina alrededor del 2027-01-14.',
+    workerUrl: 'URL del Worker',
+    workerUrlPh: 'https://cvedr-ai.<subdomain>.workers.dev',
+    webhookUrl: 'URL del webhook de n8n',
+    webhookUrlPh: 'https://cvedr.app.n8n.cloud/webhook/cvedr-api-9f3k7d2',
+    geminiKey: 'Clave de Gemini (Google AI Studio — gratis)',
+    groqKey: 'Clave de Groq (gratis)',
+    keySaved: 'Guardada, termina en',
+    keyEmpty: 'No configurada',
+    keyPlaceholder: 'Pegue la clave aquí (nunca se muestra completa)',
+    keyChange: 'Cambiar',
+    keyClear: 'Borrar',
+    keyHelp: 'La clave solo se guarda en la fila de ajustes (Supabase) o en este dispositivo, y nunca se muestra completa.',
+    save: 'Guardar ajustes',
+    saved: 'Guardado.',
+  },
+  fr: {
+    title: 'Paramètres admin — IA',
+    adminOnly: 'Admin uniquement. Les clés ne sont jamais affichées en entier ni enregistrées dans un fichier.',
+    sendMode: 'Envoi des rapports vers l’IA',
+    direct: 'Direct (principal)',
+    directHelp: 'Envoie le rapport au Cloudflare Worker : Gemini rédige, Groq relit, Gemini corrige. Les clés sont stockées comme secrets du Worker et n’apparaissent jamais dans le navigateur.',
+    n8n: 'n8n (secours)',
+    n8nHelp: 'Envoie le rapport au webhook n8n. Secours uniquement — l’essai gratuit n8n se termine vers le 2027-01-14.',
+    workerUrl: 'URL du Worker',
+    workerUrlPh: 'https://cvedr-ai.<subdomain>.workers.dev',
+    webhookUrl: 'URL du webhook n8n',
+    webhookUrlPh: 'https://cvedr.app.n8n.cloud/webhook/cvedr-api-9f3k7d2',
+    geminiKey: 'Clé Gemini (Google AI Studio — gratuit)',
+    groqKey: 'Clé Groq (gratuite)',
+    keySaved: 'Enregistrée, se termine par',
+    keyEmpty: 'Non définie',
+    keyPlaceholder: 'Collez la clé ici (jamais affichée en entier)',
+    keyChange: 'Modifier',
+    keyClear: 'Effacer',
+    keyHelp: 'La clé est stockée uniquement dans la ligne de paramètres (Supabase) ou sur cet appareil, et n’est jamais affichée en entier.',
+    save: 'Enregistrer',
+    saved: 'Enregistré.',
+  },
+  hi: {
+    title: 'एडमिन सेटिंग्स — AI',
+    adminOnly: 'केवल एडमिन के लिए। कुंजियाँ कभी पूरी नहीं दिखाई जातीं और किसी फ़ाइल में सहेजी नहीं जातीं।',
+    sendMode: 'रिपोर्ट AI को कैसे भेजी जाए',
+    direct: 'सीधा (मुख्य)',
+    directHelp: 'रिपोर्ट Cloudflare Worker को भेजता है: Gemini लिखता है, Groq समीक्षा करता है, Gemini सुधारता है। कुंजियाँ Worker secrets के रूप में रहती हैं और ब्राउज़र में कभी नहीं दिखतीं।',
+    n8n: 'n8n (बैकअप)',
+    n8nHelp: 'रिपोर्ट n8n webhook को भेजता है। केवल बैकअप — n8n निःशुल्क परीक्षण लगभग 2027-01-14 को समाप्त होता है।',
+    workerUrl: 'Worker URL',
+    workerUrlPh: 'https://cvedr-ai.<subdomain>.workers.dev',
+    webhookUrl: 'n8n webhook URL',
+    webhookUrlPh: 'https://cvedr.app.n8n.cloud/webhook/cvedr-api-9f3k7d2',
+    geminiKey: 'Gemini कुंजी (Google AI Studio — निःशुल्क)',
+    groqKey: 'Groq कुंजी (निःशुल्क)',
+    keySaved: 'सहेजी गई, अंत में',
+    keyEmpty: 'सेट नहीं है',
+    keyPlaceholder: 'कुंजी यहाँ चिपकाएँ (कभी पूरी नहीं दिखेगी)',
+    keyChange: 'बदलें',
+    keyClear: 'हटाएँ',
+    keyHelp: 'कुंजी केवल सेटिंग्स पंक्ति (Supabase) या इस डिवाइस में सहेजी जाती है, और कभी पूरी नहीं दिखाई जाती।',
+    save: 'सेटिंग्स सहेजें',
+    saved: 'सहेजा गया।',
+  },
+}
+
+export default function AdminSettings({ settings, onSave, lang = 'ar' }: AdminSettingsProps) {
+  const t = STR[lang]
+  const [mode, setMode] = useState<AiSendMode>(settings.aiSendMode)
+  const [workerUrl, setWorkerUrl] = useState(settings.workerUrl)
+  const [n8nWebhookUrl, setN8nWebhookUrl] = useState(settings.n8nWebhookUrl)
+  // Keys: keep the saved value in state (never rendered as text). Editing
+  // starts from empty so the old value is never placed in an input.
+  const [geminiKey, setGeminiKey] = useState(settings.geminiKey)
+  const [groqKey, setGroqKey] = useState(settings.groqKey)
+  const [editingGemini, setEditingGemini] = useState(settings.geminiKey === '')
+  const [editingGroq, setEditingGroq] = useState(settings.groqKey === '')
+  const [geminiDraft, setGeminiDraft] = useState('')
+  const [groqDraft, setGroqDraft] = useState('')
+  const [savedMsg, setSavedMsg] = useState(false)
+
+  const fieldStyle: React.CSSProperties = {
+    width: '100%',
+    font: 'inherit',
+    padding: '0.5rem',
+    borderRadius: 6,
+    border: '1px solid var(--border, #ccc)',
+    boxSizing: 'border-box',
+  }
+
+  function save() {
+    onSave({
+      aiSendMode: mode,
+      workerUrl: workerUrl.trim(),
+      n8nWebhookUrl: n8nWebhookUrl.trim(),
+      geminiKey: editingGemini ? geminiDraft.trim() : geminiKey,
+      groqKey: editingGroq ? groqDraft.trim() : groqKey,
+    })
+    if (editingGemini) {
+      setGeminiKey(geminiDraft.trim())
+      setEditingGemini(false)
+      setGeminiDraft('')
+    }
+    if (editingGroq) {
+      setGroqKey(groqDraft.trim())
+      setEditingGroq(false)
+      setGroqDraft('')
+    }
+    setSavedMsg(true)
+  }
+
+  function keyRow(
+    label: string,
+    savedValue: string,
+    editing: boolean,
+    draft: string,
+    setDraft: (v: string) => void,
+    startEdit: () => void,
+    clear: () => void,
+  ) {
+    return (
+      <div style={{ marginBottom: '1rem' }}>
+        <label style={{ display: 'block', fontWeight: 700, marginBottom: '0.25rem' }}>{label}</label>
+        {editing ? (
+          <input
+            type="password"
+            value={draft}
+            autoComplete="off"
+            onChange={(e) => setDraft(e.target.value)}
+            placeholder={t.keyPlaceholder}
+            style={fieldStyle}
+            aria-label={label}
+          />
+        ) : (
+          <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
+            <span>
+              {savedValue ? `${t.keySaved} ${maskKey(savedValue)}` : t.keyEmpty}
+            </span>
+            <button type="button" className="gold" onClick={startEdit}>{t.keyChange}</button>
+            {savedValue !== '' && (
+              <button type="button" onClick={clear}>{t.keyClear}</button>
+            )}
+          </div>
+        )}
+        <p style={{ margin: '0.25rem 0 0', fontSize: '0.85rem', color: 'var(--muted)' }}>{t.keyHelp}</p>
+      </div>
+    )
+  }
+
+  return (
+    <section className="card">
+      <h2>{t.title}</h2>
+      <p style={{ color: 'var(--muted)' }}>{t.adminOnly}</p>
+
+      <fieldset style={{ border: '1px solid var(--border, #ccc)', borderRadius: 8, marginBottom: '1rem' }}>
+        <legend style={{ fontWeight: 700 }}>{t.sendMode}</legend>
+        <label style={{ display: 'block', marginBottom: '0.5rem' }}>
+          <input
+            type="radio"
+            name="aiSendMode"
+            checked={mode === 'direct'}
+            onChange={() => setMode('direct')}
+          />{' '}
+          {t.direct}
+          <span style={{ display: 'block', fontSize: '0.85rem', color: 'var(--muted)' }}>{t.directHelp}</span>
+        </label>
+        <label style={{ display: 'block' }}>
+          <input
+            type="radio"
+            name="aiSendMode"
+            checked={mode === 'n8n'}
+            onChange={() => setMode('n8n')}
+          />{' '}
+          {t.n8n}
+          <span style={{ display: 'block', fontSize: '0.85rem', color: 'var(--muted)' }}>{t.n8nHelp}</span>
+        </label>
+      </fieldset>
+
+      <div style={{ marginBottom: '1rem' }}>
+        <label htmlFor="cvedr-worker-url" style={{ display: 'block', fontWeight: 700, marginBottom: '0.25rem' }}>
+          {t.workerUrl}
+        </label>
+        <input
+          id="cvedr-worker-url"
+          type="url"
+          dir="ltr"
+          value={workerUrl}
+          onChange={(e) => setWorkerUrl(e.target.value)}
+          placeholder={t.workerUrlPh}
+          style={fieldStyle}
+        />
+      </div>
+
+      <div style={{ marginBottom: '1rem' }}>
+        <label htmlFor="cvedr-n8n-url" style={{ display: 'block', fontWeight: 700, marginBottom: '0.25rem' }}>
+          {t.webhookUrl}
+        </label>
+        <input
+          id="cvedr-n8n-url"
+          type="url"
+          dir="ltr"
+          value={n8nWebhookUrl}
+          onChange={(e) => setN8nWebhookUrl(e.target.value)}
+          placeholder={t.webhookUrlPh}
+          style={fieldStyle}
+        />
+      </div>
+
+      {keyRow(t.geminiKey, geminiKey, editingGemini, geminiDraft, setGeminiDraft, () => {
+        setGeminiDraft('')
+        setEditingGemini(true)
+      }, () => {
+        setGeminiKey('')
+        setGeminiDraft('')
+        setEditingGemini(true)
+      })}
+      {keyRow(t.groqKey, groqKey, editingGroq, groqDraft, setGroqDraft, () => {
+        setGroqDraft('')
+        setEditingGroq(true)
+      }, () => {
+        setGroqKey('')
+        setGroqDraft('')
+        setEditingGroq(true)
+      })}
+
+      <button type="button" className="primary" onClick={save}>{t.save}</button>
+      {savedMsg && <p role="status" style={{ color: 'var(--muted)' }}>{t.saved}</p>}
+    </section>
+  )
+}

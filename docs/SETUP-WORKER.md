@@ -1,1 +1,70 @@
-IyBDVkVEUiDigJQgQ2xvdWRmbGFyZSBXb3JrZXIgc2V0dXAgKGZyZWUgdGllcikKClRoZSBXb3JrZXIgaXMgdGhlIEFJIHByb3h5IGF0IGBQT1NUIC9hcGkvYWktcmVwb3J0YC4gSXQgaG9sZHMgdGhlIEFJIGtleXMgYXMKV29ya2VyIHNlY3JldHMgc28gdGhleSBuZXZlciBhcHBlYXIgaW4gdGhlIHJlcG8gb3IgaW4gdGhlIGJyb3dzZXIuCgojIyAxLiBDcmVhdGUgdGhlIFdvcmtlcgoKMS4gR28gdG8gaHR0cHM6Ly9kYXNoLmNsb3VkZmxhcmUuY29tIGFuZCBzaWduIGluIChmcmVlIGFjY291bnQsIG5vIGNhcmQpLgoyLiAqKldvcmtlcnMgJiBQYWdlcyDihpIgQ3JlYXRlIOKGkiBXb3JrZXIqKiwgb3IgZnJvbSB0aGUgY29tbWFuZCBsaW5lOgogICBgYGAKICAgY2Qgd29ya2VyCiAgIG5weCB3cmFuZ2xlciBsb2dpbgogICBucHggd3JhbmdsZXIgZGVwbG95CiAgIGBgYAogICBUaGUgV29ya2VyIG5hbWUgaXMgYGN2ZWRyLWFpYCAoc2VlIGB3b3JrZXIvd3JhbmdsZXIudG9tbGApLgoKIyMgMi4gU2V0IHRoZSBzZWNyZXRzIChuZXZlciBpbiBhbnkgZmlsZSkKCkV4YWN0IGNvbW1hbmRzLCBydW4gZnJvbSB0aGUgcmVwbydzIGB3b3JrZXIvYCBmb2xkZXI6CgpgYGBiYXNoCmNkIHdvcmtlcgpucHggd3JhbmdsZXIgc2VjcmV0IHB1dCBHRU1JTklfQVBJX0tFWQojIHBhc3RlIHRoZSBmcmVlIEdlbWluaSBrZXkgZnJvbSBHb29nbGUgQUkgU3R1ZGlvLCB0aGVuIEVudGVyCm5weCB3cmFuZ2xlciBzZWNyZXQgcHV0IEdST1FfQVBJX0tFWQojIHBhc3RlIHRoZSBmcmVlIEdyb3Ega2V5IGZyb20gdGhlIEdyb3EgY29uc29sZSwgdGhlbiBFbnRlcgpgYGAKCkNoZWNrIHdoYXQgaXMgc2V0IChuYW1lcyBvbmx5IOKAlCB2YWx1ZXMgYXJlIG5ldmVyIHNob3duKToKCmBgYGJhc2gKbnB4IHdyYW5nbGVyIHNlY3JldCBsaXN0CiMgZXhwZWN0ZWQ6IEdFTUlOSV9BUElfS0VZLCBHUk9RX0FQSV9LRVkKYGBgCgotIGBHRU1JTklfQVBJX0tFWWAg4oCUIGNyZWF0ZSBhIGZyZWUga2V5IGluIEdvb2dsZSBBSSBTdHVkaW8gKGh0dHBzOi8vYWlzdHVkaW8uZ29vZ2xlLmNvbSkuIE1vZGVsIHVzZWQ6IGBtb2RlbHMvZ2VtaW5pLTMuNS1mbGFzaC1saXRlYC4KLSBgR1JPUV9BUElfS0VZYCDigJQgY3JlYXRlIGEgZnJlZSBrZXkgaW4gdGhlIEdyb3EgY29uc29sZSAoaHR0cHM6Ly9jb25zb2xlLmdyb3EuY29tKS4gTW9kZWwgdXNlZDogYG9wZW5haS9ncHQtb3NzLTEyMGJgLgoKUGFzdGUgZWFjaCBrZXkgd2hlbiBwcm9tcHRlZC4gS2V5cyBhcmUgc3RvcmVkIGJ5IENsb3VkZmxhcmUsIGVuY3J5cHRlZDsgYHdyYW5nbGVyLnRvbWxgIGNvbnRhaW5zIHBsYWNlaG9sZGVycyBvbmx5LgoKIyMgMy4gSG93IHRoZSBlbmRwb2ludCB3b3JrcwoKLSBgR0VUIC9hcGkvaGVhbHRoYCDihpIgYHsib2siOnRydWUsInNlcnZpY2UiOiJjdmVkci1haSIsImNvbmZpZ3VyZWQiOnsiZ2VtaW5pIjp0cnVlfGZhbHNlLCJncm9xIjp0cnVlfGZhbHNlfX1gIChib29sZWFucyBvbmx5IOKAlCBrZXkgdmFsdWVzIGFyZSBuZXZlciByZXR1cm5lZCkKLSBgUE9TVCAvYXBpL2FpLXJlcG9ydGAgd2l0aCBgeyBzdGVwOiAid3JpdGUiIHwgInJldmlldyIgfCAiY29ycmVjdCIsIHJlcG9ydD8sIGRyYWZ0PywgcmV2aWV3PywgbGFuZz8gfWAKICAtIGB3cml0ZWAgbmVlZHMgYHJlcG9ydGA7IGByZXZpZXdgIG5lZWRzIGBkcmFmdGA7IGBjb3JyZWN0YCBuZWVkcyBgZHJhZnRgICsgYHJldmlld2AuCiAgLSBPbmUgQUkgc3RlcCBwZXIgcmVxdWVzdC4gVGhlIGNsaWVudCAoYHNyYy9hZG1pbi9haUNsaWVudC50c2ApIG9yY2hlc3RyYXRlcyB0aGUgMy1zdGVwIGNoYWluIChHZW1pbmkgd3JpdGVzIOKGkiBHcm9xIHJldmlld3Mg4oaSIEdlbWluaSBjb3JyZWN0cyksIHNhdmVzIHByb2dyZXNzIGFmdGVyIGVhY2ggc3RlcCwgYW5kIHJlc3VtZXMgZnJvbSB0aGUgZmFpbGVkIHN0ZXAgd2l0aCAxIGF1dG8tcmV0cnkgb24gdGltZW91dC4KICAtIFBlci1zdGVwIHRpbWVvdXQgaXMgMTgwcyAoQWJvcnRDb250cm9sbGVyKS4gT24gdGltZW91dCB0aGUgV29ya2VyIHJldHVybnMgSFRUUCA1MDQgYHsgZXJyb3I6ICJ0aW1lb3V0Iiwgc3RlcCwgcmVhc29uOiAidGltZW91dF9hZnRlcl8xODBzIiwgZHVyYXRpb25NcyB9YCDigJQgdGhlIFdvcmtlciBpdHNlbGYgZG9lcyBOT1QgcmV0cnk7IHRoZSBjbGllbnQgcmV0cmllcyBvbmNlIGFuZCByZXN1bWVzIGZyb20gdGhlIGZhaWxlZCBzdGVwIHdpdGhvdXQgcmUtY2FsbGluZyBzdWNjZXNzZnVsIHN0ZXBzLgogIC0gUHJvdmlkZXIgZmFpbHVyZXMgcmV0dXJuIEhUVFAgNTAyIGB7IGVycm9yOiAicHJvdmlkZXJfZXJyb3IiLCBzdGVwLCByZWFzb24sIGR1cmF0aW9uTXMgfWA7IGJhZCBzaGFwZXMgcmV0dXJuIEhUVFAgNDAwOyBtaXNzaW5nIHNlY3JldHMgcmV0dXJuIEhUVFAgNTAzIChzZWUgYmVsb3cpLgogIC0gQ09SUyBhbGxvd3Mgb25seSB0aGUgR2l0SHViIFBhZ2VzIG9yaWdpbiAoYGh0dHBzOi8vY2l2aWxtdXNlYWk3LWNvbW1pdHMuZ2l0aHViLmlvYCkgYW5kIGBodHRwOi8vbG9jYWxob3N0YCAvIGBodHRwOi8vMTI3LjAuMC4xYCBkZXYgb3JpZ2lucy4KICAtIFByb21wdHMgYXJlIHRoZSBzYW1lIGFzIHRoZSBuOG4gd29ya2Zsb3cgcHJvbXB0czogQXJhYmljIGRhaWx5LXJlcG9ydCBkcmFmdCBmcm9tIHN0cnVjdHVyZWQgcmVwb3J0IGRhdGEsIHJldmlldyBmb3IgY29tcGxldGVuZXNzL2FjY3VyYWN5L2NvbnNpc3RlbmN5LCBjb3JyZWN0IGJ5IGFwcGx5aW5nIHRoZSByZXZpZXcuIEVtcHR5IHNlY3Rpb25zIHJlbmRlciBhcyBg2YTYpyDYqtmI2KzYryDYqNmK2KfZhtin2Kog2YXYs9is2YTYqSDYp9mE2YrZiNmFYC4KLSBJZiB0aGUgbmVlZGVkIHNlY3JldCBpcyBtaXNzaW5nLCB0aGUgV29ya2VyIHJldHVybnMgSFRUUCA1MDMgd2l0aDoKICBgYGBqc29uCiAgeyJvayI6ZmFsc2UsImVycm9yIjoibm90X2NvbmZpZ3VyZWQiLCJzdGVwIjoid3JpdGUiLCJtaXNzaW5nIjpbIkdFTUlOSV9BUElfS0VZIl0sIm1lc3NhZ2UiOiJBSSBpcyBub3QgY29uZmlndXJlZDogV29ya2VyIHNlY3JldCBHRU1JTklfQVBJX0tFWSBpcyBtaXNzaW5nLi4uIn0KICBgYGAKLSBJbnZhbGlkIHJlcXVlc3Qgc2hhcGVzIHJldHVybiBIVFRQIDQwMCAoYGludmFsaWRfcmVxdWVzdGAgLyBgaW52YWxpZF9qc29uYCkuCgojIyA0LiBWZXJpZnkKCmBgYApjdXJsIGh0dHBzOi8vY3ZlZHItYWkuPHlvdXItc3ViZG9tYWluPi53b3JrZXJzLmRldi9hcGkvaGVhbHRoCmN1cmwgLVggUE9TVCBodHRwczovL2N2ZWRyLWFpLjx5b3VyLXN1YmRvbWFpbj4ud29ya2Vycy5kZXYvYXBpL2FpLXJlcG9ydCBcCiAgLUggJ2NvbnRlbnQtdHlwZTogYXBwbGljYXRpb24vanNvbicgXAogIC1kICd7InN0ZXAiOiJ3cml0ZSIsInJlcG9ydCI6e319JwpgYGAKCldpdGggc2VjcmV0cyBzZXQsIHRoZSBzZWNvbmQgY2FsbCBzaG91bGQgcmVhY2ggdGhlIEFJIHN0ZXAgaGFuZGxlciAobGF0ZXIgcGhhc2VzKS4gV2l0aG91dCBzZWNyZXRzLCBpdCByZXR1cm5zIHRoZSBgbm90X2NvbmZpZ3VyZWRgIEpTT04gYWJvdmUuCgojIyA1LiBQb2ludCB0aGUgc2l0ZSBhdCB0aGUgV29ya2VyCgpTZXQgdGhlIFdvcmtlciBVUkwgaW4gdGhlIGFwcCdzIGFkbWluIHNldHRpbmdzIGFmdGVyIGRlcGxveW1lbnQgKGFkbWluLW9ubHkpLiBUaGUgbjhuIHdlYmhvb2sgVVJMIHJlbWFpbnMgdGhlIG9wdGlvbmFsIGZhbGxiYWNrIChgYWlTZW5kTW9kZTogZGlyZWN0IHwgbjhuYCkuCg==
+# CVEDR — Cloudflare Worker setup (free tier)
+
+The Worker is the AI proxy at `POST /api/ai-report`. It holds the AI keys as
+Worker secrets so they never appear in the repo or in the browser.
+
+## 1. Create the Worker
+
+1. Go to https://dash.cloudflare.com and sign in (free account, no card).
+2. **Workers & Pages → Create → Worker**, or from the command line:
+   ```
+   cd worker
+   npx wrangler login
+   npx wrangler deploy
+   ```
+   The Worker name is `cvedr-ai` (see `worker/wrangler.toml`).
+
+## 2. Set the secrets (never in any file)
+
+Exact commands, run from the repo's `worker/` folder:
+
+```bash
+cd worker
+npx wrangler secret put GEMINI_API_KEY
+# paste the free Gemini key from Google AI Studio, then Enter
+npx wrangler secret put GROQ_API_KEY
+# paste the free Groq key from the Groq console, then Enter
+```
+
+Check what is set (names only — values are never shown):
+
+```bash
+npx wrangler secret list
+# expected: GEMINI_API_KEY, GROQ_API_KEY
+```
+
+- `GEMINI_API_KEY` — create a free key in Google AI Studio (https://aistudio.google.com). Model used: `models/gemini-3.5-flash-lite`.
+- `GROQ_API_KEY` — create a free key in the Groq console (https://console.groq.com). Model used: `openai/gpt-oss-120b`.
+
+Paste each key when prompted. Keys are stored by Cloudflare, encrypted; `wrangler.toml` contains placeholders only.
+
+## 3. How the endpoint works
+
+- `GET /api/health` → `{"ok":true,"service":"cvedr-ai","configured":{"gemini":true|false,"groq":true|false}}` (booleans only — key values are never returned)
+- `POST /api/ai-report` with `{ step: "write" | "review" | "correct", report?, draft?, review?, lang? }`
+  - `write` needs `report`; `review` needs `draft`; `correct` needs `draft` + `review`.
+  - One AI step per request. The client (`src/admin/aiClient.ts`) orchestrates the 3-step chain (Gemini writes → Groq reviews → Gemini corrects), saves progress after each step, and resumes from the failed step with 1 auto-retry on timeout.
+  - Per-step timeout is 180s (AbortController). On timeout the Worker returns HTTP 504 `{ error: "timeout", step, reason: "timeout_after_180s", durationMs }` — the Worker itself does NOT retry; the client retries once and resumes from the failed step without re-calling successful steps.
+  - Provider failures return HTTP 502 `{ error: "provider_error", step, reason, durationMs }`; bad shapes return HTTP 400; missing secrets return HTTP 503 (see below).
+  - CORS allows only the GitHub Pages origin (`https://civilmuseai7-commits.github.io`) and `http://localhost` / `http://127.0.0.1` dev origins.
+  - Prompts are the same as the n8n workflow prompts: Arabic daily-report draft from structured report data, review for completeness/accuracy/consistency, correct by applying the review. Empty sections render as `لا توجد بيانات مسجلة اليوم`.
+- If the needed secret is missing, the Worker returns HTTP 503 with:
+  ```json
+  {"ok":false,"error":"not_configured","step":"write","missing":["GEMINI_API_KEY"],"message":"AI is not configured: Worker secret GEMINI_API_KEY is missing..."}
+  ```
+- Invalid request shapes return HTTP 400 (`invalid_request` / `invalid_json`).
+
+## 4. Verify
+
+```
+curl https://cvedr-ai.<your-subdomain>.workers.dev/api/health
+curl -X POST https://cvedr-ai.<your-subdomain>.workers.dev/api/ai-report \
+  -H 'content-type: application/json' \
+  -d '{"step":"write","report":{}}'
+```
+
+With secrets set, the second call should reach the AI step handler (later phases). Without secrets, it returns the `not_configured` JSON above.
+
+## 5. Point the site at the Worker
+
+Set the Worker URL in the app's admin settings after deployment (admin-only). The n8n webhook URL remains the optional fallback (`aiSendMode: direct | n8n`).

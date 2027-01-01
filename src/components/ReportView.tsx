@@ -1,1 +1,192 @@
-Ly8gUmVwb3J0IHZpZXcgcGFnZTogcmVhZC1vbmx5IHJlcG9ydCB3aXRoIHRoZSAjY3ZlZHItcHJpbnQtYXJlYSBibG9jayB1c2VkCi8vIGJ5IHRoZSBQREYvcHJpbnQgZXhwb3J0LCBwbHVzIEV4Y2VsIC8gQ1NWIC8gY29weS1hcy10ZXh0IC8gV2hhdHNBcHAuCmltcG9ydCB7IHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgRGljdCwgTGFuZyB9IGZyb20gJy4uL2kxOG4vaW5kZXgudHMnCmltcG9ydCB0eXBlIHsgUHJvamVjdCwgUmVwb3J0IH0gZnJvbSAnLi4vZGF0YS90eXBlcy50cycKaW1wb3J0IHsKICBjb3B5UmVwb3J0VGV4dCwgZG93bmxvYWRDc3YsIGRvd25sb2FkRXhjZWwsIHByaW50UmVwb3J0LCB3aGF0c2FwcFNoYXJlVXJsLAp9IGZyb20gJy4uL2V4cG9ydHMvZXhwb3J0cy50cycKaW1wb3J0IHsgY29kZUxhYmVsIH0gZnJvbSAnLi4vZXhwb3J0cy9leHBvcnRzLnRzJwoKaW50ZXJmYWNlIFByb3BzIHsKICB0OiBEaWN0CiAgbGFuZzogTGFuZwogIHJlcG9ydDogUmVwb3J0CiAgcHJvamVjdDogUHJvamVjdCB8IG51bGwKICBvbkJhY2s6ICgpID0+IHZvaWQKICBvbkVkaXQ6ICgpID0+IHZvaWQKfQoKZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gUmVwb3J0Vmlldyh7IHQsIGxhbmcsIHJlcG9ydDogciwgcHJvamVjdCwgb25CYWNrLCBvbkVkaXQgfTogUHJvcHMpIHsKICBjb25zdCBbY29waWVkLCBzZXRDb3BpZWRdID0gdXNlU3RhdGUoZmFsc2UpCiAgY29uc3QgbWFuSG91cnMgPSByLmxhYm91ci5yZWR1Y2UoKHMsIGwpID0+IHMgKyBsLmNvdW50ICogKGwuaG91cnMgKyBsLm92ZXJ0aW1lSG91cnMpLCAwKQogIGNvbnN0IHN0YXR1c0tleSA9IHIuc3RhdHVzID09PSAnZHJhZnQnID8gJ3JlcERyYWZ0JyA6IHIuc3RhdHVzID09PSAnc3VibWl0dGVkJyA/ICdyZXBTdWJtaXR0ZWQnIDogci5zdGF0dXMgPT09ICdhcHByb3ZlZCcgPyAncmVwQXBwcm92ZWQnIDogJ3JlcFJlamVjdGVkJwoKICBjb25zdCB0YWJsZSA9IChoZWFkOiBzdHJpbmdbXSwgcm93czogKHN0cmluZyB8IG51bWJlcilbXVtdKSA9PiAoCiAgICA8dGFibGU+CiAgICAgIDx0aGVhZD48dHI+e2hlYWQubWFwKChoKSA9PiA8dGgga2V5PXtofT57aH08L3RoPil9PC90cj48L3RoZWFkPgogICAgICA8dGJvZHk+CiAgICAgICAge3Jvd3MubWFwKChyb3csIGkpID0+ICgKICAgICAgICAgIDx0ciBrZXk9e2l9Pntyb3cubWFwKChjLCBqKSA9PiA8dGQga2V5PXtqfT57Y308L3RkPil9PC90cj4KICAgICAgICApKX0KICAgICAgPC90Ym9keT4KICAgIDwvdGFibGU+CiAgKQoKICByZXR1cm4gKAogICAgPGRpdj4KICAgICAgPGRpdiBzdHlsZT17eyBkaXNwbGF5OiAnZmxleCcsIGdhcDogJzAuNXJlbScsIGZsZXhXcmFwOiAnd3JhcCcsIG1hcmdpbkJvdHRvbTogJzFyZW0nIH19PgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9InByaW1hcnkiIG9uQ2xpY2s9e3ByaW50UmVwb3J0fT57dC5leHBQZGZ9PC9idXR0b24+CiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIG9uQ2xpY2s9eygpID0+IGRvd25sb2FkRXhjZWwociwgcHJvamVjdCl9Pnt0LmV4cEV4Y2VsfTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXsoKSA9PiBkb3dubG9hZENzdihyLCBwcm9qZWN0KX0+e3QuZXhwQ3N2fTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXsoKSA9PiB7IHZvaWQgY29weVJlcG9ydFRleHQociwgcHJvamVjdCwgbGFuZykudGhlbigoKSA9PiB7IHNldENvcGllZCh0cnVlKTsgc2V0VGltZW91dCgoKSA9PiBzZXRDb3BpZWQoZmFsc2UpLCAyMDAwKSB9KSB9fT57dC5leHBDb3B5fTwvYnV0dG9uPgogICAgICAgIDxhIGhyZWY9e3doYXRzYXBwU2hhcmVVcmwociwgcHJvamVjdCwgbGFuZyl9IHRhcmdldD0iX2JsYW5rIiByZWw9Im5vcmVmZXJyZXIiPgogICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iPnt0LmV4cFdoYXRzQXBwfTwvYnV0dG9uPgogICAgICAgIDwvYT4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17b25FZGl0fT57dC5yZXBFZGl0fTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXtvbkJhY2t9Pnt0LnJlcEJhY2t9PC9idXR0b24+CiAgICAgIDwvZGl2PgogICAgICB7Y29waWVkICYmIDxwIHN0eWxlPXt7IGNvbG9yOiAnZ3JlZW4nIH19IHJvbGU9InN0YXR1cyI+e3QuZXhwQ29waWVkfTwvcD59CgogICAgICA8ZGl2IGlkPSJjdmVkci1wcmludC1hcmVhIiBjbGFzc05hbWU9ImNhcmQiPgogICAgICAgIDxoMT5DVkVEUiDigJQge3QucmVwVGl0bGV9ICN7ci5udW1iZXJ9PC9oMT4KICAgICAgICA8cD4KICAgICAgICAgIDxzdHJvbmc+e3Byb2plY3Q/Lm5hbWUgPz8gJyd9PC9zdHJvbmc+IMK3IHtyLmRhdGV9IMK3IHt0W3N0YXR1c0tleV19CiAgICAgICAgPC9wPgogICAgICAgIDxwPgogICAgICAgICAge3QucmVwQXV0aG9yfToge3IuYXV0aG9yfQogICAgICAgICAge3IuY2xpZW50ID8gYCDCtyAke3QucmVwQ2xpZW50fTogJHtyLmNsaWVudH1gIDogJyd9CiAgICAgICAgICB7ci5jb25zdWx0YW50ID8gYCDCtyAke3QucmVwQ29uc3VsdGFudH06ICR7ci5jb25zdWx0YW50fWAgOiAnJ30KICAgICAgICAgIHtyLmNvbnRyYWN0b3IgPyBgIMK3ICR7dC5yZXBDb250cmFjdG9yfTogJHtyLmNvbnRyYWN0b3J9YCA6ICcnfQogICAgICAgIDwvcD4KICAgICAgICB7cHJvamVjdCAmJiAoCiAgICAgICAgICA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLW11dGVkKScgfX0+CiAgICAgICAgICAgIHtjb2RlTGFiZWwocHJvamVjdC5jb2RlKX0g4oCUIHt0LnByb2pDb2RlTGFiZWx9CiAgICAgICAgICA8L3A+CiAgICAgICAgKX0KCiAgICAgICAgPGgyPnt0LnJlcFdlYXRoZXJ9PC9oMj4KICAgICAgICA8cD4KICAgICAgICAgIHt0LnJlcFdlYXRoZXJBbX06IHtyLndlYXRoZXJBbSB8fCAn4oCUJ30gwrcge3QucmVwV2VhdGhlclBtfToge3Iud2VhdGhlclBtIHx8ICfigJQnfQogICAgICAgICAge3IudGVtcGVyYXR1cmVDICE9IG51bGwgPyBgIMK3ICR7ci50ZW1wZXJhdHVyZUN9wrBDYCA6ICcnfQogICAgICAgICAge3IucmFpbmZhbGxNbSAhPSBudWxsID8gYCDCtyAke3IucmFpbmZhbGxNbX0gbW1gIDogJyd9CiAgICAgICAgICB7ci53aW5kID8gYCDCtyAke3Iud2luZH1gIDogJyd9CiAgICAgICAgICB7ci53ZWF0aGVySG91cnNMb3N0ID8gYCDCtyAke3QucmVwSG91cnNMb3N0fTogJHtyLndlYXRoZXJIb3Vyc0xvc3R9aGAgOiAnJ30KICAgICAgICA8L3A+CgogICAgICAgIDxoMj57dC5yZXBMYWJvdXJ9IOKAlCB7bWFuSG91cnN9IHt0LnJlcE1hbkhvdXJzfTwvaDI+CiAgICAgICAge3IubGFib3VyLmxlbmd0aCA/IHRhYmxlKAogICAgICAgICAgW3QucmVwVHJhZGUsIHQuY291bnQsIHQuaG91cnMsIHQucmVwT3ZlcnRpbWUsIHQucmVwU3ViY29udHJhY3Rvcl0sCiAgICAgICAgICByLmxhYm91ci5tYXAoKGwpID0+IFt0Wyd0cmFkZScgKyBsLnRyYWRlWzBdLnRvVXBwZXJDYXNlKCkgKyBsLnRyYWRlLnNsaWNlKDEpXSA/PyBsLnRyYWRlLCBsLmNvdW50LCBsLmhvdXJzLCBsLm92ZXJ0aW1lSG91cnMsIGwuc3ViY29udHJhY3Rvcl0pLAogICAgICAgICkgOiA8cD7igJQ8L3A+fQoKICAgICAgICA8aDI+e3QucmVwRXF1aXBtZW50fTwvaDI+CiAgICAgICAge3IuZXF1aXBtZW50Lmxlbmd0aCA/IHRhYmxlKAogICAgICAgICAgW3QucmVwRXF1aXBOYW1lLCB0LnJlcFdvcmtpbmdIb3VycywgdC5yZXBJZGxlSG91cnMsIHQucmVwSWRsZVJlYXNvbl0sCiAgICAgICAgICByLmVxdWlwbWVudC5tYXAoKGUpID0+IFtlLm5hbWUsIGUud29ya2luZ0hvdXJzLCBlLmlkbGVIb3VycywgZS5pZGxlUmVhc29uXSksCiAgICAgICAgKSA6IDxwPuKAlDwvcD59CgogICAgICAgIDxoMj57dC5yZXBNYXRlcmlhbHN9PC9oMj4KICAgICAgICB7ci5tYXRlcmlhbHMubGVuZ3RoID8gdGFibGUoCiAgICAgICAgICBbdC5yZXBNYXROYW1lLCB0LnF1YW50aXR5LCB0LnVuaXQsIHQucmVwU3VwcGxpZXIsIHQucmVwRGVsaXZlcnlOb3RlLCB0LnN0YXR1c10sCiAgICAgICAgICByLm1hdGVyaWFscy5tYXAoKG0pID0+IFttLm5hbWUsIG0ucXVhbnRpdHksIG0udW5pdCwgbS5zdXBwbGllciwgbS5kZWxpdmVyeU5vdGUsIG0uc3RhdHVzID09PSAnYWNjZXB0ZWQnID8gdC5yZXBBY2NlcHRlZCA6IHQucmVwTWF0UmVqZWN0ZWRdKSwKICAgICAgICApIDogPHA+4oCUPC9wPn0KCiAgICAgICAgPGgyPnt0LnJlcFdvcmt9PC9oMj4KICAgICAgICB7ci53b3JrLmxlbmd0aCA/IHRhYmxlKAogICAgICAgICAgW3QucmVwQWN0aXZpdHksIHQubG9jYXRpb24sIHQucmVwQWN0dWFsLCB0LnVuaXQsIHQucmVwQ3VtdWxhdGl2ZSwgdC5yZXBQZXJjZW50LCB0LnJlcFBsYW5uZWRdLAogICAgICAgICAgci53b3JrLm1hcCgodykgPT4gW3cuYWN0aXZpdHksIHcubG9jYXRpb24sIHcucXVhbnRpdHksIHcudW5pdCwgdy5jdW11bGF0aXZlLCBgJHt3LnBlcmNlbnR9JWAsIHcucGxhbm5lZF0pLAogICAgICAgICkgOiA8cD7igJQ8L3A+fQoKICAgICAgICB7ci5kZWxheXMubGVuZ3RoID4gMCAmJiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8aDI+e3QucmVwRGVsYXlzfTwvaDI+CiAgICAgICAgICAgIHt0YWJsZSgKICAgICAgICAgICAgICBbdC5yZXBEZWxheVN0YXJ0LCB0LnJlcERlbGF5RW5kLCB0LnJlcERlbGF5Q2F1c2UsIHQucmVwRGVsYXlJbmZvcm1lZCwgdC5yZXBEZWxheUluZm9ybWVkV2hlbl0sCiAgICAgICAgICAgICAgci5kZWxheXMubWFwKChkKSA9PiBbZC5zdGFydFRpbWUsIGQuZW5kVGltZSwgZC5jYXVzZSwgZC5pbmZvcm1lZFdobywgZC5pbmZvcm1lZFdoZW5dKSwKICAgICAgICAgICAgKX0KICAgICAgICAgIDwvPgogICAgICAgICl9CgogICAgICAgIHsoci5pbnN0cnVjdGlvbnMgfHwgci5yZmlzIHx8IHIudmlzaXRvcnMpICYmICgKICAgICAgICAgIDw+CiAgICAgICAgICAgIDxoMj57dC5yZXBJbnN0cnVjdGlvbnN9PC9oMj4KICAgICAgICAgICAge3IuaW5zdHJ1Y3Rpb25zICYmIDxwPntyLmluc3RydWN0aW9uc308L3A+fQogICAgICAgICAgICB7ci5yZmlzICYmIDxwPjxzdHJvbmc+e3QucmVwUmZpc306PC9zdHJvbmc+IHtyLnJmaXN9PC9wPn0KICAgICAgICAgICAge3IudmlzaXRvcnMgJiYgPHA+PHN0cm9uZz57dC5yZXBWaXNpdG9yc306PC9zdHJvbmc+IHtyLnZpc2l0b3JzfTwvcD59CiAgICAgICAgICA8Lz4KICAgICAgICApfQoKICAgICAgICB7ci5pbnNwZWN0aW9ucy5sZW5ndGggPiAwICYmICgKICAgICAgICAgIDw+CiAgICAgICAgICAgIDxoMj57dC5yZXBJbnNwZWN0aW9uc308L2gyPgogICAgICAgICAgICB7dGFibGUoCiAgICAgICAgICAgICAgW3QucmVwSW5zcERlc2MsIHQucmVwSW5zcFJlc3VsdCwgdC5yZXBTbHVtcCwgdC5yZXBDdWJlcywgdC5yZXBDdWJlSWRzXSwKICAgICAgICAgICAgICByLmluc3BlY3Rpb25zLm1hcCgoaSkgPT4gW2kuZGVzY3JpcHRpb24sIGkucmVzdWx0ID09PSAncGFzcycgPyB0LnJlcFBhc3MgOiBpLnJlc3VsdCA9PT0gJ2ZhaWwnID8gdC5yZXBGYWlsIDogdC5yZXBQZW5kaW5nLCBpLnNsdW1wTW0gPz8gJ+KAlCcsIGkuY3ViZXNDYXN0LCBpLmN1YmVJZHNdKSwKICAgICAgICAgICAgKX0KICAgICAgICAgIDwvPgogICAgICAgICl9CgogICAgICAgIHsoci5zYWZldHlUb29sYm94IHx8IHIuc2FmZXR5SW5jaWRlbnRzKSAmJiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8aDI+e3QucmVwU2FmZXR5fTwvaDI+CiAgICAgICAgICAgIHtyLnNhZmV0eVRvb2xib3ggJiYgPHA+PHN0cm9uZz57dC5yZXBUb29sYm94fTo8L3N0cm9uZz4ge3Iuc2FmZXR5VG9vbGJveH08L3A+fQogICAgICAgICAgICB7ci5zYWZldHlJbmNpZGVudHMgJiYgPHA+e3Iuc2FmZXR5SW5jaWRlbnRzfTwvcD59CiAgICAgICAgICA8Lz4KICAgICAgICApfQoKICAgICAgICB7KHIuc29pbEFzRm91bmQgfHwgci5zb2lsV2F0ZXJNICE9IG51bGwpICYmICgKICAgICAgICAgIDw+CiAgICAgICAgICAgIDxoMj57dC5zb2lsVGl0bGV9PC9oMj4KICAgICAgICAgICAge3Iuc29pbEFzRm91bmQgJiYgPHA+e3Iuc29pbEFzRm91bmR9PC9wPn0KICAgICAgICAgICAge3Iuc29pbFdhdGVyTSAhPSBudWxsICYmIDxwPnt0LnNvaWxXYXRlclRvZGF5fToge3Iuc29pbFdhdGVyTX0gbTwvcD59CiAgICAgICAgICAgIHtyLmZvdW5kaW5nQWNjZXB0ZWRCeSAmJiA8cD57dC5zb2lsRm91bmRpbmdCeX06IHtyLmZvdW5kaW5nQWNjZXB0ZWRCeX0ge3IuZm91bmRpbmdBY2NlcHRlZEF0fTwvcD59CiAgICAgICAgICA8Lz4KICAgICAgICApfQoKICAgICAgICB7ci5waG90b3MubGVuZ3RoID4gMCAmJiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8aDI+e3QucmVwUGhvdG9zfTwvaDI+CiAgICAgICAgICAgIDxkaXYgc3R5bGU9e3sgZGlzcGxheTogJ2ZsZXgnLCBnYXA6ICcwLjVyZW0nLCBmbGV4V3JhcDogJ3dyYXAnIH19PgogICAgICAgICAgICAgIHtyLnBob3Rvcy5tYXAoKHBoKSA9PiAoCiAgICAgICAgICAgICAgICA8ZmlndXJlIGtleT17cGguaWR9IHN0eWxlPXt7IG1hcmdpbjogMCwgd2lkdGg6IDE2MCB9fT4KICAgICAgICAgICAgICAgICAgPGltZyBzcmM9e3BoLmRhdGFVcmx9IGFsdD17cGgubmFtZX0gc3R5bGU9e3sgd2lkdGg6ICcxMDAlJywgYm9yZGVyUmFkaXVzOiA4IH19IC8+CiAgICAgICAgICAgICAgICAgIDxmaWdjYXB0aW9uIHN0eWxlPXt7IGZvbnRTaXplOiAnMC43NXJlbScgfX0+e25ldyBEYXRlKHBoLnRha2VuQXQpLnRvTG9jYWxlU3RyaW5nKCl9PC9maWdjYXB0aW9uPgogICAgICAgICAgICAgICAgPC9maWd1cmU+CiAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC8+CiAgICAgICAgKX0KCiAgICAgICAge3IudG9tb3Jyb3dQbGFuICYmICgKICAgICAgICAgIDw+CiAgICAgICAgICAgIDxoMj57dC5yZXBUb21vcnJvd308L2gyPgogICAgICAgICAgICA8cD57ci50b21vcnJvd1BsYW59PC9wPgogICAgICAgICAgPC8+CiAgICAgICAgKX0KCiAgICAgICAge3Iuc2lnbmF0dXJlcy5sZW5ndGggPiAwICYmICgKICAgICAgICAgIDw+CiAgICAgICAgICAgIDxoMj57dC5yZXBTaWduYXR1cmVzfTwvaDI+CiAgICAgICAgICAgIHtyLnNpZ25hdHVyZXMubWFwKChzKSA9PiAoCiAgICAgICAgICAgICAgPHAga2V5PXtzLmF0ICsgcy5uYW1lfT57cy5uYW1lfSDigJQge3Mucm9sZX0gwrcge25ldyBEYXRlKHMuYXQpLnRvTG9jYWxlU3RyaW5nKCl9PC9wPgogICAgICAgICAgICApKX0KICAgICAgICAgICAgPHAgc3R5bGU9e3sgZm9udFNpemU6ICcwLjg1cmVtJywgY29sb3I6ICd2YXIoLS1tdXRlZCknIH19Pnt0LnJlcFNpZ0xhYmVsfTwvcD4KICAgICAgICAgIDwvPgogICAgICAgICl9CgogICAgICAgIHtyLmFkZGVuZGEubGVuZ3RoID4gMCAmJiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8aDI+e3QucmVwQWRkZW5kdW19PC9oMj4KICAgICAgICAgICAge3IuYWRkZW5kYS5tYXAoKGEpID0+ICgKICAgICAgICAgICAgICA8cCBrZXk9e2EuYXR9PjxzdHJvbmc+e25ldyBEYXRlKGEuYXQpLnRvTG9jYWxlU3RyaW5nKCl9IOKAlCB7YS5ieX06PC9zdHJvbmc+IHthLnRleHR9PC9wPgogICAgICAgICAgICApKX0KICAgICAgICAgIDwvPgogICAgICAgICl9CgogICAgICAgIDxwIGNsYXNzTmFtZT0icHJpbnQtZGlzY2xhaW1lciI+e3QuZGlzY2xhaW1lcn08L3A+CiAgICAgICAge3IuYWlEcmFmdCAmJiA8cCBjbGFzc05hbWU9InByaW50LWRpc2NsYWltZXIiPkFJLWdlbmVyYXRlZCBkcmFmdCDigJQgbm90IHlldCBhcHByb3ZlZC4gVGhlIGF1dGhvciBtdXN0IHJlYWQsIGNvcnJlY3QgYW5kIGFwcHJvdmUgaXQgYmVmb3JlIGlzc3VlLjwvcD59CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgKQp9Cg==
+// Report view page: read-only report with the #cvedr-print-area block used
+// by the PDF/print export, plus Excel / CSV / copy-as-text / WhatsApp.
+import { useState } from 'react'
+import type { Dict, Lang } from '../i18n/index.ts'
+import type { Project, Report } from '../data/types.ts'
+import {
+  copyReportText, downloadCsv, downloadExcel, printReport, whatsappShareUrl,
+} from '../exports/exports.ts'
+import { codeLabel } from '../exports/exports.ts'
+
+interface Props {
+  t: Dict
+  lang: Lang
+  report: Report
+  project: Project | null
+  onBack: () => void
+  onEdit: () => void
+}
+
+export default function ReportView({ t, lang, report: r, project, onBack, onEdit }: Props) {
+  const [copied, setCopied] = useState(false)
+  const manHours = r.labour.reduce((s, l) => s + l.count * (l.hours + l.overtimeHours), 0)
+  const statusKey = r.status === 'draft' ? 'repDraft' : r.status === 'submitted' ? 'repSubmitted' : r.status === 'approved' ? 'repApproved' : 'repRejected'
+
+  const table = (head: string[], rows: (string | number)[][]) => (
+    <table>
+      <thead><tr>{head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
+      <tbody>
+        {rows.map((row, i) => (
+          <tr key={i}>{row.map((c, j) => <td key={j}>{c}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  )
+
+  return (
+    <div>
+      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '1rem' }}>
+        <button type="button" className="primary" onClick={printReport}>{t.expPdf}</button>
+        <button type="button" onClick={() => downloadExcel(r, project)}>{t.expExcel}</button>
+        <button type="button" onClick={() => downloadCsv(r, project)}>{t.expCsv}</button>
+        <button type="button" onClick={() => { void copyReportText(r, project, lang).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000) }) }}>{t.expCopy}</button>
+        <a href={whatsappShareUrl(r, project, lang)} target="_blank" rel="noreferrer">
+          <button type="button">{t.expWhatsApp}</button>
+        </a>
+        <button type="button" onClick={onEdit}>{t.repEdit}</button>
+        <button type="button" onClick={onBack}>{t.repBack}</button>
+      </div>
+      {copied && <p style={{ color: 'green' }} role="status">{t.expCopied}</p>}
+
+      <div id="cvedr-print-area" className="card">
+        <h1>CVEDR — {t.repTitle} #{r.number}</h1>
+        <p>
+          <strong>{project?.name ?? ''}</strong> · {r.date} · {t[statusKey]}
+        </p>
+        <p>
+          {t.repAuthor}: {r.author}
+          {r.client ? ` · ${t.repClient}: ${r.client}` : ''}
+          {r.consultant ? ` · ${t.repConsultant}: ${r.consultant}` : ''}
+          {r.contractor ? ` · ${t.repContractor}: ${r.contractor}` : ''}
+        </p>
+        {project && (
+          <p style={{ color: 'var(--muted)' }}>
+            {codeLabel(project.code)} — {t.projCodeLabel}
+          </p>
+        )}
+
+        <h2>{t.repWeather}</h2>
+        <p>
+          {t.repWeatherAm}: {r.weatherAm || '—'} · {t.repWeatherPm}: {r.weatherPm || '—'}
+          {r.temperatureC != null ? ` · ${r.temperatureC}°C` : ''}
+          {r.rainfallMm != null ? ` · ${r.rainfallMm} mm` : ''}
+          {r.wind ? ` · ${r.wind}` : ''}
+          {r.weatherHoursLost ? ` · ${t.repHoursLost}: ${r.weatherHoursLost}h` : ''}
+        </p>
+
+        <h2>{t.repLabour} — {manHours} {t.repManHours}</h2>
+        {r.labour.length ? table(
+          [t.repTrade, t.count, t.hours, t.repOvertime, t.repSubcontractor],
+          r.labour.map((l) => [t['trade' + l.trade[0].toUpperCase() + l.trade.slice(1)] ?? l.trade, l.count, l.hours, l.overtimeHours, l.subcontractor]),
+        ) : <p>—</p>}
+
+        <h2>{t.repEquipment}</h2>
+        {r.equipment.length ? table(
+          [t.repEquipName, t.repWorkingHours, t.repIdleHours, t.repIdleReason],
+          r.equipment.map((e) => [e.name, e.workingHours, e.idleHours, e.idleReason]),
+        ) : <p>—</p>}
+
+        <h2>{t.repMaterials}</h2>
+        {r.materials.length ? table(
+          [t.repMatName, t.quantity, t.unit, t.repSupplier, t.repDeliveryNote, t.status],
+          r.materials.map((m) => [m.name, m.quantity, m.unit, m.supplier, m.deliveryNote, m.status === 'accepted' ? t.repAccepted : t.repMatRejected]),
+        ) : <p>—</p>}
+
+        <h2>{t.repWork}</h2>
+        {r.work.length ? table(
+          [t.repActivity, t.location, t.repActual, t.unit, t.repCumulative, t.repPercent, t.repPlanned],
+          r.work.map((w) => [w.activity, w.location, w.quantity, w.unit, w.cumulative, `${w.percent}%`, w.planned]),
+        ) : <p>—</p>}
+
+        {r.delays.length > 0 && (
+          <>
+            <h2>{t.repDelays}</h2>
+            {table(
+              [t.repDelayStart, t.repDelayEnd, t.repDelayCause, t.repDelayInformed, t.repDelayInformedWhen],
+              r.delays.map((d) => [d.startTime, d.endTime, d.cause, d.informedWho, d.informedWhen]),
+            )}
+          </>
+        )}
+
+        {(r.instructions || r.rfis || r.visitors) && (
+          <>
+            <h2>{t.repInstructions}</h2>
+            {r.instructions && <p>{r.instructions}</p>}
+            {r.rfis && <p><strong>{t.repRfis}:</strong> {r.rfis}</p>}
+            {r.visitors && <p><strong>{t.repVisitors}:</strong> {r.visitors}</p>}
+          </>
+        )}
+
+        {r.inspections.length > 0 && (
+          <>
+            <h2>{t.repInspections}</h2>
+            {table(
+              [t.repInspDesc, t.repInspResult, t.repSlump, t.repCubes, t.repCubeIds],
+              r.inspections.map((i) => [i.description, i.result === 'pass' ? t.repPass : i.result === 'fail' ? t.repFail : t.repPending, i.slumpMm ?? '—', i.cubesCast, i.cubeIds]),
+            )}
+          </>
+        )}
+
+        {(r.safetyToolbox || r.safetyIncidents) && (
+          <>
+            <h2>{t.repSafety}</h2>
+            {r.safetyToolbox && <p><strong>{t.repToolbox}:</strong> {r.safetyToolbox}</p>}
+            {r.safetyIncidents && <p>{r.safetyIncidents}</p>}
+          </>
+        )}
+
+        {(r.soilAsFound || r.soilWaterM != null) && (
+          <>
+            <h2>{t.soilTitle}</h2>
+            {r.soilAsFound && <p>{r.soilAsFound}</p>}
+            {r.soilWaterM != null && <p>{t.soilWaterToday}: {r.soilWaterM} m</p>}
+            {r.foundingAcceptedBy && <p>{t.soilFoundingBy}: {r.foundingAcceptedBy} {r.foundingAcceptedAt}</p>}
+          </>
+        )}
+
+        {r.photos.length > 0 && (
+          <>
+            <h2>{t.repPhotos}</h2>
+            <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+              {r.photos.map((ph) => (
+                <figure key={ph.id} style={{ margin: 0, width: 160 }}>
+                  <img src={ph.dataUrl} alt={ph.name} style={{ width: '100%', borderRadius: 8 }} />
+                  <figcaption style={{ fontSize: '0.75rem' }}>{new Date(ph.takenAt).toLocaleString()}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </>
+        )}
+
+        {r.tomorrowPlan && (
+          <>
+            <h2>{t.repTomorrow}</h2>
+            <p>{r.tomorrowPlan}</p>
+          </>
+        )}
+
+        {r.signatures.length > 0 && (
+          <>
+            <h2>{t.repSignatures}</h2>
+            {r.signatures.map((s) => (
+              <p key={s.at + s.name}>{s.name} — {s.role} · {new Date(s.at).toLocaleString()}</p>
+            ))}
+            <p style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>{t.repSigLabel}</p>
+          </>
+        )}
+
+        {r.addenda.length > 0 && (
+          <>
+            <h2>{t.repAddendum}</h2>
+            {r.addenda.map((a) => (
+              <p key={a.at}><strong>{new Date(a.at).toLocaleString()} — {a.by}:</strong> {a.text}</p>
+            ))}
+          </>
+        )}
+
+        <p className="print-disclaimer">{t.disclaimer}</p>
+        {r.aiDraft && <p className="print-disclaimer">AI-generated draft — not yet approved. The author must read, correct and approve it before issue.</p>}
+      </div>
+    </div>
+  )
+}

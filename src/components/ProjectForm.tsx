@@ -1,1 +1,276 @@
-Ly8gUHJvamVjdCBjcmVhdGUvZWRpdCBmb3JtOiBjb3VudHJ5LWFkYXB0aXZlIGRlZmF1bHRzIChjb2RlL2N1cnJlbmN5L3RheCksCi8vIGxhbmQgYXJlYSB3aXRoIHJlZ2lvbmFsIHVuaXRzLCBjb2RlIHBpY2tlciB3aXRoIHRoZSBFZ3lwdCB3YXJuaW5nIGFuZCB0aGUKLy8gImNvZGUgc3RhdGVkIGJ5IHVzZXIg4oCUIG5vdCB2ZXJpZmllZCBieSBDVkVEUiIgbGFiZWwsIGFuZCB0aGUgcmVjb3JkLW9ubHkKLy8gc29pbCBzZWN0aW9uIChuZXZlciBjb21wdXRlcyBiZWFyaW5nIGNhcGFjaXR5KS4KaW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCcKaW1wb3J0IHR5cGUgeyBEaWN0IH0gZnJvbSAnLi4vaTE4bi9pbmRleC50cycKaW1wb3J0IHR5cGUgewogIENvdW50cnlDb2RlLCBEZXNpZ25Db2RlSWQsIExhbmRVbml0LCBQcm9qZWN0LCBQcm9qZWN0VHlwZSwgU29pbFByb2JsZW1GbGFnLAp9IGZyb20gJy4uL2RhdGEvdHlwZXMudHMnCmltcG9ydCB7IERFU0lHTl9DT0RFUywgZW1wdHlTb2lsUmVmZXJlbmNlLCBub3dJU08sIHVpZCB9IGZyb20gJy4uL2RhdGEvdHlwZXMudHMnCmltcG9ydCB7IENPVU5UUklFUywgY291bnRyeURlZmF1bHRzLCBpc0VneXB0Tm9uRWNwV2FybmluZywgbGFuZEFyZWFUb00yIH0gZnJvbSAnLi4vZGF0YS9jb3VudHJpZXMudHMnCmltcG9ydCB7IHN0b3JlIH0gZnJvbSAnLi4vZGF0YS9zdG9yZS50cycKCmNvbnN0IExBTkRfVU5JVFM6IExhbmRVbml0W10gPSBbJ2ZlZGRhbicsICdxaXJhdCcsICdtMicsICdoZWN0YXJlJywgJ2RvbnVtJywgJ3NhaG0nXQpjb25zdCBQUk9KRUNUX1RZUEVTOiBQcm9qZWN0VHlwZVtdID0gWydyZXNpZGVudGlhbCcsICdjb21tZXJjaWFsJywgJ2luZHVzdHJpYWwnLCAnaW5mcmFzdHJ1Y3R1cmUnLCAnb3RoZXInXQpjb25zdCBTT0lMX0ZMQUdTOiBTb2lsUHJvYmxlbUZsYWdbXSA9IFsnZXhwYW5zaXZlJywgJ2NvbGxhcHNpYmxlJywgJ3NhYmtoYScsICdvcmdhbmljJywgJ2ZpbGwnLCAnc3VsZmF0ZScsICdsaXF1ZWZhY3Rpb24nXQoKY29uc3QgaW5wdXRTdHlsZTogUmVhY3QuQ1NTUHJvcGVydGllcyA9IHsgZGlzcGxheTogJ2Jsb2NrJywgd2lkdGg6ICcxMDAlJywgcGFkZGluZzogJzAuNXJlbScsIG1hcmdpblRvcDogJzAuMjVyZW0nIH0KY29uc3QgbGFiZWxTdHlsZTogUmVhY3QuQ1NTUHJvcGVydGllcyA9IHsgZGlzcGxheTogJ2Jsb2NrJywgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfQoKaW50ZXJmYWNlIFByb3BzIHsKICB0OiBEaWN0CiAgYWNjb3VudElkOiBzdHJpbmcKICBleGlzdGluZz86IFByb2plY3QgfCBudWxsCiAgb25TYXZlZDogKHA6IFByb2plY3QpID0+IHZvaWQKICBvbkNhbmNlbDogKCkgPT4gdm9pZAp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBQcm9qZWN0Rm9ybSh7IHQsIGFjY291bnRJZCwgZXhpc3RpbmcsIG9uU2F2ZWQsIG9uQ2FuY2VsIH06IFByb3BzKSB7CiAgY29uc3QgW25hbWUsIHNldE5hbWVdID0gdXNlU3RhdGUoZXhpc3Rpbmc/Lm5hbWUgPz8gJycpCiAgY29uc3QgW2xvY2F0aW9uLCBzZXRMb2NhdGlvbl0gPSB1c2VTdGF0ZShleGlzdGluZz8ubG9jYXRpb24gPz8gJycpCiAgY29uc3QgW2NvdW50cnksIHNldENvdW50cnldID0gdXNlU3RhdGU8Q291bnRyeUNvZGU+KGV4aXN0aW5nPy5jb3VudHJ5ID8/ICdFRycpCiAgY29uc3QgW3R5cGUsIHNldFR5cGVdID0gdXNlU3RhdGU8UHJvamVjdFR5cGU+KGV4aXN0aW5nPy50eXBlID8/ICdyZXNpZGVudGlhbCcpCiAgY29uc3QgW2xhbmRBcmVhLCBzZXRMYW5kQXJlYV0gPSB1c2VTdGF0ZShleGlzdGluZz8ubGFuZEFyZWEgIT0gbnVsbCA/IFN0cmluZyhleGlzdGluZy5sYW5kQXJlYSkgOiAnJykKICBjb25zdCBbbGFuZFVuaXQsIHNldExhbmRVbml0XSA9IHVzZVN0YXRlPExhbmRVbml0PihleGlzdGluZz8ubGFuZFVuaXQgPz8gY291bnRyeURlZmF1bHRzKGNvdW50cnkpLmRlZmF1bHRMYW5kVW5pdCkKICBjb25zdCBbY29kZSwgc2V0Q29kZV0gPSB1c2VTdGF0ZTxEZXNpZ25Db2RlSWQ+KGV4aXN0aW5nPy5jb2RlID8/IGNvdW50cnlEZWZhdWx0cyhjb3VudHJ5KS5kZWZhdWx0Q29kZSkKICBjb25zdCBbY29kZUVkaXRpb24sIHNldENvZGVFZGl0aW9uXSA9IHVzZVN0YXRlKGV4aXN0aW5nPy5jb2RlRWRpdGlvbiA/PyAnJykKICBjb25zdCBbY29kZU90aGVyVGV4dCwgc2V0Q29kZU90aGVyVGV4dF0gPSB1c2VTdGF0ZShleGlzdGluZz8uY29kZU90aGVyVGV4dCA/PyAnJykKICBjb25zdCBbc29pbCwgc2V0U29pbF0gPSB1c2VTdGF0ZShleGlzdGluZz8uc29pbCA/PyBlbXB0eVNvaWxSZWZlcmVuY2UoKSkKICBjb25zdCBbZXJyb3IsIHNldEVycm9yXSA9IHVzZVN0YXRlKCcnKQogIGNvbnN0IFtzaG93U29pbCwgc2V0U2hvd1NvaWxdID0gdXNlU3RhdGUoQm9vbGVhbihleGlzdGluZz8uc29pbC5yZXBvcnRSZWYpKQoKICBjb25zdCBkZWZhdWx0cyA9IGNvdW50cnlEZWZhdWx0cyhjb3VudHJ5KQogIGNvbnN0IHNob3dXYXJuaW5nID0gaXNFZ3lwdE5vbkVjcFdhcm5pbmcoY291bnRyeSwgY29kZSkKICBjb25zdCBtMiA9IGxhbmRBcmVhVG9NMihsYW5kQXJlYSA9PT0gJycgPyBudWxsIDogTnVtYmVyKGxhbmRBcmVhKSwgbGFuZFVuaXQpCgogIGZ1bmN0aW9uIG9uQ291bnRyeUNoYW5nZShjOiBDb3VudHJ5Q29kZSkgewogICAgc2V0Q291bnRyeShjKQogICAgY29uc3QgZCA9IGNvdW50cnlEZWZhdWx0cyhjKQogICAgLy8gU3dpdGNoaW5nIGNvdW50cnkgdXBkYXRlcyB0aGUgZGVmYXVsdHMgKGNvZGUgKyBsYW5kIHVuaXQpLCBhcyB0aGUgc3BlYyByZXF1aXJlcy4KICAgIGlmICghZXhpc3RpbmcpIHsKICAgICAgc2V0Q29kZShkLmRlZmF1bHRDb2RlKQogICAgICBzZXRMYW5kVW5pdChkLmRlZmF1bHRMYW5kVW5pdCkKICAgIH0KICB9CgogIGZ1bmN0aW9uIHRvZ2dsZUZsYWcoZmxhZzogU29pbFByb2JsZW1GbGFnKSB7CiAgICBzZXRTb2lsKChzKSA9PiAoewogICAgICAuLi5zLAogICAgICBwcm9ibGVtRmxhZ3M6IHMucHJvYmxlbUZsYWdzLmluY2x1ZGVzKGZsYWcpCiAgICAgICAgPyBzLnByb2JsZW1GbGFncy5maWx0ZXIoKGYpID0+IGYgIT09IGZsYWcpCiAgICAgICAgOiBbLi4ucy5wcm9ibGVtRmxhZ3MsIGZsYWddLAogICAgfSkpCiAgfQoKICBhc3luYyBmdW5jdGlvbiBzYXZlKGU6IFJlYWN0LkZvcm1FdmVudCkgewogICAgZS5wcmV2ZW50RGVmYXVsdCgpCiAgICBpZiAoIW5hbWUudHJpbSgpKSB7IHNldEVycm9yKHQucmVxdWlyZWQgKyAnOiAnICsgdC5wcm9qTmFtZSk7IHJldHVybiB9CiAgICBjb25zdCBhcmVhID0gbGFuZEFyZWEgPT09ICcnID8gbnVsbCA6IE51bWJlcihsYW5kQXJlYSkKICAgIGlmIChsYW5kQXJlYSAhPT0gJycgJiYgKCFOdW1iZXIuaXNGaW5pdGUoYXJlYSkgfHwgKGFyZWEgYXMgbnVtYmVyKSA8PSAwKSkgewogICAgICBzZXRFcnJvcih0LnByb2pMYW5kQXJlYSk7IHJldHVybgogICAgfQogICAgY29uc3QgcDogUHJvamVjdCA9IHsKICAgICAgaWQ6IGV4aXN0aW5nPy5pZCA/PyB1aWQoKSwKICAgICAgYWNjb3VudElkLAogICAgICBuYW1lOiBuYW1lLnRyaW0oKSwKICAgICAgbG9jYXRpb246IGxvY2F0aW9uLnRyaW0oKSwKICAgICAgY291bnRyeSwKICAgICAgdHlwZSwKICAgICAgbGFuZEFyZWE6IGFyZWEsCiAgICAgIGxhbmRVbml0LAogICAgICBjb2RlLAogICAgICBjb2RlRWRpdGlvbjogY29kZUVkaXRpb24udHJpbSgpIHx8IERFU0lHTl9DT0RFUy5maW5kKChjKSA9PiBjLmlkID09PSBjb2RlKT8uZWRpdGlvbiB8fCAnJywKICAgICAgY29kZU90aGVyVGV4dDogY29kZU90aGVyVGV4dC50cmltKCksCiAgICAgIHNvaWwsCiAgICAgIGNyZWF0ZWRBdDogZXhpc3Rpbmc/LmNyZWF0ZWRBdCA/PyBub3dJU08oKSwKICAgICAgdXBkYXRlZEF0OiBub3dJU08oKSwKICAgIH0KICAgIGNvbnN0IHNhdmVkID0gYXdhaXQgc3RvcmUuc2F2ZVByb2plY3QocCkKICAgIG9uU2F2ZWQoc2F2ZWQpCiAgfQoKICBjb25zdCBmbGFnS2V5OiBSZWNvcmQ8U29pbFByb2JsZW1GbGFnLCBzdHJpbmc+ID0gewogICAgZXhwYW5zaXZlOiAnc29pbEZsYWdFeHBhbnNpdmUnLCBjb2xsYXBzaWJsZTogJ3NvaWxGbGFnQ29sbGFwc2libGUnLCBzYWJraGE6ICdzb2lsRmxhZ1NhYmtoYScsCiAgICBvcmdhbmljOiAnc29pbEZsYWdPcmdhbmljJywgZmlsbDogJ3NvaWxGbGFnRmlsbCcsIHN1bGZhdGU6ICdzb2lsRmxhZ1N1bGZhdGUnLCBsaXF1ZWZhY3Rpb246ICdzb2lsRmxhZ0xpcXVlZmFjdGlvbicsCiAgfQoKICByZXR1cm4gKAogICAgPGZvcm0gb25TdWJtaXQ9eyhlKSA9PiB2b2lkIHNhdmUoZSl9IGNsYXNzTmFtZT0iY2FyZCI+CiAgICAgIDxoMiBzdHlsZT17eyBtYXJnaW5Ub3A6IDAgfX0+e2V4aXN0aW5nID8gdC5wcm9qRWRpdCA6IHQucHJvak5ld308L2gyPgogICAgICA8bGFiZWwgc3R5bGU9e2xhYmVsU3R5bGV9PgogICAgICAgIHt0LnByb2pOYW1lfSAqCiAgICAgICAgPGlucHV0IHZhbHVlPXtuYW1lfSBvbkNoYW5nZT17KGUpID0+IHNldE5hbWUoZS50YXJnZXQudmFsdWUpfSBzdHlsZT17aW5wdXRTdHlsZX0gcmVxdWlyZWQgLz4KICAgICAgPC9sYWJlbD4KICAgICAgPGxhYmVsIHN0eWxlPXtsYWJlbFN0eWxlfT4KICAgICAgICB7dC5wcm9qTG9jYXRpb259CiAgICAgICAgPGlucHV0IHZhbHVlPXtsb2NhdGlvbn0gb25DaGFuZ2U9eyhlKSA9PiBzZXRMb2NhdGlvbihlLnRhcmdldC52YWx1ZSl9IHN0eWxlPXtpbnB1dFN0eWxlfSAvPgogICAgICA8L2xhYmVsPgogICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC43NXJlbScsIGZsZXhXcmFwOiAnd3JhcCcgfX0+CiAgICAgICAgPGxhYmVsIHN0eWxlPXt7IC4uLmxhYmVsU3R5bGUsIGZsZXg6IDEsIG1pbldpZHRoOiAxNjAgfX0+CiAgICAgICAgICB7dC5wcm9qQ291bnRyeX0KICAgICAgICAgIDxzZWxlY3QgdmFsdWU9e2NvdW50cnl9IG9uQ2hhbmdlPXsoZSkgPT4gb25Db3VudHJ5Q2hhbmdlKGUudGFyZ2V0LnZhbHVlIGFzIENvdW50cnlDb2RlKX0gc3R5bGU9e2lucHV0U3R5bGV9PgogICAgICAgICAgICB7Q09VTlRSSUVTLm1hcCgoYykgPT4gKAogICAgICAgICAgICAgIDxvcHRpb24ga2V5PXtjLmNvZGV9IHZhbHVlPXtjLmNvZGV9PntjLm5hbWVBcn0gLyB7Yy5uYW1lRW59PC9vcHRpb24+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgPC9sYWJlbD4KICAgICAgICA8bGFiZWwgc3R5bGU9e3sgLi4ubGFiZWxTdHlsZSwgZmxleDogMSwgbWluV2lkdGg6IDE2MCB9fT4KICAgICAgICAgIHt0LnByb2pUeXBlfQogICAgICAgICAgPHNlbGVjdCB2YWx1ZT17dHlwZX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRUeXBlKGUudGFyZ2V0LnZhbHVlIGFzIFByb2plY3RUeXBlKX0gc3R5bGU9e2lucHV0U3R5bGV9PgogICAgICAgICAgICB7UFJPSkVDVF9UWVBFUy5tYXAoKHB0KSA9PiAoCiAgICAgICAgICAgICAgPG9wdGlvbiBrZXk9e3B0fSB2YWx1ZT17cHR9Pnt0Wydwcm9qVHlwZScgKyBwdFswXS50b1VwcGVyQ2FzZSgpICsgcHQuc2xpY2UoMSldfTwvb3B0aW9uPgogICAgICAgICAgICApKX0KICAgICAgICAgIDwvc2VsZWN0PgogICAgICAgIDwvbGFiZWw+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC43NXJlbScsIGZsZXhXcmFwOiAnd3JhcCcsIGFsaWduSXRlbXM6ICdmbGV4LWVuZCcgfX0+CiAgICAgICAgPGxhYmVsIHN0eWxlPXt7IC4uLmxhYmVsU3R5bGUsIGZsZXg6IDEsIG1pbldpZHRoOiAxNDAgfX0+CiAgICAgICAgICB7dC5wcm9qTGFuZEFyZWF9CiAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgdHlwZT0ibnVtYmVyIiBtaW49IjAiIHN0ZXA9ImFueSIgdmFsdWU9e2xhbmRBcmVhfQogICAgICAgICAgICBvbkNoYW5nZT17KGUpID0+IHNldExhbmRBcmVhKGUudGFyZ2V0LnZhbHVlKX0gc3R5bGU9e2lucHV0U3R5bGV9CiAgICAgICAgICAvPgogICAgICAgIDwvbGFiZWw+CiAgICAgICAgPGxhYmVsIHN0eWxlPXt7IC4uLmxhYmVsU3R5bGUsIGZsZXg6IDEsIG1pbldpZHRoOiAxNjAgfX0+CiAgICAgICAgICB7dC5wcm9qTGFuZFVuaXR9CiAgICAgICAgICA8c2VsZWN0IHZhbHVlPXtsYW5kVW5pdH0gb25DaGFuZ2U9eyhlKSA9PiBzZXRMYW5kVW5pdChlLnRhcmdldC52YWx1ZSBhcyBMYW5kVW5pdCl9IHN0eWxlPXtpbnB1dFN0eWxlfT4KICAgICAgICAgICAge0xBTkRfVU5JVFMubWFwKCh1KSA9PiAoCiAgICAgICAgICAgICAgPG9wdGlvbiBrZXk9e3V9IHZhbHVlPXt1fT57dFsncHJvakxhbmRVbml0JyArIHVbMF0udG9VcHBlckNhc2UoKSArIHUuc2xpY2UoMSldfTwvb3B0aW9uPgogICAgICAgICAgICApKX0KICAgICAgICAgIDwvc2VsZWN0PgogICAgICAgIDwvbGFiZWw+CiAgICAgICAge20yICE9IG51bGwgJiYgKAogICAgICAgICAgPHAgc3R5bGU9e3sgY29sb3I6ICd2YXIoLS1tdXRlZCknLCBtYXJnaW46ICcwIDAgMC43NXJlbScgfX0+4omIIHttMi50b0xvY2FsZVN0cmluZygpfSBtwrI8L3A+CiAgICAgICAgKX0KICAgICAgPC9kaXY+CgogICAgICA8ZmllbGRzZXQgc3R5bGU9e3sgYm9yZGVyOiAnMXB4IHNvbGlkIHZhcigtLWJvcmRlciknLCBib3JkZXJSYWRpdXM6IDgsIHBhZGRpbmc6ICcwLjc1cmVtJywgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfX0+CiAgICAgICAgPGxlZ2VuZCBzdHlsZT17eyBmb250V2VpZ2h0OiA3MDAgfX0+e3QucHJvakNvZGV9PC9sZWdlbmQ+CiAgICAgICAgPGxhYmVsIHN0eWxlPXtsYWJlbFN0eWxlfT4KICAgICAgICAgIDxzZWxlY3QgdmFsdWU9e2NvZGV9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0Q29kZShlLnRhcmdldC52YWx1ZSBhcyBEZXNpZ25Db2RlSWQpfSBzdHlsZT17aW5wdXRTdHlsZX0+CiAgICAgICAgICAgIHtERVNJR05fQ09ERVMubWFwKChjKSA9PiAoCiAgICAgICAgICAgICAgPG9wdGlvbiBrZXk9e2MuaWR9IHZhbHVlPXtjLmlkfT4KICAgICAgICAgICAgICAgIHtjLmxhYmVsfXtjLndpdGhkcmF3biA/IGAg4oCUICR7dC5wcm9qQ29kZVdpdGhkcmF3bn1gIDogJyd9CiAgICAgICAgICAgICAgPC9vcHRpb24+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgPC9sYWJlbD4KICAgICAgICA8bGFiZWwgc3R5bGU9e2xhYmVsU3R5bGV9PgogICAgICAgICAge3QucHJvakNvZGVFZGl0aW9ufQogICAgICAgICAgPGlucHV0IHZhbHVlPXtjb2RlRWRpdGlvbn0gb25DaGFuZ2U9eyhlKSA9PiBzZXRDb2RlRWRpdGlvbihlLnRhcmdldC52YWx1ZSl9IHN0eWxlPXtpbnB1dFN0eWxlfSBwbGFjZWhvbGRlcj17REVTSUdOX0NPREVTLmZpbmQoKGMpID0+IGMuaWQgPT09IGNvZGUpPy5lZGl0aW9uID8/ICcnfSAvPgogICAgICAgIDwvbGFiZWw+CiAgICAgICAge2NvZGUgPT09ICdPVEhFUicgJiYgKAogICAgICAgICAgPGxhYmVsIHN0eWxlPXtsYWJlbFN0eWxlfT4KICAgICAgICAgICAge3QucHJvakNvZGVPdGhlcn0KICAgICAgICAgICAgPGlucHV0IHZhbHVlPXtjb2RlT3RoZXJUZXh0fSBvbkNoYW5nZT17KGUpID0+IHNldENvZGVPdGhlclRleHQoZS50YXJnZXQudmFsdWUpfSBzdHlsZT17aW5wdXRTdHlsZX0gLz4KICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgKX0KICAgICAgICA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLW11dGVkKScsIG1hcmdpbjogJzAuMjVyZW0gMCcgfX0+e3QucHJvakNvZGVMYWJlbH0gwrcge2RlZmF1bHRzLmN1cnJlbmN5fSDCtyB7ZGVmYXVsdHMudGF4TGFiZWx9PC9wPgogICAgICAgIHtzaG93V2FybmluZyAmJiAoCiAgICAgICAgICA8cCBzdHlsZT17eyBjb2xvcjogJ3ZhcigtLWRhbmdlciknLCBmb250V2VpZ2h0OiA3MDAsIG1hcmdpbjogJzAuNXJlbSAwIDAnIH19IHJvbGU9ImFsZXJ0Ij4KICAgICAgICAgICAge3QucHJvakNvZGVXYXJuaW5nfQogICAgICAgICAgPC9wPgogICAgICAgICl9CiAgICAgIDwvZmllbGRzZXQ+CgogICAgICA8ZmllbGRzZXQgc3R5bGU9e3sgYm9yZGVyOiAnMXB4IHNvbGlkIHZhcigtLWJvcmRlciknLCBib3JkZXJSYWRpdXM6IDgsIHBhZGRpbmc6ICcwLjc1cmVtJywgbWFyZ2luQm90dG9tOiAnMC43NXJlbScgfX0+CiAgICAgICAgPGxlZ2VuZCBzdHlsZT17eyBmb250V2VpZ2h0OiA3MDAgfX0+e3QucHJvalNvaWxSZXBvcnR9PC9sZWdlbmQ+CiAgICAgICAgeyFzb2lsLnJlcG9ydFJlZiAmJiAhc2hvd1NvaWwgJiYgKAogICAgICAgICAgPHAgc3R5bGU9e3sgY29sb3I6ICd2YXIoLS1kYW5nZXIpJywgbWFyZ2luOiAnMCAwIDAuNXJlbScgfX0+e3Quc29pbE5vUmVwb3J0fTwvcD4KICAgICAgICApfQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBvbkNsaWNrPXsoKSA9PiBzZXRTaG93U29pbCghc2hvd1NvaWwpfT4KICAgICAgICAgIHtzaG93U29pbCA/IHQuY2xvc2UgOiB0LnNvaWxUaXRsZX0KICAgICAgICA8L2J1dHRvbj4KICAgICAgICB7c2hvd1NvaWwgJiYgKAogICAgICAgICAgPGRpdiBzdHlsZT17eyBtYXJnaW5Ub3A6ICcwLjc1cmVtJyB9fT4KICAgICAgICAgICAgPGxhYmVsIHN0eWxlPXtsYWJlbFN0eWxlfT4KICAgICAgICAgICAgICB7dC5zb2lsUmVwb3J0UmVmfQogICAgICAgICAgICAgIDxpbnB1dCB2YWx1ZT17c29pbC5yZXBvcnRSZWZ9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0U29pbCh7IC4uLnNvaWwsIHJlcG9ydFJlZjogZS50YXJnZXQudmFsdWUgfSl9IHN0eWxlPXtpbnB1dFN0eWxlfSAvPgogICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC43NXJlbScsIGZsZXhXcmFwOiAnd3JhcCcgfX0+CiAgICAgICAgICAgICAgPGxhYmVsIHN0eWxlPXt7IC4uLmxhYmVsU3R5bGUsIGZsZXg6IDEsIG1pbldpZHRoOiAxNjAgfX0+CiAgICAgICAgICAgICAgICB7dC5zb2lsQXV0aG9yfQogICAgICAgICAgICAgICAgPGlucHV0IHZhbHVlPXtzb2lsLmF1dGhvcn0gb25DaGFuZ2U9eyhlKSA9PiBzZXRTb2lsKHsgLi4uc29pbCwgYXV0aG9yOiBlLnRhcmdldC52YWx1ZSB9KX0gc3R5bGU9e2lucHV0U3R5bGV9IC8+CiAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICA8bGFiZWwgc3R5bGU9e3sgLi4ubGFiZWxTdHlsZSwgZmxleDogMSwgbWluV2lkdGg6IDE0MCB9fT4KICAgICAgICAgICAgICAgIHt0LnNvaWxSZXBvcnREYXRlfQogICAgICAgICAgICAgICAgPGlucHV0IHR5cGU9ImRhdGUiIHZhbHVlPXtzb2lsLnJlcG9ydERhdGV9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0U29pbCh7IC4uLnNvaWwsIHJlcG9ydERhdGU6IGUudGFyZ2V0LnZhbHVlIH0pfSBzdHlsZT17aW5wdXRTdHlsZX0gLz4KICAgICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBzdHlsZT17eyBkaXNwbGF5OiAnZmxleCcsIGdhcDogJzAuNzVyZW0nLCBmbGV4V3JhcDogJ3dyYXAnIH19PgogICAgICAgICAgICAgIDxsYWJlbCBzdHlsZT17eyAuLi5sYWJlbFN0eWxlLCBmbGV4OiAxLCBtaW5XaWR0aDogMTQwIH19PgogICAgICAgICAgICAgICAge3Quc29pbFdhdGVyVGFibGV9CiAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgdHlwZT0ibnVtYmVyIiBzdGVwPSIwLjEiIG1pbj0iMCIgdmFsdWU9e3NvaWwud2F0ZXJUYWJsZU0gPz8gJyd9CiAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0U29pbCh7IC4uLnNvaWwsIHdhdGVyVGFibGVNOiBlLnRhcmdldC52YWx1ZSA9PT0gJycgPyBudWxsIDogTnVtYmVyKGUudGFyZ2V0LnZhbHVlKSB9KX0KICAgICAgICAgICAgICAgICAgc3R5bGU9e2lucHV0U3R5bGV9CiAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgICAgPGxhYmVsIHN0eWxlPXt7IC4uLmxhYmVsU3R5bGUsIGZsZXg6IDEsIG1pbldpZHRoOiAxNDAgfX0+CiAgICAgICAgICAgICAgICB7dC5zb2lsV2F0ZXJUYWJsZURhdGV9CiAgICAgICAgICAgICAgICA8aW5wdXQgdHlwZT0iZGF0ZSIgdmFsdWU9e3NvaWwud2F0ZXJUYWJsZURhdGV9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0U29pbCh7IC4uLnNvaWwsIHdhdGVyVGFibGVEYXRlOiBlLnRhcmdldC52YWx1ZSB9KX0gc3R5bGU9e2lucHV0U3R5bGV9IC8+CiAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgc3R5bGU9e3sgZGlzcGxheTogJ2ZsZXgnLCBnYXA6ICcwLjc1cmVtJywgZmxleFdyYXA6ICd3cmFwJyB9fT4KICAgICAgICAgICAgICA8bGFiZWwgc3R5bGU9e3sgLi4ubGFiZWxTdHlsZSwgZmxleDogMSwgbWluV2lkdGg6IDE2MCB9fT4KICAgICAgICAgICAgICAgIHt0LnNvaWxGb3VuZGF0aW9uVHlwZX0KICAgICAgICAgICAgICAgIDxpbnB1dCB2YWx1ZT17c29pbC5mb3VuZGF0aW9uVHlwZX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRTb2lsKHsgLi4uc29pbCwgZm91bmRhdGlvblR5cGU6IGUudGFyZ2V0LnZhbHVlIH0pfSBzdHlsZT17aW5wdXRTdHlsZX0gLz4KICAgICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICAgIDxsYWJlbCBzdHlsZT17eyAuLi5sYWJlbFN0eWxlLCBmbGV4OiAxLCBtaW5XaWR0aDogMTQwIH19PgogICAgICAgICAgICAgICAge3Quc29pbEZvdW5kYXRpb25EZXB0aH0KICAgICAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgICAgICB0eXBlPSJudW1iZXIiIHN0ZXA9IjAuMSIgbWluPSIwIiB2YWx1ZT17c29pbC5mb3VuZGF0aW9uRGVwdGhNID8/ICcnfQogICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KGUpID0+IHNldFNvaWwoeyAuLi5zb2lsLCBmb3VuZGF0aW9uRGVwdGhNOiBlLnRhcmdldC52YWx1ZSA9PT0gJycgPyBudWxsIDogTnVtYmVyKGUudGFyZ2V0LnZhbHVlKSB9KX0KICAgICAgICAgICAgICAgICAgc3R5bGU9e2lucHV0U3R5bGV9CiAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8bGFiZWwgc3R5bGU9e2xhYmVsU3R5bGV9PgogICAgICAgICAgICAgIHt0LnNvaWxCZWFyaW5nfQogICAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgICAgdHlwZT0ibnVtYmVyIiBzdGVwPSIxIiBtaW49IjAiIHZhbHVlPXtzb2lsLmJlYXJpbmdDYXBhY2l0eUtwYSA/PyAnJ30KICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0U29pbCh7IC4uLnNvaWwsIGJlYXJpbmdDYXBhY2l0eUtwYTogZS50YXJnZXQudmFsdWUgPT09ICcnID8gbnVsbCA6IE51bWJlcihlLnRhcmdldC52YWx1ZSkgfSl9CiAgICAgICAgICAgICAgICBzdHlsZT17aW5wdXRTdHlsZX0KICAgICAgICAgICAgICAvPgogICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICdmbGV4JywgZ2FwOiAnMC43NXJlbScsIGZsZXhXcmFwOiAnd3JhcCcgfX0+CiAgICAgICAgICAgICAgPGxhYmVsIHN0eWxlPXt7IC4uLmxhYmVsU3R5bGUsIGZsZXg6IDEsIG1pbldpZHRoOiAxNjAgfX0+CiAgICAgICAgICAgICAgICB7dC5zb2lsQmVhcmluZ0F1dGhvcn0KICAgICAgICAgICAgICAgIDxpbnB1dCB2YWx1ZT17c29pbC5iZWFyaW5nQ2FwYWNpdHlBdXRob3J9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0U29pbCh7IC4uLnNvaWwsIGJlYXJpbmdDYXBhY2l0eUF1dGhvcjogZS50YXJnZXQudmFsdWUgfSl9IHN0eWxlPXtpbnB1dFN0eWxlfSAvPgogICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgICAgPGxhYmVsIHN0eWxlPXt7IC4uLmxhYmVsU3R5bGUsIGZsZXg6IDEsIG1pbldpZHRoOiAxNDAgfX0+CiAgICAgICAgICAgICAgICB7dC5zb2lsQmVhcmluZ0RhdGV9CiAgICAgICAgICAgICAgICA8aW5wdXQgdHlwZT0iZGF0ZSIgdmFsdWU9e3NvaWwuYmVhcmluZ0NhcGFjaXR5RGF0ZX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRTb2lsKHsgLi4uc29pbCwgYmVhcmluZ0NhcGFjaXR5RGF0ZTogZS50YXJnZXQudmFsdWUgfSl9IHN0eWxlPXtpbnB1dFN0eWxlfSAvPgogICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZmllbGRzZXQgc3R5bGU9e3sgYm9yZGVyOiAnMXB4IHNvbGlkIHZhcigtLWJvcmRlciknLCBib3JkZXJSYWRpdXM6IDgsIHBhZGRpbmc6ICcwLjVyZW0gMC43NXJlbScgfX0+CiAgICAgICAgICAgICAgPGxlZ2VuZD57dC5zb2lsRmxhZ3N9PC9sZWdlbmQ+CiAgICAgICAgICAgICAgPGRpdiBzdHlsZT17eyBkaXNwbGF5OiAnZmxleCcsIGdhcDogJzAuNXJlbSAxcmVtJywgZmxleFdyYXA6ICd3cmFwJyB9fT4KICAgICAgICAgICAgICAgIHtTT0lMX0ZMQUdTLm1hcCgoZikgPT4gKAogICAgICAgICAgICAgICAgICA8bGFiZWwga2V5PXtmfSBzdHlsZT17eyBkaXNwbGF5OiAnZmxleCcsIGdhcDogJzAuMzVyZW0nLCBhbGlnbkl0ZW1zOiAnY2VudGVyJyB9fT4KICAgICAgICAgICAgICAgICAgICA8aW5wdXQgdHlwZT0iY2hlY2tib3giIGNoZWNrZWQ9e3NvaWwucHJvYmxlbUZsYWdzLmluY2x1ZGVzKGYpfSBvbkNoYW5nZT17KCkgPT4gdG9nZ2xlRmxhZyhmKX0gLz4KICAgICAgICAgICAgICAgICAgICB7dFtmbGFnS2V5W2ZdXX0KICAgICAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8L2ZpZWxkc2V0PgogICAgICAgICAgICA8bGFiZWwgc3R5bGU9e3sgLi4ubGFiZWxTdHlsZSwgbWFyZ2luVG9wOiAnMC43NXJlbScgfX0+CiAgICAgICAgICAgICAge3Quc29pbE5vdGVzfQogICAgICAgICAgICAgIDx0ZXh0YXJlYSB2YWx1ZT17c29pbC5ub3Rlc30gb25DaGFuZ2U9eyhlKSA9PiBzZXRTb2lsKHsgLi4uc29pbCwgbm90ZXM6IGUudGFyZ2V0LnZhbHVlIH0pfSBzdHlsZT17eyAuLi5pbnB1dFN0eWxlLCBtaW5IZWlnaHQ6IDYwIH19IC8+CiAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgIDxwIHN0eWxlPXt7IGNvbG9yOiAndmFyKC0tbXV0ZWQpJywgZm9udFNpemU6ICcwLjg1cmVtJyB9fT4KICAgICAgICAgICAgICB7dC5zb2lsVGl0bGV9CiAgICAgICAgICAgIDwvcD4KICAgICAgICAgIDwvZGl2PgogICAgICAgICl9CiAgICAgIDwvZmllbGRzZXQ+CgogICAgICB7ZXJyb3IgJiYgPHAgc3R5bGU9e3sgY29sb3I6ICd2YXIoLS1kYW5nZXIpJywgZm9udFdlaWdodDogNzAwIH19IHJvbGU9ImFsZXJ0Ij57ZXJyb3J9PC9wPn0KICAgICAgPGRpdiBzdHlsZT17eyBkaXNwbGF5OiAnZmxleCcsIGdhcDogJzAuNXJlbScsIGZsZXhXcmFwOiAnd3JhcCcgfX0+CiAgICAgICAgPGJ1dHRvbiB0eXBlPSJzdWJtaXQiIGNsYXNzTmFtZT0icHJpbWFyeSI+e3Quc2F2ZX08L2J1dHRvbj4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17b25DYW5jZWx9Pnt0LmNhbmNlbH08L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICA8L2Zvcm0+CiAgKQp9Cg==
+// Project create/edit form: country-adaptive defaults (code/currency/tax),
+// land area with regional units, code picker with the Egypt warning and the
+// "code stated by user — not verified by CVEDR" label, and the record-only
+// soil section (never computes bearing capacity).
+import { useState } from 'react'
+import type { Dict } from '../i18n/index.ts'
+import type {
+  CountryCode, DesignCodeId, LandUnit, Project, ProjectType, SoilProblemFlag,
+} from '../data/types.ts'
+import { DESIGN_CODES, emptySoilReference, nowISO, uid } from '../data/types.ts'
+import { COUNTRIES, countryDefaults, isEgyptNonEcpWarning, landAreaToM2 } from '../data/countries.ts'
+import { store } from '../data/store.ts'
+
+const LAND_UNITS: LandUnit[] = ['feddan', 'qirat', 'm2', 'hectare', 'donum', 'sahm']
+const PROJECT_TYPES: ProjectType[] = ['residential', 'commercial', 'industrial', 'infrastructure', 'other']
+const SOIL_FLAGS: SoilProblemFlag[] = ['expansive', 'collapsible', 'sabkha', 'organic', 'fill', 'sulfate', 'liquefaction']
+
+const inputStyle: React.CSSProperties = { display: 'block', width: '100%', padding: '0.5rem', marginTop: '0.25rem' }
+const labelStyle: React.CSSProperties = { display: 'block', marginBottom: '0.75rem' }
+
+interface Props {
+  t: Dict
+  accountId: string
+  existing?: Project | null
+  onSaved: (p: Project) => void
+  onCancel: () => void
+}
+
+export default function ProjectForm({ t, accountId, existing, onSaved, onCancel }: Props) {
+  const [name, setName] = useState(existing?.name ?? '')
+  const [location, setLocation] = useState(existing?.location ?? '')
+  const [country, setCountry] = useState<CountryCode>(existing?.country ?? 'EG')
+  const [type, setType] = useState<ProjectType>(existing?.type ?? 'residential')
+  const [landArea, setLandArea] = useState(existing?.landArea != null ? String(existing.landArea) : '')
+  const [landUnit, setLandUnit] = useState<LandUnit>(existing?.landUnit ?? countryDefaults(country).defaultLandUnit)
+  const [code, setCode] = useState<DesignCodeId>(existing?.code ?? countryDefaults(country).defaultCode)
+  const [codeEdition, setCodeEdition] = useState(existing?.codeEdition ?? '')
+  const [codeOtherText, setCodeOtherText] = useState(existing?.codeOtherText ?? '')
+  const [soil, setSoil] = useState(existing?.soil ?? emptySoilReference())
+  const [error, setError] = useState('')
+  const [showSoil, setShowSoil] = useState(Boolean(existing?.soil.reportRef))
+
+  const defaults = countryDefaults(country)
+  const showWarning = isEgyptNonEcpWarning(country, code)
+  const m2 = landAreaToM2(landArea === '' ? null : Number(landArea), landUnit)
+
+  function onCountryChange(c: CountryCode) {
+    setCountry(c)
+    const d = countryDefaults(c)
+    // Switching country updates the defaults (code + land unit), as the spec requires.
+    if (!existing) {
+      setCode(d.defaultCode)
+      setLandUnit(d.defaultLandUnit)
+    }
+  }
+
+  function toggleFlag(flag: SoilProblemFlag) {
+    setSoil((s) => ({
+      ...s,
+      problemFlags: s.problemFlags.includes(flag)
+        ? s.problemFlags.filter((f) => f !== flag)
+        : [...s.problemFlags, flag],
+    }))
+  }
+
+  async function save(e: React.FormEvent) {
+    e.preventDefault()
+    if (!name.trim()) { setError(t.required + ': ' + t.projName); return }
+    const area = landArea === '' ? null : Number(landArea)
+    if (landArea !== '' && (!Number.isFinite(area) || (area as number) <= 0)) {
+      setError(t.projLandArea); return
+    }
+    const p: Project = {
+      id: existing?.id ?? uid(),
+      accountId,
+      name: name.trim(),
+      location: location.trim(),
+      country,
+      type,
+      landArea: area,
+      landUnit,
+      code,
+      codeEdition: codeEdition.trim() || DESIGN_CODES.find((c) => c.id === code)?.edition || '',
+      codeOtherText: codeOtherText.trim(),
+      soil,
+      createdAt: existing?.createdAt ?? nowISO(),
+      updatedAt: nowISO(),
+    }
+    const saved = await store.saveProject(p)
+    onSaved(saved)
+  }
+
+  const flagKey: Record<SoilProblemFlag, string> = {
+    expansive: 'soilFlagExpansive', collapsible: 'soilFlagCollapsible', sabkha: 'soilFlagSabkha',
+    organic: 'soilFlagOrganic', fill: 'soilFlagFill', sulfate: 'soilFlagSulfate', liquefaction: 'soilFlagLiquefaction',
+  }
+
+  return (
+    <form onSubmit={(e) => void save(e)} className="card">
+      <h2 style={{ marginTop: 0 }}>{existing ? t.projEdit : t.projNew}</h2>
+      <label style={labelStyle}>
+        {t.projName} *
+        <input value={name} onChange={(e) => setName(e.target.value)} style={inputStyle} required />
+      </label>
+      <label style={labelStyle}>
+        {t.projLocation}
+        <input value={location} onChange={(e) => setLocation(e.target.value)} style={inputStyle} />
+      </label>
+      <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+        <label style={{ ...labelStyle, flex: 1, minWidth: 160 }}>
+          {t.projCountry}
+          <select value={country} onChange={(e) => onCountryChange(e.target.value as CountryCode)} style={inputStyle}>
+            {COUNTRIES.map((c) => (
+              <option key={c.code} value={c.code}>{c.nameAr} / {c.nameEn}</option>
+            ))}
+          </select>
+        </label>
+        <label style={{ ...labelStyle, flex: 1, minWidth: 160 }}>
+          {t.projType}
+          <select value={type} onChange={(e) => setType(e.target.value as ProjectType)} style={inputStyle}>
+            {PROJECT_TYPES.map((pt) => (
+              <option key={pt} value={pt}>{t['projType' + pt[0].toUpperCase() + pt.slice(1)]}</option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', alignItems: 'flex-end' }}>
+        <label style={{ ...labelStyle, flex: 1, minWidth: 140 }}>
+          {t.projLandArea}
+          <input
+            type="number" min="0" step="any" value={landArea}
+            onChange={(e) => setLandArea(e.target.value)} style={inputStyle}
+          />
+        </label>
+        <label style={{ ...labelStyle, flex: 1, minWidth: 160 }}>
+          {t.projLandUnit}
+          <select value={landUnit} onChange={(e) => setLandUnit(e.target.value as LandUnit)} style={inputStyle}>
+            {LAND_UNITS.map((u) => (
+              <option key={u} value={u}>{t['projLandUnit' + u[0].toUpperCase() + u.slice(1)]}</option>
+            ))}
+          </select>
+        </label>
+        {m2 != null && (
+          <p style={{ color: 'var(--muted)', margin: '0 0 0.75rem' }}>≈ {m2.toLocaleString()} m²</p>
+        )}
+      </div>
+
+      <fieldset style={{ border: '1px solid var(--border)', borderRadius: 8, padding: '0.75rem', marginBottom: '0.75rem' }}>
+        <legend style={{ fontWeight: 700 }}>{t.projCode}</legend>
+        <label style={labelStyle}>
+          <select value={code} onChange={(e) => setCode(e.target.value as DesignCodeId)} style={inputStyle}>
+            {DESIGN_CODES.map((c) => (
+              <option key={c.id} value={c.id}>
+                {c.label}{c.withdrawn ? ` — ${t.projCodeWithdrawn}` : ''}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label style={labelStyle}>
+          {t.projCodeEdition}
+          <input value={codeEdition} onChange={(e) => setCodeEdition(e.target.value)} style={inputStyle} placeholder={DESIGN_CODES.find((c) => c.id === code)?.edition ?? ''} />
+        </label>
+        {code === 'OTHER' && (
+          <label style={labelStyle}>
+            {t.projCodeOther}
+            <input value={codeOtherText} onChange={(e) => setCodeOtherText(e.target.value)} style={inputStyle} />
+          </label>
+        )}
+        <p style={{ color: 'var(--muted)', margin: '0.25rem 0' }}>{t.projCodeLabel} · {defaults.currency} · {defaults.taxLabel}</p>
+        {showWarning && (
+          <p style={{ color: 'var(--danger)', fontWeight: 700, margin: '0.5rem 0 0' }} role="alert">
+            {t.projCodeWarning}
+          </p>
+        )}
+      </fieldset>
+
+      <fieldset style={{ border: '1px solid var(--border)', borderRadius: 8, padding: '0.75rem', marginBottom: '0.75rem' }}>
+        <legend style={{ fontWeight: 700 }}>{t.projSoilReport}</legend>
+        {!soil.reportRef && !showSoil && (
+          <p style={{ color: 'var(--danger)', margin: '0 0 0.5rem' }}>{t.soilNoReport}</p>
+        )}
+        <button type="button" onClick={() => setShowSoil(!showSoil)}>
+          {showSoil ? t.close : t.soilTitle}
+        </button>
+        {showSoil && (
+          <div style={{ marginTop: '0.75rem' }}>
+            <label style={labelStyle}>
+              {t.soilReportRef}
+              <input value={soil.reportRef} onChange={(e) => setSoil({ ...soil, reportRef: e.target.value })} style={inputStyle} />
+            </label>
+            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 160 }}>
+                {t.soilAuthor}
+                <input value={soil.author} onChange={(e) => setSoil({ ...soil, author: e.target.value })} style={inputStyle} />
+              </label>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 140 }}>
+                {t.soilReportDate}
+                <input type="date" value={soil.reportDate} onChange={(e) => setSoil({ ...soil, reportDate: e.target.value })} style={inputStyle} />
+              </label>
+            </div>
+            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 140 }}>
+                {t.soilWaterTable}
+                <input
+                  type="number" step="0.1" min="0" value={soil.waterTableM ?? ''}
+                  onChange={(e) => setSoil({ ...soil, waterTableM: e.target.value === '' ? null : Number(e.target.value) })}
+                  style={inputStyle}
+                />
+              </label>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 140 }}>
+                {t.soilWaterTableDate}
+                <input type="date" value={soil.waterTableDate} onChange={(e) => setSoil({ ...soil, waterTableDate: e.target.value })} style={inputStyle} />
+              </label>
+            </div>
+            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 160 }}>
+                {t.soilFoundationType}
+                <input value={soil.foundationType} onChange={(e) => setSoil({ ...soil, foundationType: e.target.value })} style={inputStyle} />
+              </label>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 140 }}>
+                {t.soilFoundationDepth}
+                <input
+                  type="number" step="0.1" min="0" value={soil.foundationDepthM ?? ''}
+                  onChange={(e) => setSoil({ ...soil, foundationDepthM: e.target.value === '' ? null : Number(e.target.value) })}
+                  style={inputStyle}
+                />
+              </label>
+            </div>
+            <label style={labelStyle}>
+              {t.soilBearing}
+              <input
+                type="number" step="1" min="0" value={soil.bearingCapacityKpa ?? ''}
+                onChange={(e) => setSoil({ ...soil, bearingCapacityKpa: e.target.value === '' ? null : Number(e.target.value) })}
+                style={inputStyle}
+              />
+            </label>
+            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 160 }}>
+                {t.soilBearingAuthor}
+                <input value={soil.bearingCapacityAuthor} onChange={(e) => setSoil({ ...soil, bearingCapacityAuthor: e.target.value })} style={inputStyle} />
+              </label>
+              <label style={{ ...labelStyle, flex: 1, minWidth: 140 }}>
+                {t.soilBearingDate}
+                <input type="date" value={soil.bearingCapacityDate} onChange={(e) => setSoil({ ...soil, bearingCapacityDate: e.target.value })} style={inputStyle} />
+              </label>
+            </div>
+            <fieldset style={{ border: '1px solid var(--border)', borderRadius: 8, padding: '0.5rem 0.75rem' }}>
+              <legend>{t.soilFlags}</legend>
+              <div style={{ display: 'flex', gap: '0.5rem 1rem', flexWrap: 'wrap' }}>
+                {SOIL_FLAGS.map((f) => (
+                  <label key={f} style={{ display: 'flex', gap: '0.35rem', alignItems: 'center' }}>
+                    <input type="checkbox" checked={soil.problemFlags.includes(f)} onChange={() => toggleFlag(f)} />
+                    {t[flagKey[f]]}
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+            <label style={{ ...labelStyle, marginTop: '0.75rem' }}>
+              {t.soilNotes}
+              <textarea value={soil.notes} onChange={(e) => setSoil({ ...soil, notes: e.target.value })} style={{ ...inputStyle, minHeight: 60 }} />
+            </label>
+            <p style={{ color: 'var(--muted)', fontSize: '0.85rem' }}>
+              {t.soilTitle}
+            </p>
+          </div>
+        )}
+      </fieldset>
+
+      {error && <p style={{ color: 'var(--danger)', fontWeight: 700 }} role="alert">{error}</p>}
+      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+        <button type="submit" className="primary">{t.save}</button>
+        <button type="button" onClick={onCancel}>{t.cancel}</button>
+      </div>
+    </form>
+  )
+}

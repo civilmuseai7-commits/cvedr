@@ -1,1 +1,190 @@
-IyBDVkVEUiDigJQgR2l0SHViIFJlYnVpbGQgU3BlYyAoc2luZ2xlIHNvdXJjZSBvZiB0cnV0aCkKCiMjIFdoYXQgdGhpcyBpcwpJbmRlcGVuZGVudCByZWJ1aWxkIG9mIHRoZSBDVkVEUiB3ZWJzaXRlIChjaXZpbC1lbmdpbmVlcmluZyBzaXRlIG1hbmFnZW1lbnQgKwpkYWlseSByZXBvcnRzKSBhcyBhIHN0YW5kYWxvbmUgcHJvamVjdCBpbiBgfi93b3Jrc3BhY2UvY3ZlZHItZ2l0aHViL2AsIGRlcGxveWVkCmZyb20gR2l0SHViIHJlcG8gYGNpdmlsbXVzZWFpNy1jb21taXRzL2N2ZWRyYCAocHVibGljLCBicmFuY2ggYG1haW5gKSB2aWEKR2l0SHViIFBhZ2VzLiBUaGUgTXVzZS1ob3N0ZWQgdmVyc2lvbiBzdGF5cyB1bnRvdWNoZWQgYXMgYmFja3VwIOKAlCBORVZFUiBlZGl0LApkZWxldGUsIG9yIHJlYWQgdGhlIE11c2Ugc3BhY2UgYGN2ZWRyYCBvciBpdHMgZGF0YS4KCiMjIEhhcmQgcnVsZXMKLSAqKkZyZWUgb25seSwgbm8gY3JlZGl0IGNhcmQuKiogR2l0SHViIFBhZ2VzIChzdGF0aWMpICsgU3VwYWJhc2UgZnJlZSB0aWVyCiAgKFBvc3RncmVzL0F1dGgvU3RvcmFnZSkgKyBDbG91ZGZsYXJlIFdvcmtlcnMgZnJlZSB0aWVyIChBSSBwcm94eSkuIG44biBpcyBhbgogIG9wdGlvbmFsIGZhbGxiYWNrIG9ubHkgKHRyaWFsIGVuZHMgfjIwMjctMDEtMTQpLgotICoqTk8gc2VjcmV0cyBpbiBhbnkgZmlsZSBvciBjb21taXQsIGV2ZXIuKiogTm8gQVBJIGtleSB2YWx1ZXMsIHBhc3N3b3JkcywKICBvciByZWNvdmVyeSBjb2Rlcy4gS2V5cyBhcmUgZW52IHZhcnMgLyBXb3JrZXIgc2VjcmV0cyAvIGVudGVyZWQgaW4gdGhlCiAgYWRtaW4gVUkgYWZ0ZXIgZGVwbG95bWVudC4gT25seSBwbGFjZWhvbGRlcnMgbGlrZSBgWU9VUl9HRU1JTklfQVBJX0tFWWAuCi0gKipObyBtdXNpYywgbm8gZHJhd2luZ3Mgb2YgbGl2aW5nIGJlaW5ncy4qKiBJY29uczogaW5saW5lIFNWRyBnZW9tZXRyeQogIG9ubHkgKGhlbG1ldCwgYnVpbGRpbmcsIGNyYW5lIHNpbGhvdWV0dGVzIGFyZSBmaW5lIOKAlCBubyBwZW9wbGUvYW5pbWFscykuCiAgTm8gcmFzdGVyIGltYWdlcyBpbiB0aGUgcmVwbyAoc25hcHNob3QgcHVzaCBpcyBVVEYtOCBvbmx5KTsgbG9nby9oZXJvIGFyZQogIHB1cmUgQ1NTL1NWRy4KLSAqKkluc3BpcmF0aW9uIG9ubHkqKiBmcm9tIGNvbXBldGl0b3Igc2l0ZXMg4oCUIHJlYnVpbGQgZXZlcnkgZmVhdHVyZSBpbgogIENWRURSJ3Mgb3duIHN0eWxlLiBOZXZlciBjb3B5IGEgZmVhdHVyZSwgdGV4dCwgb3IgaW1hZ2UgYXMtaXMuCi0gKipHdWVzdCBtb2RlIHN0YXJ0cyBFTVBUWSwgYWx3YXlzLioqIE5vIHNlZWRlZC9kZW1vIHByb2plY3RzIG9yIHJlcG9ydHMsCiAgZXZlciwgaW4gYW55IG1vZGUuIFRoaXMgZml4ZXMgYSByZWFsIGJ1ZyBpbiB0aGUgTXVzZSBjb3B5IHdoZXJlIHZpc2l0b3JzCiAgc2F3IGEgbGVmdG92ZXIgdGVzdCBwcm9qZWN0IHdoaWxlIHRoZSBvd25lcidzIGFjY291bnQgd2FzIGVtcHR5LgotICoqUGVyLWFjY291bnQgaXNvbGF0aW9uIGlzIGFic29sdXRlLioqIFJMUyBgb3duZXJfaWQgPSBhdXRoLnVpZCgpYCBvbiBldmVyeQogIHRhYmxlOyBndWVzdCBkYXRhIGlzIGxvY2FsLW9ubHkgKEluZGV4ZWREQi9sb2NhbFN0b3JhZ2UpLCB3aXBlZCBvbiBleGl0IG9yCiAgYWZ0ZXIgMjRoLCBjb252ZXJ0aWJsZSB0byBhIGZyZWUgYWNjb3VudC4KCiMjIElkZW50aXR5Ci0gTmF2eSBgIzBiMWYzYWAgLyBkZWVwIG5hdnkgYCMwODE0MjZgLCBnb2xkIGAjZDRhMDE3YCAvIGAjZThiOTIzYCwgbGlnaHQKICBiYWNrZ3JvdW5kIGAjZjVmMWU4YCwgd2hpdGUgY2FyZHMuIEFyYWJpYy1maXJzdCwgUlRMIGZvciBBcmFiaWMuCi0gTGFuZ3VhZ2VzOiBBcmFiaWMgKGRlZmF1bHQpLCBFbmdsaXNoLCBTcGFuaXNoLCBGcmVuY2gsIEhpbmRpLiBMYW5ndWFnZQogIHN3aXRjaGVyIGluIGhlYWRlci4gRGFpbHkgcmVwb3J0IHJlbmRlcnMgaW4gdGhlIGNob3NlbiBpbnRlcmZhY2UgbGFuZ3VhZ2UuCi0gRWd5cHRpYW4gbWFya2V0IGxhbmd1YWdlLCBFR1AgY3VycmVuY3ksIEVDUCBjb2RlcywgZmVkZGFuL3FpcmF0IHVuaXRzLgotIFBob25lLWZpcnN0LCBtb2JpbGUgbGF5b3V0LCB3b3JrcyBvZmZsaW5lIChJbmRleGVkREIgb3V0Ym94IHF1ZXVlKS4KCiMjIEFyY2hpdGVjdHVyZQpgYGAKR2l0SHViIFBhZ2VzIChzdGF0aWMgVml0ZSArIFJlYWN0ICsgVFMgU1BBLCBzdGF0ZS1iYXNlZCB2aWV3cyDigJQgbm8gcm91dGVyKQogIOKUnOKUgCBTdXBhYmFzZSAob3B0aW9uYWwsIGNvbmZpZ3VyZWQgdmlhIFZJVEVfU1VQQUJBU0VfVVJMIC8gVklURV9TVVBBQkFTRV9BTk9OX0tFWSkKICDilIIgICBBdXRoIChlbWFpbC9wYXNzd29yZCkgKyBQb3N0Z3JlcyAoUkxTKSArIFN0b3JhZ2UgKHBob3RvcykKICDilIIgICBMb2NhbC1maXJzdDogd2hlbiBTdXBhYmFzZSBpcyBub3QgY29uZmlndXJlZCwgZXZlcnl0aGluZyB3b3JrcyBsb2NhbGx5CiAg4pSCICAgKEluZGV4ZWREQiArIGxvY2FsU3RvcmFnZSkuIFN5bmMgcXVldWUgcHVzaGVzIHRvIFN1cGFiYXNlIHdoZW4gb25saW5lLgogIOKUlOKUgCBDbG91ZGZsYXJlIFdvcmtlciAoZnJlZSkg4oCUIEFJIHByb3h5IGF0IC9hcGkvYWktcmVwb3J0CiAgICAgICBIb2xkcyBHRU1JTklfQVBJX0tFWSArIEdST1FfQVBJX0tFWSBhcyBXb3JrZXIgc2VjcmV0cy4KICAgICAgIE9uZSBBSSBzdGVwIHBlciByZXF1ZXN0IChjbGllbnQgb3JjaGVzdHJhdGVzLCBzYXZlcyBwcm9ncmVzcyBhZnRlcgogICAgICAgZWFjaCBzdGVwLCByZXN1bWVzIGZyb20gdGhlIGZhaWxlZCBzdGVwLCAxIGF1dG8tcmV0cnkgb24gdGltZW91dCk6CiAgICAgICAgIDEpIEdlbWluaSBtb2RlbHMvZ2VtaW5pLTMuNS1mbGFzaC1saXRlIHdyaXRlcyB0aGUgZHJhZnQKICAgICAgICAgMikgR3JvcSBvcGVuYWkvZ3B0LW9zcy0xMjBiIHJldmlld3MgaXQKICAgICAgICAgMykgR2VtaW5pIGNvcnJlY3RzIOKGkiBmaW5hbCByZXBvcnQKICAgICAgIEVtcHR5IHNlY3Rpb25zIHJlbmRlciBhcyAi2YTYpyDYqtmI2KzYryDYqNmK2KfZhtin2Kog2YXYs9is2YTYqSDYp9mE2YrZiNmFIi4KICAgICAgIG44biB3ZWJob29rIChVUkwgZnJvbSBhZG1pbiBzZXR0aW5ncykgaXMgdGhlIG9wdGlvbmFsIGZhbGxiYWNrCiAgICAgICAoYWlTZW5kTW9kZTogZGlyZWN0IHwgbjhuKS4gQWRtaW4tb25seS4KYGBgCgojIyBTeW5jIGxlc3NvbnMgKG11c3QgaW1wbGVtZW50LCBsZWFybmVkIGZyb20gdGhlIE11c2UgYnVpbGQpCi0gU2F2ZSB0cmllcyB0aGUgc2VydmVyIEZJUlNUOyBxdWV1ZSBvbmx5IG9uIGEgcmVhbCBmZXRjaCBmYWlsdXJlLiBOZXZlcgogIHRydXN0IGBuYXZpZ2F0b3Iub25MaW5lYCBhbG9uZS4KLSBEaXN0aW5ndWlzaCByZWFsIG5ldHdvcmsgbG9zcyBmcm9tIHNlcnZlciByZWplY3Rpb24uIEEgc2VydmVyLXJlamVjdGVkCiAgaXRlbSBtdXN0IE5PVCByZXBlYXQgdGhlIG5vdGljZSBvciBibG9jayBvdGhlciBpdGVtcy4KLSBIZWFsIGxlZ2FjeSBkYXRhIGJlZm9yZSBzZW5kaW5nIChtaXNzaW5nIGZpZWxkcywgTmFOLCBvdXQtb2YtcmFuZ2UgY29vcmRzKS4KLSAi2KfZhNmF2K3ZgdmI2Lgg2LnZhNmJINmH2LDYpyDYp9mE2KzZh9in2LIiIHBhbmVsICh0YXAgdGhlIHF1ZXVlIGJhZGdlIC8gZ29sZCBiYXIpOiBsaXN0cyB0aGUKICBzdHVjayBpdGVtLCBpdHMgcmVhc29uLCB0aGUgc2VydmVyIG1lc3NhZ2UsIFJldHJ5IGFuZCBEZWxldGUgYnV0dG9ucy4KLSBPbmUgbm90aWNlIG9ubHkgZm9yIGEgcmVqZWN0ZWQgaXRlbSwgdGhlbiB0aGUgcGFuZWwgZXhwbGFpbnMuCgojIyBGZWF0dXJlcyAoYWxsIG11c3QgZXhpc3QpCjEuICoqQXV0aDoqKiBmcmVlIGFjY291bnRzIChmaXJzdCBhY2NvdW50ID0gYWRtaW4pLCBndWVzdCBtb2RlLCBsb2dpbi9sb2dvdXQsCiAgIHBhc3N3b3JkIHJlY292ZXJ5IGJ5IG9uZS10aW1lIHJlY292ZXJ5IGNvZGUgKGNvZGUgc2hvd24gb25jZSBhdCBzaWdudXAsCiAgIHN0b3JlZCBoYXNoZWQ7IG5ldyBjb2RlIGNhbmNlbHMgdGhlIG9sZCBvbmUpLiBTZXR0aW5ncyBnZWFyIGluIGhlYWRlci4KMi4gKipQcm9qZWN0czoqKiBjcmVhdGUvZWRpdC9kZWxldGUsIG5hbWUsIGxvY2F0aW9uLCBjb3VudHJ5IChFZ3lwdCBkZWZhdWx0OwogICBzd2l0Y2hpbmcgY291bnRyeSBjaGFuZ2VzIGNvZGUvY3VycmVuY3kvc29pbC90YXggZGVmYXVsdHMpLCBwcm9qZWN0IHR5cGUsCiAgIGxhbmQgYXJlYSBpbiBpdHMgd3JpdHRlbiB1bml0IChmZWRkYW4vcWlyYXQvbcKyL2hlY3RhcmUvZG9udW0pLCBjb2RlCiAgIHBpY2tlciAoRUNQIDIwMyBjb25jcmV0ZSAvIEVDUCAyMDIgc29pbCAvIEVDUCAyMDEgbG9hZHMgZGVmYXVsdCBpbiBFZ3lwdDsKICAgU0JDIGluIFNhdWRpOyBBQ0kgMzE4LCBFdXJvY29kZSAyLCBCUyA4MTEwIHdpdGggIndpdGhkcmF3biDigJQgbGVnYWN5IG9ubHkiCiAgIHRhZzsgd2FybmluZyB3aGVuIEVneXB0ICsgbm9uLUVDUCBjb2RlIGNob3NlbjsgbGFiZWwgaXMgImNvZGUgc3RhdGVkIGJ5CiAgIHVzZXIg4oCUIG5vdCB2ZXJpZmllZCBieSBDVkVEUiI7IG5ldmVyIGF1dG8tY2VydGlmeSBjb21wbGlhbmNlKS4KMy4gKipEYWlseSByZXBvcnRzOioqIGRhdGUsIGhlYWRlciwgd2VhdGhlciwgbGFib3VyIGJ5IHRyYWRlLCBlcXVpcG1lbnQsCiAgIG1hdGVyaWFscyByZWNlaXZlZC9jb25zdW1lZCAod2l0aCBkZWxpdmVyeS1ub3RlIG5vLiksIHdvcmsgY29tcGxldGVkCiAgIChhY3Rpdml0eS9sb2NhdGlvbi9xdWFudGl0eS91bml0L2N1bXVsYXRpdmUvJSksIHBsYW5uZWQgdnMgYWN0dWFsLCBkZWxheXMKICAgKHN0YXJ0L2VuZCB0aW1lLCBjYXVzZSwgd2hvIHdhcyBpbmZvcm1lZCksIGluc3RydWN0aW9ucy9SRklzL3Zpc2l0b3JzLAogICBpbnNwZWN0aW9ucyAmIHRlc3RzIChzbHVtcCwgY3ViZXMpLCBzYWZldHksIHBob3RvcyAodGltZXN0YW1wL0dQUyBzdGFtcCksCiAgIHRvbW9ycm93IHBsYW4sIHNpZ25hdHVyZXMgKGxhYmVsbGVkICJlbGVjdHJvbmljIGFja25vd2xlZGdlbWVudCDigJQgbm90IGEKICAgcXVhbGlmaWVkIGUtc2lnbmF0dXJlIHVuZGVyIExhdyAxNS8yMDA0IikuIE11bHRpLXNwZWNpYWx0eSByZXBvcnRzCiAgIChjaXZpbCArIGVsZWN0cmljYWwgZXRjLiwgcGVyLXNwZWNpYWx0eSArIHNoYXJlZCBpdGVtcywgbm8gZHVwbGljYXRpb24pLgogICBBcHByb3ZhbCB3b3JrZmxvdzogZHJhZnQg4oaSIHN1Ym1pdHRlZCDihpIgYXBwcm92ZWQgLyByZWplY3RlZDsgYXBwcm92ZWQgb3IKICAgZmluYWwgcmVwb3J0cyBhcmUgbG9ja2VkLiBWYWxpZGF0aW9uIHdpdGggcmVkIHNjcm9sbC10by1lcnJvci4gQXV0b3NhdmUuCiAgICJEdXBsaWNhdGUgeWVzdGVyZGF5IiBmb3IgbGFib3VyL2NyZXdzLgo0LiAqKlNvaWwgc2VjdGlvbiAocmVjb3JkIG9ubHksIG5ldmVyIGNvbXB1dGUpOioqIGJvcmVob2xlIElEL2RlcHRoLCBzb2lsCiAgIHR5cGUvVVNDUywgU1BUIE4gYnkgZGVwdGgsIHdhdGVyLXRhYmxlIGRlcHRoLCBmb3VuZGF0aW9uIHR5cGUvZGVwdGgsCiAgIGFsbG93YWJsZSBiZWFyaW5nIGNhcGFjaXR5IEFTIFNUQVRFRCBpbiB0aGUgZ2VvdGVjaCByZXBvcnQgKHdpdGgKICAgYXV0aG9yL2RhdGUpLCBwcm9ibGVtIGZsYWdzLiBOZXZlciBjb21wdXRlIGJlYXJpbmcgY2FwYWNpdHkgZnJvbSBzb2lsCiAgIHR5cGUuIEZsYWcgIm5vIHNvaWwgcmVwb3J0IG9uIGZpbGUiLgo1LiAqKkV4cG9ydHM6KiogcmVwb3J0IGFzIFBERiAocHJpbnQgc3R5bGVzaGVldCksIEV4Y2VsIChTaGVldEpTLCBsaXZlCiAgIGZvcm11bGFzIHdoZXJlIHNlbnNpYmxlKSwgQ1NWLCBjb3B5LWFzLXRleHQsIFdoYXRzQXBwIHNoYXJlICh3YS5tZSBsaW5rKS4KNi4gKipTdG9jayAvIEJPUSAvIGNlcnRpZmljYXRlczoqKiBwZXItcHJvamVjdCBzdG9jayAoY2VtZW50IGJhZ3MsIHN0ZWVsIHQsCiAgIFJNQyBtwrMpLCBCT1EgaXRlbXMgd2l0aCBwcm9ncmVzcyB2cyBwbGFuLCBwYXltZW50IGNlcnRpZmljYXRlcyAoRWd5cHRpYW4sCiAgIDE0JSBWQVQpLCB3aG9sZS1wcm9qZWN0IHF1YW50aXR5IHJvbGwtdXAuCjcuICoqQ2FsY3VsYXRvcnMgKDM3KToqKiBsaWJyYXJ5IHdpdGggc2VhcmNoLCByZWNlbnQsIGZvcm11bGEgc2hvd24gdW5kZXIKICAgZWFjaCAoItmD2YrZgSDYqtmP2K3Ys9io2J8iKSwgd29ya2VkIGV4YW1wbGUsIGNvZGUgcmVmcyAoRUNQL1NCQy9BQ0kpLCB1bml0CiAgIHN3aXRjaGVyLCB3YXN0ZSAlLCBtYXJrZXQtcHJpY2UgY29zdCBsaW5lcywgYXR0YWNoIHJlc3VsdCB0byBhbiBvcGVuCiAgIHJlcG9ydCAoYWRkcyBhIHdvcmsgcm93OiBhY3Rpdml0eSA9IGNhbGN1bGF0b3IgdGl0bGUsIHF0eSA9IHByaW1hcnkKICAgdmFsdWUsIG5vdGVzID0gYWxsIHJlc3VsdCBsaW5lcyksIFdoYXRzQXBwIHNoYXJlIG9mIHJlc3VsdC4KICAgVmVyaWZpZWQgZXhhbXBsZXM6IHJlYmFyIDEybW0gw5cgMTJtIMOXIDEwIGJhcnMg4omIIDEwNi43IGtnOyBjb25jcmV0ZQogICAxMMOXNcOXMC4yIG0gd2l0aCA1JSB3YXN0ZSA9IDEwLjUgbcKzLCA3NCBiYWdzOyBxdW90ZSAzNSwwMDAgKyAxMCUgcHJvZml0CiAgICsgMTQlIFZBVCA9IDQzLDg5MC4KOC4gKipRdW90ZSBidWlsZGVyOioqIGl0ZW1zICsgcXVhbnRpdGllcyArIHByaWNlcyDihpIgcHJvZmVzc2lvbmFsIHF1b3RlLAogICBwcm9maXQgJSArIFZBVCAxNCUsIFdoYXRzQXBwIHNoYXJlLCBQREYvRXhjZWwgZXhwb3J0LCBpbXBvcnQgZnJvbSBCT1EsCiAgIGNyZWF0ZSBjZXJ0aWZpY2F0ZSBmcm9tIHF1b3RlLgo5LiAqKlRlbXBsYXRlcyBsaWJyYXJ5ICgxNyB0ZW1wbGF0ZXMsIDYgc2VjdGlvbnMpOioqICJ3aGF0J3MgaW5zaWRlIiBwYWdlOwogICAyIGZyZWUgdGVtcGxhdGVzIHVzYWJsZSBpbiBndWVzdCBtb2RlIChkYWlseSByZXBvcnQgKyByZWNlaXB0IHZvdWNoZXIpLgoxMC4gKipEYWlseSBoYWJpdCBjYXJkOioqIHN0cmVhayBjb3VudGVyICsgZW5kLW9mLWRheSByZW1pbmRlciAobG9jYWwgb25seSwKICAgIGRlZmF1bHQgb2ZmLCBkZWZhdWx0IDE5OjAwLCBpbi1wYWdlIGJhbm5lcjsgItis2LHZkdioINin2YTYqtiw2YPZitixINin2YTYotmGIiB0ZXN0CiAgICBidXR0b247IGhpbnQgc3RhdGVzIGl0IHdvcmtzIG9ubHkgd2hpbGUgQ1ZFRFIgaXMgb3BlbiDigJQgbm8gc2VydmljZQogICAgd29ya2VyIC8gcHVzaCkuCjExLiAqKlJlZ2lvbmFsIHVuaXRzIGNvbnZlcnRlcjoqKiBtwrIgLyBoZWN0YXJlIC8gZmVkZGFuICg0LDIwMCBtwrIpIC8gcWlyYXQKICAgICgxNzUgbcKyKSAvIHNhaG0gLyBkb251bSArIGxhbmQgYXJlYSBmcm9tIFgvWSBjb29yZGluYXRlcyAoc2hvZWxhY2UpLgoxMi4gKipDb3VudHJ5LWFkYXB0aXZlIHNldHRpbmdzOioqIGNvdW50cnkgc3dpdGNoIGNoYW5nZXMgZGVmYXVsdCBjb2RlLAogICAgY3VycmVuY3ksIHNvaWwgZGVmYXVsdHMsIHRheCAoRWd5cHQgMTQlIFZBVCkuCjEzLiAqKkFib3V0IHBhZ2UgItmG2KjYsNmHINi52YYg2YPZitmBINiq2YUg2KjZhtin2KEg2KfZhNmF2YjZgti5IjoqKiBmb290ZXIgbGluaywgdmlzaWJsZSB0bwogICAgYWxsIChpbmNsLiBndWVzdHMpLCB0cmFuc2xhdGVkIHRvIHRoZSA1IGxhbmd1YWdlcy4gU3RhdGVzIHRoZSBzaXRlIHdhcwogICAgYnVpbHQgd2l0aCBBSS1nZW5lcmF0ZWQgY29udGVudDsgNyBidWlsZCBzdGVwczsgZnVsbCBzb3VyY2VzIGxpc3Q6CiAgICBNdXNlLCBuOG4sIEdlbWluaSAoR29vZ2xlIEFJIFN0dWRpbyksIEdyb3EsIE9wZW5Sb3V0ZXIvRGVlcFNlZWsvR2VtbWEsCiAgICBDbGF1ZGUsIENoYXRHUFQsIEtpbWksIEluc3RpbmN0LCBMb3ZhYmxlLCBNZXRhIEFJLCBHcm9rIChvcHRpb25hbAogICAgcmV2aWV3ZXIpLCBHb29nbGUgU2hlZXRzICsgR21haWwgKG9wdGlvbmFsLCBkaXNhYmxlZCksIEZhY2Vib29rIOKAlCBEYWlseQogICAgU2l0ZSBSZXBvcnQgcGFnZSwgdGhlIDUwIGNvbXBldGl0b3Igc2l0ZXMgZ3JvdXBlZCBieSBsYW5ndWFnZQogICAgKDEwIEFyYWJpYywgMTAgRW5nbGlzaCwgMTAgU3BhbmlzaCwgMTAgRnJlbmNoLCAxMCBIaW5kaSDigJQgc2VlCiAgICByZXNlYXJjaCByZXBvcnQpLCBjb2Rlcy9zb2lsL2xlZ2FsIHNvdXJjZXMgKEVDUCAyMDMvMjAyLzIwMSwgU0JDLCBBQ0ksCiAgICBCUywgTGF3IDExOS8yMDA4LCBQRFBMIDE1MS8yMDIwLCBlLXNpZ25hdHVyZSAxNS8yMDA0LCBIb3JlbWEsIFRlcnphZ2hpCiAgICAmIFBlY2ssIGV0Yy4pLCB0aGUgNSBiZW5jaG1hcmsgc2l0ZXMgKFNpbWlsYXJXZWIsIENhbGN1bGF0b3JFZGdlLAogICAgRW5nQXNzaXN0LCBBcmFiRW5nSm9icywgU2l0ZS1FbmdpbmVlci5uZXQpLCBQYXltb2IvRmF3cnkgYXMKICAgIHBsYW5uZWQtbm90LWJ1aWx0LiBJbnNwaXJhdGlvbi1vbmx5IG5vdGUuIERpc2NsYWltZXJzOiBDVkVEUiBpcyBhCiAgICByZWNvcmQvcmVwb3J0aW5nIHRvb2wsIG5vdCBkZXNpZ24vbGVnYWwvY29tcGxpYW5jZSBhZHZpY2U7IEFJIGRyYWZ0cwogICAgbXVzdCBiZSBodW1hbi1yZXZpZXdlZCBiZWZvcmUgaXNzdWUuCjE0LiAqKlBheW1lbnQ6IE5PVCBidWlsdC4qKiBObyBwcmljaW5nIHBhZ2UsIG5vIG9uZS10aW1lIHB1cmNoYXNlLCBubwogICAgRmF3cnkvcGF5bWVudCBVSSBpbiB0aGlzIGJ1aWxkICh1c2VyIGluc3RydWN0aW9uIDIwMjctMDEtMDEpLiBUcmlhbCBpcwogICAgZnJlZSBhbmQgdW5saW1pdGVkIGZvciBub3csIGxhYmVsbGVkICLYqtis2LHZitio2Yog4oCUINio2YTYpyDYrdiv2YjYryDZhdik2YLYqtin2YsiLgoKIyMgUmVwbyBsYXlvdXQgKH4vd29ya3NwYWNlL2N2ZWRyLWdpdGh1Yi8pCmBgYApSRUFETUUubWQgIGRvY3MvQVJDSElURUNUVVJFLm1kICBkb2NzL0RFUExPWS5tZCAgZG9jcy9TRVRVUC1TVVBBQkFTRS5tZApkb2NzL1NFVFVQLVdPUktFUi5tZCAgLmdpdGh1Yi93b3JrZmxvd3MvZGVwbG95LnltbCAgLmdpdGlnbm9yZQpwYWNrYWdlLmpzb24gIHZpdGUuY29uZmlnLnRzICB0c2NvbmZpZy5qc29uICBpbmRleC5odG1sCnNyYy8gIChtYWluLnRzeCwgQXBwLnRzeCwgaTE4bi8sIHRoZW1lLmNzcywgbW9kdWxlcy4uLikKc3VwYWJhc2UvICAobWlncmF0aW9ucy8qLnNxbCDigJQgc2NoZW1hICsgUkxTICsgc3RvcmFnZSBidWNrZXRzKQp3b3JrZXIvICAoQ2xvdWRmbGFyZSBXb3JrZXI6IHdyYW5nbGVyLnRvbWwgKyBzcmMvaW5kZXgudHMsIE5PIHNlY3JldHMpCmBgYAoKIyMgTW9kdWxlIGNvbnRyYWN0cyAoZm9yIHBhcmFsbGVsIGFnZW50cyDigJQgRE8gTk9UIGJyZWFrIHRoZXNlKQotIEZlYXR1cmUgbW9kdWxlcyBsaXZlIGluIGBzcmMvbW9kdWxlcy88bmFtZT4vYCBhbmQgYXJlIGF1dG8tZGlzY292ZXJlZCB2aWEKICBgaW1wb3J0Lm1ldGEuZ2xvYmAgKHJlZ2lzdHJ5IGJ1aWx0IGJ5IHRoZSBDT1JFIGFnZW50KS4gRWFjaCBtb2R1bGUgZXhwb3J0cwogIGZyb20gYGluZGV4LnRzeGA6IGBNT0RVTEUgPSB7IGlkLCBuYXZTZWN0aW9uOiAnbWFpbid8J3Rvb2xzJ3wnc2V0dGluZ3MnLAogIG9yZGVyOiBudW1iZXIsIHRpdGxlS2V5OiBzdHJpbmcsIGNvbXBvbmVudDogUmVhY3QuQ29tcG9uZW50VHlwZSB9YC4KICBFYWNoIG1vZHVsZSBoYXMgYHN0cmluZ3MudHNgIGV4cG9ydGluZwogIGBTVFJJTkdTOiBSZWNvcmQ8J2FyJ3wnZW4nfCdlcyd8J2ZyJ3wnaGknLCBSZWNvcmQ8c3RyaW5nLHN0cmluZz4+YC4KLSBNb2R1bGVzIG11c3QgYmUgU0VMRi1DT05UQUlORUQ6IG5ldmVyIGltcG9ydCBmcm9tIGBzcmMvZGF0YS8qYCAoYnVpbHQgYnkKICBDT1JFIGluIHBhcmFsbGVsKS4gQSBtb2R1bGUgdGhhdCBuZWVkcyBhcHAgZGF0YSByZWNlaXZlcyBpdCB2aWEgcHJvcHMKICAoZS5nLiBgb25BdHRhY2hUb1JlcG9ydD86IChyb3c6IFdvcmtSb3cpID0+IHZvaWRgLAogIGBvblNhdmU/OiAoZGF0YSkgPT4gdm9pZGAsIGBpbml0aWFsRGF0YT86IHVua25vd25gKS4gVGhlIGludGVncmF0aW9uIHBoYXNlCiAgd2lyZXMgcHJvcHMgdG8gdGhlIHJlYWwgc3RvcmUuCi0gT25seSB0aGUgQ09SRSBhZ2VudCBlZGl0cyBgc3JjL0FwcC50c3hgLCBgc3JjL2kxOG4vaW5kZXgudHNgLAogIGBzcmMvcmVnaXN0cnkudHNgLCBgc3JjL2RhdGEvKmAsIGBzcmMvYXV0aC8qYCwgYHNyYy9leHBvcnRzLypgLgogIE9ubHkgdGhlIFRPT0xTIGFnZW50IGVkaXRzIGBzcmMvbW9kdWxlcy9jYWxjdWxhdG9yc3xxdW90ZXN8dGVtcGxhdGVzfHVuaXRzL2AuCiAgT25seSB0aGUgQUkgYWdlbnQgZWRpdHMgYHdvcmtlci8qYCwgYHNyYy9tb2R1bGVzL2Fib3V0L2AsIGBzcmMvYWRtaW4vKmAsCiAgYHNyYy9kYXRhL3N1cGFiYXNlLnRzYC4KLSBgbnBtIHJ1biBidWlsZGAgbXVzdCBwYXNzIGF0IHRoZSBlbmQgb2YgZXZlcnkgYWdlbnQncyB3b3JrICh0c2MgY2hlY2tzIGFsbAogIGZpbGVzLCBzbyBrZWVwIG1vZHVsZXMgc2VsZi1jb250YWluZWQgYW5kIHR5cGVkKS4KCiMjIEJ1aWxkIC8gdmVyaWZ5Ci0gYG5wbSBpbnN0YWxsICYmIG5wbSBydW4gYnVpbGRgIG11c3QgcGFzcy4gU2VydmUgYGRpc3QvYCBhbmQgc21va2UtdGVzdDoKICBob21lLCBsb2dpbi9ndWVzdCwgbmV3IHByb2plY3QsIG5ldyByZXBvcnQsIG9uZSBjYWxjdWxhdG9yICsgYXR0YWNoLAogIHF1b3RlLCB0ZW1wbGF0ZXMsIGFib3V0IHBhZ2Ug4oCUIG5vIGNvbnNvbGUgZXJyb3JzLCBubyBob3Jpem9udGFsIG92ZXJmbG93CiAgYXQgMzkwcHggd2lkdGguCi0gQ2FsY3VsYXRvciBjaGVja3M6IHJlYmFyIDEybW3DlzEybcOXMTAg4omIIDEwNi43IGtnOyBjb25jcmV0ZSAxMMOXNcOXMC4yICs1JQogID0gMTAuNSBtwrMgLyA3NCBiYWdzOyBxdW90ZSAzNTAwMCArMTAlICsxNCUgPSA0Myw4OTAuCi0gUHVzaCBpbiBzbWFsbCBjb21taXRzIHRvIGBjaXZpbG11c2VhaTctY29tbWl0cy9jdmVkcmAgYnJhbmNoIGBtYWluYCB2aWEKICB0aGUgR2l0SHViIGNvbm5lY3RvciBgcHVzaC1maWxlc2AgKHJlYWQKICAvb3B0L2hhdGNoL2Nvbm5lY3RvcnMvZ2l0aHViL3JlZmVyZW5jZXMvc25hcHNob3QtcHVzaC5tZCBmaXJzdCkuCiAgU25hcHNob3QgbGltaXRzOiDiiaQyMDAwIGZpbGVzLCDiiaQxNiBNaUIgVVRGLTgsIG5vIGJpbmFyaWVzLCBubyBkZWxldGlvbnMuCiAgTmV2ZXIgcHVzaCBub2RlX21vZHVsZXMsIGRpc3QsIG9yIGFueSBzZWNyZXQuIE5ldmVyIHNlbGVjdCBSRUFETUUubWQgaW4KICBhIHNuYXBzaG90IChpdCBhbHJlYWR5IGV4aXN0cyByZW1vdGVseSDigJQgdXBkYXRlIGl0IHNlcGFyYXRlbHkgdmlhCiAgY3JlYXRlX29yX3VwZGF0ZV9maWxlIGlmIG5lZWRlZCkuCi0gS05PV04gSVNTVUUgKDIwMjctMDEtMDEpOiBgcHVzaC1maWxlc2Agd2FzIHJlamVjdGVkIGJ5IEdpdEh1YiB3aXRoCiAgYDQwMyBSZXNvdXJjZSBub3QgYWNjZXNzaWJsZSBieSBpbnRlZ3JhdGlvbmAgb24gYFBPU1QgLi4uL2dpdC90cmVlc2AKICBldmVuIHRob3VnaCBzaW5nbGUtZmlsZSB3cml0ZXMgdmlhIGBjcmVhdGVfb3JfdXBkYXRlX2ZpbGVgIHdvcmtlZCBiZWZvcmUKICBhbmQgcmVhZCBhY2Nlc3Mgd29ya3MuIFRoZSBzY2FmZm9sZCBtYW5pZmVzdCBpcyByZWFkeSBhdAogIGAvaG9tZS9oYXRjaC93b3Jrc3BhY2UvY3ZlZHItZ2l0aHViLW1hbmlmZXN0LnR4dGAg4oCUIHJldHJ5IHRoZSBwdXNoIHdpdGgKICBpdCBhZnRlciBmZWF0dXJlIHdvcms7IGlmIGl0IHN0aWxsIDQwM3MsIGZhbGwgYmFjayB0byBwZXItZmlsZQogIGBjcmVhdGVfb3JfdXBkYXRlX2ZpbGVgIHB1c2hlcyAoZWFjaCBuZWVkcyBhcHByb3ZhbCkgYW5kIHJlcG9ydCB0aGUKICBibG9ja2VyIHRvIHRoZSBwYXJlbnQgYWdlbnQuCg==
+# CVEDR — GitHub Rebuild Spec (single source of truth)
+
+## What this is
+Independent rebuild of the CVEDR website (civil-engineering site management +
+daily reports) as a standalone project in `~/workspace/cvedr-github/`, deployed
+from GitHub repo `civilmuseai7-commits/cvedr` (public, branch `main`) via
+GitHub Pages. The Muse-hosted version stays untouched as backup — NEVER edit,
+delete, or read the Muse space `cvedr` or its data.
+
+## Hard rules
+- **Free only, no credit card.** GitHub Pages (static) + Supabase free tier
+  (Postgres/Auth/Storage) + Cloudflare Workers free tier (AI proxy). n8n is an
+  optional fallback only (trial ends ~2027-01-14).
+- **NO secrets in any file or commit, ever.** No API key values, passwords,
+  or recovery codes. Keys are env vars / Worker secrets / entered in the
+  admin UI after deployment. Only placeholders like `YOUR_GEMINI_API_KEY`.
+- **No music, no drawings of living beings.** Icons: inline SVG geometry
+  only (helmet, building, crane silhouettes are fine — no people/animals).
+  No raster images in the repo (snapshot push is UTF-8 only); logo/hero are
+  pure CSS/SVG.
+- **Inspiration only** from competitor sites — rebuild every feature in
+  CVEDR's own style. Never copy a feature, text, or image as-is.
+- **Guest mode starts EMPTY, always.** No seeded/demo projects or reports,
+  ever, in any mode. This fixes a real bug in the Muse copy where visitors
+  saw a leftover test project while the owner's account was empty.
+- **Per-account isolation is absolute.** RLS `owner_id = auth.uid()` on every
+  table; guest data is local-only (IndexedDB/localStorage), wiped on exit or
+  after 24h, convertible to a free account.
+
+## Identity
+- Navy `#0b1f3a` / deep navy `#081426`, gold `#d4a017` / `#e8b923`, light
+  background `#f5f1e8`, white cards. Arabic-first, RTL for Arabic.
+- Languages: Arabic (default), English, Spanish, French, Hindi. Language
+  switcher in header. Daily report renders in the chosen interface language.
+- Egyptian market language, EGP currency, ECP codes, feddan/qirat units.
+- Phone-first, mobile layout, works offline (IndexedDB outbox queue).
+
+## Architecture
+```
+GitHub Pages (static Vite + React + TS SPA, state-based views — no router)
+  ├─ Supabase (optional, configured via VITE_SUPABASE_URL / VITE_SUPABASE_ANON_KEY)
+  │   Auth (email/password) + Postgres (RLS) + Storage (photos)
+  │   Local-first: when Supabase is not configured, everything works locally
+  │   (IndexedDB + localStorage). Sync queue pushes to Supabase when online.
+  └─ Cloudflare Worker (free) — AI proxy at /api/ai-report
+       Holds GEMINI_API_KEY + GROQ_API_KEY as Worker secrets.
+       One AI step per request (client orchestrates, saves progress after
+       each step, resumes from the failed step, 1 auto-retry on timeout):
+         1) Gemini models/gemini-3.5-flash-lite writes the draft
+         2) Groq openai/gpt-oss-120b reviews it
+         3) Gemini corrects → final report
+       Empty sections render as "لا توجد بيانات مسجلة اليوم".
+       n8n webhook (URL from admin settings) is the optional fallback
+       (aiSendMode: direct | n8n). Admin-only.
+```
+
+## Sync lessons (must implement, learned from the Muse build)
+- Save tries the server FIRST; queue only on a real fetch failure. Never
+  trust `navigator.onLine` alone.
+- Distinguish real network loss from server rejection. A server-rejected
+  item must NOT repeat the notice or block other items.
+- Heal legacy data before sending (missing fields, NaN, out-of-range coords).
+- "المحفوظ على هذا الجهاز" panel (tap the queue badge / gold bar): lists the
+  stuck item, its reason, the server message, Retry and Delete buttons.
+- One notice only for a rejected item, then the panel explains.
+
+## Features (all must exist)
+1. **Auth:** free accounts (first account = admin), guest mode, login/logout,
+   password recovery by one-time recovery code (code shown once at signup,
+   stored hashed; new code cancels the old one). Settings gear in header.
+2. **Projects:** create/edit/delete, name, location, country (Egypt default;
+   switching country changes code/currency/soil/tax defaults), project type,
+   land area in its written unit (feddan/qirat/m²/hectare/donum), code
+   picker (ECP 203 concrete / ECP 202 soil / ECP 201 loads default in Egypt;
+   SBC in Saudi; ACI 318, Eurocode 2, BS 8110 with "withdrawn — legacy only"
+   tag; warning when Egypt + non-ECP code chosen; label is "code stated by
+   user — not verified by CVEDR"; never auto-certify compliance).
+3. **Daily reports:** date, header, weather, labour by trade, equipment,
+   materials received/consumed (with delivery-note no.), work completed
+   (activity/location/quantity/unit/cumulative/%), planned vs actual, delays
+   (start/end time, cause, who was informed), instructions/RFIs/visitors,
+   inspections & tests (slump, cubes), safety, photos (timestamp/GPS stamp),
+   tomorrow plan, signatures (labelled "electronic acknowledgement — not a
+   qualified e-signature under Law 15/2004"). Multi-specialty reports
+   (civil + electrical etc., per-specialty + shared items, no duplication).
+   Approval workflow: draft → submitted → approved / rejected; approved or
+   final reports are locked. Validation with red scroll-to-error. Autosave.
+   "Duplicate yesterday" for labour/crews.
+4. **Soil section (record only, never compute):** borehole ID/depth, soil
+   type/USCS, SPT N by depth, water-table depth, foundation type/depth,
+   allowable bearing capacity AS STATED in the geotech report (with
+   author/date), problem flags. Never compute bearing capacity from soil
+   type. Flag "no soil report on file".
+5. **Exports:** report as PDF (print stylesheet), Excel (SheetJS, live
+   formulas where sensible), CSV, copy-as-text, WhatsApp share (wa.me link).
+6. **Stock / BOQ / certificates:** per-project stock (cement bags, steel t,
+   RMC m³), BOQ items with progress vs plan, payment certificates (Egyptian,
+   14% VAT), whole-project quantity roll-up.
+7. **Calculators (37):** library with search, recent, formula shown under
+   each ("كيف تُحسب؟"), worked example, code refs (ECP/SBC/ACI), unit
+   switcher, waste %, market-price cost lines, attach result to an open
+   report (adds a work row: activity = calculator title, qty = primary
+   value, notes = all result lines), WhatsApp share of result.
+   Verified examples: rebar 12mm × 12m × 10 bars ≈ 106.7 kg; concrete
+   10×5×0.2 m with 5% waste = 10.5 m³, 74 bags; quote 35,000 + 10% profit
+   + 14% VAT = 43,890.
+8. **Quote builder:** items + quantities + prices → professional quote,
+   profit % + VAT 14%, WhatsApp share, PDF/Excel export, import from BOQ,
+   create certificate from quote.
+9. **Templates library (17 templates, 6 sections):** "what's inside" page;
+   2 free templates usable in guest mode (daily report + receipt voucher).
+10. **Daily habit card:** streak counter + end-of-day reminder (local only,
+    default off, default 19:00, in-page banner; "جرّب التذكير الآن" test
+    button; hint states it works only while CVEDR is open — no service
+    worker / push).
+11. **Regional units converter:** m² / hectare / feddan (4,200 m²) / qirat
+    (175 m²) / sahm / donum + land area from X/Y coordinates (shoelace).
+12. **Country-adaptive settings:** country switch changes default code,
+    currency, soil defaults, tax (Egypt 14% VAT).
+13. **About page "نبذه عن كيف تم بناء الموقع":** footer link, visible to
+    all (incl. guests), translated to the 5 languages. States the site was
+    built with AI-generated content; 7 build steps; full sources list:
+    Muse, n8n, Gemini (Google AI Studio), Groq, OpenRouter/DeepSeek/Gemma,
+    Claude, ChatGPT, Kimi, Instinct, Lovable, Meta AI, Grok (optional
+    reviewer), Google Sheets + Gmail (optional, disabled), Facebook — Daily
+    Site Report page, the 50 competitor sites grouped by language
+    (10 Arabic, 10 English, 10 Spanish, 10 French, 10 Hindi — see
+    research report), codes/soil/legal sources (ECP 203/202/201, SBC, ACI,
+    BS, Law 119/2008, PDPL 151/2020, e-signature 15/2004, Horema, Terzaghi
+    & Peck, etc.), the 5 benchmark sites (SimilarWeb, CalculatorEdge,
+    EngAssist, ArabEngJobs, Site-Engineer.net), Paymob/Fawry as
+    planned-not-built. Inspiration-only note. Disclaimers: CVEDR is a
+    record/reporting tool, not design/legal/compliance advice; AI drafts
+    must be human-reviewed before issue.
+14. **Payment: NOT built.** No pricing page, no one-time purchase, no
+    Fawry/payment UI in this build (user instruction 2027-01-01). Trial is
+    free and unlimited for now, labelled "تجريبي — بلا حدود مؤقتاً".
+
+## Repo layout (~/workspace/cvedr-github/)
+```
+README.md  docs/ARCHITECTURE.md  docs/DEPLOY.md  docs/SETUP-SUPABASE.md
+docs/SETUP-WORKER.md  .github/workflows/deploy.yml  .gitignore
+package.json  vite.config.ts  tsconfig.json  index.html
+src/  (main.tsx, App.tsx, i18n/, theme.css, modules...)
+supabase/  (migrations/*.sql — schema + RLS + storage buckets)
+worker/  (Cloudflare Worker: wrangler.toml + src/index.ts, NO secrets)
+```
+
+## Module contracts (for parallel agents — DO NOT break these)
+- Feature modules live in `src/modules/<name>/` and are auto-discovered via
+  `import.meta.glob` (registry built by the CORE agent). Each module exports
+  from `index.tsx`: `MODULE = { id, navSection: 'main'|'tools'|'settings',
+  order: number, titleKey: string, component: React.ComponentType }`.
+  Each module has `strings.ts` exporting
+  `STRINGS: Record<'ar'|'en'|'es'|'fr'|'hi', Record<string,string>>`.
+- Modules must be SELF-CONTAINED: never import from `src/data/*` (built by
+  CORE in parallel). A module that needs app data receives it via props
+  (e.g. `onAttachToReport?: (row: WorkRow) => void`,
+  `onSave?: (data) => void`, `initialData?: unknown`). The integration phase
+  wires props to the real store.
+- Only the CORE agent edits `src/App.tsx`, `src/i18n/index.ts`,
+  `src/registry.ts`, `src/data/*`, `src/auth/*`, `src/exports/*`.
+  Only the TOOLS agent edits `src/modules/calculators|quotes|templates|units/`.
+  Only the AI agent edits `worker/*`, `src/modules/about/`, `src/admin/*`,
+  `src/data/supabase.ts`.
+- `npm run build` must pass at the end of every agent's work (tsc checks all
+  files, so keep modules self-contained and typed).
+
+## Build / verify
+- `npm install && npm run build` must pass. Serve `dist/` and smoke-test:
+  home, login/guest, new project, new report, one calculator + attach,
+  quote, templates, about page — no console errors, no horizontal overflow
+  at 390px width.
+- Calculator checks: rebar 12mm×12m×10 ≈ 106.7 kg; concrete 10×5×0.2 +5%
+  = 10.5 m³ / 74 bags; quote 35000 +10% +14% = 43,890.
+- Push in small commits to `civilmuseai7-commits/cvedr` branch `main` via
+  the GitHub connector `push-files` (read
+  /opt/hatch/connectors/github/references/snapshot-push.md first).
+  Snapshot limits: ≤2000 files, ≤16 MiB UTF-8, no binaries, no deletions.
+  Never push node_modules, dist, or any secret. Never select README.md in
+  a snapshot (it already exists remotely — update it separately via
+  create_or_update_file if needed).
+- KNOWN ISSUE (2027-01-01): `push-files` was rejected by GitHub with
+  `403 Resource not accessible by integration` on `POST .../git/trees`
+  even though single-file writes via `create_or_update_file` worked before
+  and read access works. The scaffold manifest is ready at
+  `/home/hatch/workspace/cvedr-github-manifest.txt` — retry the push with
+  it after feature work; if it still 403s, fall back to per-file
+  `create_or_update_file` pushes (each needs approval) and report the
+  blocker to the parent agent.
