@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { getDict, LANGS, type Lang } from './i18n/index.ts'
-import { modules, modulesBySection } from './registry.ts'
+import { modules } from './registry.ts'
 import { auth, type Session } from './auth/auth.ts'
 import { onStoreChange, store, type StoreSnapshot } from './data/store.ts'
 import { registerSupabaseAdapter } from './data/supabaseAdapter.ts'
@@ -17,6 +17,7 @@ import ReportView from './components/ReportView.tsx'
 import StockPage from './components/StockPage.tsx'
 import QuotesPage from './components/QuotesPage.tsx'
 import SettingsPanel from './components/SettingsPanel.tsx'
+import { ThemeMenu } from './components/theme-ui.tsx'
 
 // State-based views (no router). Guest mode starts EMPTY by design:
 // no seeded/demo projects or reports, ever.
@@ -36,6 +37,34 @@ function initialLang(): Lang {
   return 'ar'
 }
 
+function Svg({ children, size = 20 }: { children: ReactNode; size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {children}
+    </svg>
+  )
+}
+
+/** Inline SVG geometry only (SPEC: no drawings of living beings). */
+const I = {
+  home: (<Svg><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /></Svg>),
+  building: (<Svg><rect x="4" y="3" width="16" height="18" rx="1" /><path d="M9 21v-4h6v4" /><path d="M8 7h2M14 7h2M8 11h2M14 11h2" /></Svg>),
+  clipboard: (<Svg><rect x="5" y="4" width="14" height="17" rx="2" /><path d="M9 4a2 2 0 0 1 6 0" /><path d="M9 11h6M9 15h4" /></Svg>),
+  plus: (<Svg><path d="M12 5v14M5 12h14" /></Svg>),
+  menu: (<Svg><path d="M4 6h16M4 12h16M4 18h16" /></Svg>),
+  calculator: (<Svg><rect x="5" y="3" width="14" height="18" rx="2" /><path d="M8 7h8" /><path d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01" /></Svg>),
+  table: (<Svg><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 10h18M9 10v10M15 10v10" /></Svg>),
+  boxes: (<Svg><path d="M3 8l9-5 9 5v8l-9 5-9-5z" /><path d="M3 8l9 5 9-5M12 13v8" /></Svg>),
+  file: (<Svg><path d="M6 2h9l5 5v15H6z" /><path d="M14 2v6h6" /></Svg>),
+  template: (<Svg><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18M9 21V9" /></Svg>),
+  ruler: (<Svg><rect x="2" y="9" width="20" height="6" rx="1" /><path d="M6 9v3M10 9v3M14 9v3M18 9v3" /></Svg>),
+  info: (<Svg><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></Svg>),
+  settings: (<Svg><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></Svg>),
+  x: (<Svg><path d="M6 6l12 12M18 6L6 18" /></Svg>),
+}
+
+const LOCALES: Record<Lang, string> = { ar: 'ar-EG', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', hi: 'hi-IN' }
+
 export default function App() {
   const [lang, setLang] = useState<Lang>(initialLang)
   const [view, setView] = useState<View>('home')
@@ -52,13 +81,30 @@ export default function App() {
   // Calculator attach flow: a result waiting for the user to pick a report.
   const [pendingAttach, setPendingAttach] = useState<CalcWorkRow | null>(null)
   const [attachMsg, setAttachMsg] = useState<string | null>(null)
+  const [moreOpen, setMoreOpen] = useState(false)
 
   const t = getDict(lang)
+
+  // Full section list for the desktop sidebar and the phone "More" sheet.
+  const NAV: { view: View; label: string; icon: ReactNode }[] = [
+    { view: 'home', label: t.navHome, icon: I.home },
+    { view: 'projects', label: t.navProjects, icon: I.building },
+    { view: 'reports', label: t.navReports, icon: I.clipboard },
+    { view: 'stock', label: t.navBoq, icon: I.table },
+    { view: 'stock', label: t.navStock, icon: I.boxes },
+    { view: 'quotes', label: t.navQuotes, icon: I.file },
+    { view: 'templates', label: t.navTemplates, icon: I.template },
+    { view: 'calculators', label: t.navCalculators, icon: I.calculator },
+    { view: 'units', label: t.navUnits, icon: I.ruler },
+    { view: 'about', label: t.navAbout, icon: I.info },
+    { view: 'settings', label: t.navSettings, icon: I.settings },
+  ]
 
   useEffect(() => {
     const meta = LANGS.find((l) => l.code === lang)
     document.documentElement.lang = lang
     document.documentElement.dir = meta?.dir ?? 'rtl'
+    document.documentElement.classList.remove('lang-pending')
     try { localStorage.setItem(LANG_KEY, lang) } catch { /* ignore */ }
   }, [lang])
 
@@ -100,6 +146,10 @@ export default function App() {
   }
 
   const todaysReports = snap.reports.filter((r) => r.date === todayISO())
+  const heroDate = new Date().toLocaleDateString(LOCALES[lang] ?? 'ar-EG', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })
+  const workersToday = todaysReports.reduce((s, r) => s + r.labour.reduce((a, l) => a + (l.count || 0), 0), 0)
+  const latestReports = [...snap.reports].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 5)
+  const latestProjects = snap.projects.slice(0, 5)
 
   /** Append a calculator result as a work row on a report. */
   function attachRowToReport(row: CalcWorkRow, target: Report) {
@@ -179,38 +229,82 @@ export default function App() {
     return <Comp {...extra} />
   }
 
-  // Nav buttons already hard-coded above: calculators, quotes, templates,
-  // about. Only registry tools NOT in that list get an extra nav button.
-  const HARDCODED_NAV = ['home', 'projects', 'reports', 'calculators', 'stock', 'quotes', 'templates', 'about']
-  const navMain = modulesBySection('main').filter((m) => !HARDCODED_NAV.includes(m.id))
-  const navTools = modulesBySection('tools').filter((m) => !HARDCODED_NAV.includes(m.id))
-
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      <header style={{ background: 'var(--navy)', color: '#fff', padding: '0.75rem 1rem' }}>
-        <div style={{ maxWidth: 960, margin: '0 auto', display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
-          <button
-            type="button" onClick={goHome}
-            style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'none', border: 'none', color: '#fff', padding: 0 }}
-            aria-label={t.appName}
-          >
-            <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
-              <rect x="2" y="2" width="32" height="32" rx="6" fill="#d4a017" />
-              <path d="M10 26 V14 L18 8 L26 14 V26 H21 V19 H15 V26 Z" fill="#0b1f3a" />
-            </svg>
-            <span style={{ textAlign: 'start' }}>
-              <span style={{ display: 'block', fontWeight: 800, fontSize: '1.25rem', lineHeight: 1.1 }}>{t.appName}</span>
-              <span style={{ display: 'block', fontSize: '0.75rem', color: '#c9d4e3' }}>{t.tagline}</span>
-            </span>
+      {/* Desktop sidebar */}
+      <aside className="side-nav" aria-label={t.navHome}>
+        <button
+          type="button" onClick={goHome}
+          style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', background: 'none', border: 'none', color: 'var(--sidebar-foreground)', padding: '1.25rem', textAlign: 'start' }}
+          aria-label={t.appName}
+        >
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="6" fill="#d4a017" />
+            <path d="M10 26 V14 L18 8 L26 14 V26 H21 V19 H15 V26 Z" fill="#0b1f3a" />
+          </svg>
+          <span>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '1.125rem', lineHeight: 1.1 }}>{t.appName}</span>
+            <span style={{ display: 'block', fontSize: '0.75rem', opacity: 0.7 }}>{t.tagline}</span>
+          </span>
+        </button>
+        <nav style={{ flex: 1, overflowY: 'auto', padding: '0.5rem 0.75rem', display: 'flex', flexDirection: 'column', gap: 2 }} aria-label="main">
+          {NAV.map((item) => (
+            <button
+              key={item.label}
+              type="button"
+              onClick={() => setView(item.view)}
+              aria-current={view === item.view ? 'page' : undefined}
+              style={{
+                display: 'flex', alignItems: 'center', gap: '0.75rem', borderRadius: 8, padding: '0.625rem 0.75rem',
+                fontSize: '0.875rem', fontWeight: view === item.view ? 700 : 400,
+                background: view === item.view ? 'var(--sidebar-accent)' : 'transparent', border: 'none',
+                color: 'var(--sidebar-foreground)', opacity: view === item.view ? 1 : 0.8, textAlign: 'start',
+              }}
+            >
+              {item.icon}
+              {item.label}
+            </button>
+          ))}
+        </nav>
+        <div style={{ padding: '0.75rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+          <div style={{ borderRadius: 8, background: 'var(--sidebar-accent)', padding: '0.75rem', fontSize: '0.85rem' }}>
+            {session.guest ? (
+              <button type="button" className="gold" onClick={() => setView('auth')} style={{ width: '100%' }}>{t.login}</button>
+            ) : (
+              <span style={{ display: 'block', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{session.email ?? ''}</span>
+            )}
+            <span className="badge-trial" style={{ display: 'inline-block', marginTop: '0.5rem' }}>{t.trialBadge}</span>
+            {!session.guest && (
+              <button type="button" onClick={handleLogout} style={{ display: 'block', marginTop: '0.5rem', background: 'none', border: 'none', color: 'var(--sidebar-foreground)', padding: 0, textDecoration: 'underline' }}>{t.logout}</button>
+            )}
+          </div>
+          <button type="button" className="gold" onClick={() => { setEditingReport(null); setView('reportForm') }} style={{ width: '100%', padding: '0.625rem' }}>
+            + {t.homeCtaNewReport}
           </button>
-          <span className="badge-trial" style={{ marginInlineStart: 'auto' }}>{t.trialBadge}</span>
+        </div>
+      </aside>
+
+      {/* Phone top bar */}
+      <header className="top-bar">
+        <button
+          type="button" onClick={goHome}
+          style={{ display: 'flex', alignItems: 'center', gap: '0.625rem', background: 'none', border: 'none', color: 'var(--foreground)', padding: 0 }}
+          aria-label={t.appName}
+        >
+          <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="6" fill="#d4a017" />
+            <path d="M10 26 V14 L18 8 L26 14 V26 H21 V19 H15 V26 Z" fill="#0b1f3a" />
+          </svg>
+          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1rem' }}>{t.appName}</span>
+        </button>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
           <SyncBadge t={t} accountId={session.accountId} onOpen={() => setSyncOpen(true)} />
-          <label style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.85rem' }}>
-            {t.language}
+          <label style={{ display: 'flex', alignItems: 'center' }}>
+            <span style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{t.language}</span>
             <select
               value={lang}
               onChange={(e) => setLang(e.target.value as Lang)}
-              style={{ font: 'inherit', padding: '0.3rem 0.5rem', borderRadius: 6 }}
+              style={{ font: 'inherit', padding: '0.3rem 0.4rem', borderRadius: 6, maxWidth: 104 }}
               aria-label={t.language}
             >
               {LANGS.map((l) => (
@@ -218,54 +312,11 @@ export default function App() {
               ))}
             </select>
           </label>
-          {session.guest ? (
-            <button type="button" className="gold" onClick={() => setView('auth')}>{t.login}</button>
-          ) : (
-            <button type="button" onClick={handleLogout} title={session.email ?? ''}>{t.logout}</button>
-          )}
-          <button type="button" className="gold" onClick={() => setView('settings')} aria-label={t.navSettings}>
-            ⚙
-          </button>
+          <ThemeMenu t={t} />
         </div>
-        <nav style={{ maxWidth: 960, margin: '0.5rem auto 0', display: 'flex', gap: '0.25rem', flexWrap: 'wrap' }} aria-label="main">
-          {([
-            ['home', t.navHome],
-            ['projects', t.navProjects],
-            ['reports', t.navReports],
-            ['calculators', t.navCalculators],
-            ['stock', t.navStock],
-            ['quotes', t.navQuotes],
-            ['templates', t.navTemplates],
-            ['about', t.navAbout],
-          ] as [View, string][]).map(([v, label]) => (
-            <button
-              key={v}
-              type="button"
-              onClick={() => setView(v)}
-              aria-current={view === v ? 'page' : undefined}
-              style={{
-                background: view === v ? 'var(--gold)' : 'transparent',
-                color: view === v ? 'var(--navy-deep)' : '#fff',
-                border: 'none',
-                fontWeight: view === v ? 700 : 400,
-              }}
-            >
-              {label}
-            </button>
-          ))}
-          {navMain.map((m) => (
-            <button key={m.id} type="button" onClick={() => setView(m.id as View)} style={{ background: 'transparent', color: '#fff', border: 'none' }}>
-              {t[m.titleKey] ?? m.id}
-            </button>
-          ))}
-          {navTools.map((m) => (
-            <button key={m.id} type="button" onClick={() => setView(m.id as View)} style={{ background: 'transparent', color: '#fff', border: 'none' }}>
-              {t[m.titleKey] ?? m.id}
-            </button>
-          ))}
-        </nav>
       </header>
 
+      <div className="shell-main">
       {rejectedNotice && (
         <div
           role="alert"
@@ -277,7 +328,7 @@ export default function App() {
         </div>
       )}
 
-      <main style={{ flex: 1, maxWidth: 960, width: '100%', margin: '0 auto', padding: '1rem' }}>
+      <main style={{ flex: 1, maxWidth: 1024, width: '100%', margin: '0 auto', padding: '1rem' }}>
         {attachMsg && !pendingAttach && (
           <p role="status" style={{ background: 'var(--gold)', color: 'var(--navy-deep)', padding: '0.5rem 0.75rem', borderRadius: 8, marginTop: 0 }}>
             {attachMsg}
@@ -286,55 +337,156 @@ export default function App() {
           </p>
         )}
         {view === 'home' && (
-          <section>
-            <h1>{t.homeTitle}</h1>
-            <p>{t.homeIntro}</p>
-            {session.guest && <p style={{ color: 'var(--muted)' }}>{t.authGuestEmpty}</p>}
-            <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-              <button type="button" className="primary" onClick={() => { setEditingProject(null); setView('projectForm') }}>{t.homeCtaNewProject}</button>
-              <button type="button" className="gold" onClick={() => { setEditingReport(null); setView('reportForm') }}>{t.homeCtaNewReport}</button>
-            </div>
-
-            <div className="card" style={{ marginTop: '1rem' }}>
-              <h2 style={{ marginTop: 0 }}>{t.homeHabitTitle}</h2>
-              <p style={{ margin: 0 }}>{t.homeHabitText}</p>
-              <div id="habit-slot" style={{ marginTop: '0.5rem' }}>
-                <HabitCard lang={lang} onWriteReport={() => { setEditingReport(null); setView('reportForm') }} />
+          <section style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+            <section className="surface-hero" style={{ overflow: 'hidden', borderRadius: 24, padding: '1.75rem 1.25rem' }}>
+              <p style={{ margin: 0, fontSize: '0.85rem', opacity: 0.75 }}>{heroDate}</p>
+              <h1 style={{ margin: '0.5rem 0 0', maxWidth: 560, fontSize: '1.7rem', lineHeight: 1.3 }}>
+                {t.homeHeroMain} <span style={{ color: 'var(--brand)' }}>{t.homeHeroGold}</span>
+              </h1>
+              <p style={{ margin: '0.75rem 0 0', maxWidth: 560, fontSize: '0.95rem', opacity: 0.85 }}>{t.homeIntro}</p>
+              <div style={{ marginTop: '1.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+                <button type="button" className="gold" style={{ height: 48, padding: '0 1.25rem', fontSize: '1rem' }} onClick={() => { setEditingReport(null); setView('reportForm') }}>
+                  + {t.homeCtaNewReport}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => { setEditingProject(null); setView('projectForm') }}
+                  style={{ height: 48, padding: '0 1.25rem', fontSize: '1rem', background: 'transparent', color: 'var(--sidebar-foreground)', border: '1px solid color-mix(in oklab, var(--sidebar-foreground) 30%, transparent)' }}
+                >
+                  {t.homeCtaNewProject}
+                </button>
               </div>
+            </section>
+
+            <section className="stats-grid" aria-label={t.homeProjects}>
+              {[
+                { label: t.homeProjects, value: snap.projects.length },
+                { label: t.homeAllReports, value: snap.reports.length },
+                { label: t.homeReportsToday, value: todaysReports.length },
+                { label: t.homeWorkersToday, value: workersToday },
+              ].map((s) => (
+                <div key={s.label} className="panel" style={{ padding: '1rem' }}>
+                  <div style={{ fontSize: '0.75rem', fontWeight: 500, color: 'var(--muted)' }}>{s.label}</div>
+                  <div style={{ marginTop: '0.5rem', fontFamily: 'var(--font-display)', fontSize: '1.875rem', fontWeight: 700 }} dir="ltr">{s.value}</div>
+                </div>
+              ))}
+            </section>
+
+            {snap.projects.length === 0 && (
+              <section className="panel" style={{ padding: '1.25rem' }}>
+                <h2 style={{ margin: '0 0 0.25rem', fontSize: '1.125rem' }}>{t.homeStepsTitle}</h2>
+                <p style={{ margin: 0, fontSize: '0.875rem', color: 'var(--muted)' }}>{t.homeStartNote}</p>
+                <ol className="steps-grid" style={{ listStyle: 'none', padding: 0 }}>
+                  {[
+                    { n: 1, title: t.homeStep1Title, text: t.homeStep1Text },
+                    { n: 2, title: t.homeStep2Title, text: t.homeStep2Text },
+                    { n: 3, title: t.homeStep3Title, text: t.homeStep3Text },
+                  ].map((s) => (
+                    <li key={s.n} style={{ border: '1px solid var(--border)', borderRadius: 12, background: 'var(--background)', padding: '1rem' }}>
+                      <span style={{ display: 'inline-flex', width: 28, height: 28, alignItems: 'center', justifyContent: 'center', borderRadius: 999, background: 'var(--brand)', color: 'var(--brand-foreground)', fontWeight: 700, fontSize: '0.875rem' }}>{s.n}</span>
+                      <h3 style={{ margin: '0.75rem 0 0.25rem', fontSize: '1rem' }}>{s.title}</h3>
+                      <p style={{ margin: 0, fontSize: '0.875rem', color: 'var(--muted)' }}>{s.text}</p>
+                    </li>
+                  ))}
+                </ol>
+                <button type="button" className="gold" style={{ marginTop: '1.25rem', height: 44 }} onClick={() => { setEditingProject(null); setView('projectForm') }}>
+                  + {t.homeFirstProject}
+                </button>
+              </section>
+            )}
+
+            <HabitCard lang={lang} onWriteReport={() => { setEditingReport(null); setView('reportForm') }} />
+
+            <div className="home-two-col">
+              <section className="panel" style={{ padding: '1.25rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', marginBottom: '0.75rem' }}>
+                  <h2 style={{ margin: 0, fontSize: '1.125rem' }}>{t.homeLatestReports}</h2>
+                  <button type="button" onClick={() => setView('reports')} style={{ background: 'none', border: 'none', color: 'var(--muted)', padding: 0 }}>{t.homeAll}</button>
+                </div>
+                {latestReports.length === 0 ? (
+                  <p style={{ margin: 0, padding: '1.5rem 0', textAlign: 'center', fontSize: '0.875rem', color: 'var(--muted)' }}>{t.repEmpty}</p>
+                ) : (
+                  <ul style={{ margin: 0, padding: 0, listStyle: 'none' }}>
+                    {latestReports.map((r) => (
+                      <li key={r.id} style={{ borderTop: '1px solid var(--border)', padding: '0.75rem 0' }}>
+                        <button
+                          type="button"
+                          onClick={() => { setViewingReport(r); setView('reportView') }}
+                          style={{ display: 'flex', width: '100%', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', background: 'none', border: 'none', padding: 0, textAlign: 'start' }}
+                        >
+                          <span style={{ minWidth: 0 }}>
+                            <span style={{ display: 'block', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontWeight: 600 }}>
+                              {snap.projects.find((p) => p.id === r.projectId)?.name ?? ''}
+                            </span>
+                            <span style={{ display: 'block', fontSize: '0.75rem', color: 'var(--muted)' }}>{r.date}</span>
+                          </span>
+                          <span style={{ flexShrink: 0, fontSize: '0.75rem', color: 'var(--muted)' }}>#{r.number}</span>
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+
+              <section className="panel" style={{ padding: '1.25rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', marginBottom: '0.75rem' }}>
+                  <h2 style={{ margin: 0, fontSize: '1.125rem' }}>{t.homeProjects}</h2>
+                  <button type="button" onClick={() => setView('projects')} style={{ background: 'none', border: 'none', color: 'var(--muted)', padding: 0 }}>{t.homeAll}</button>
+                </div>
+                {latestProjects.length === 0 ? (
+                  <p style={{ margin: 0, padding: '1.5rem 0', textAlign: 'center', fontSize: '0.875rem', color: 'var(--muted)' }}>{t.homeEmpty}</p>
+                ) : (
+                  <ul style={{ margin: 0, padding: 0, listStyle: 'none' }}>
+                    {latestProjects.map((p) => (
+                      <li key={p.id} style={{ borderTop: '1px solid var(--border)', padding: '0.75rem 0' }}>
+                        <button
+                          type="button"
+                          onClick={() => { setSelectedProjectId(p.id); setView('reports') }}
+                          style={{ display: 'flex', width: '100%', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', background: 'none', border: 'none', padding: 0, textAlign: 'start' }}
+                        >
+                          <span style={{ minWidth: 0 }}>
+                            <span style={{ display: 'block', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontWeight: 600 }}>{p.name}</span>
+                            <span style={{ display: 'block', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontSize: '0.75rem', color: 'var(--muted)' }}>{p.location || t.homeNoLocation}</span>
+                          </span>
+                          <span style={{ flexShrink: 0, fontSize: '0.75rem', color: 'var(--muted)' }}>
+                            {store.reportsFor(p.id).length} {t.projReports}
+                          </span>
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
             </div>
 
-            <div className="card" style={{ marginTop: '1rem' }}>
-              <h2 style={{ marginTop: 0 }}>{t.homeProjects} ({snap.projects.length})</h2>
-              {snap.projects.length === 0 ? (
-                <p style={{ margin: 0, color: 'var(--muted)' }}>{t.homeEmpty}</p>
-              ) : (
-                snap.projects.map((p) => (
-                  <div key={p.id} style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap', padding: '0.4rem 0', borderTop: '1px solid var(--border)' }}>
-                    <strong>{p.name}</strong>
-                    <span style={{ color: 'var(--muted)' }}>{p.location}</span>
-                    <span style={{ color: 'var(--muted)' }}>
-                      {store.reportsFor(p.id).length} {t.projReports}
-                    </span>
-                    <button type="button" onClick={() => { setSelectedProjectId(p.id); setView('reports') }}>{t.projOpen}</button>
-                  </div>
-                ))
-              )}
-            </div>
-
-            <div className="card" style={{ marginTop: '1rem' }}>
-              <h2 style={{ marginTop: 0 }}>{t.homeReportsToday} ({todaysReports.length})</h2>
-              {todaysReports.length === 0 ? (
-                <p style={{ margin: 0, color: 'var(--muted)' }}>{t.repEmpty}</p>
-              ) : (
-                todaysReports.map((r) => (
-                  <div key={r.id} style={{ padding: '0.4rem 0', borderTop: '1px solid var(--border)' }}>
-                    #{r.number} — {snap.projects.find((p) => p.id === r.projectId)?.name ?? ''} — {r.date} · {t[r.status === 'draft' ? 'repDraft' : r.status === 'submitted' ? 'repSubmitted' : r.status === 'approved' ? 'repApproved' : 'repRejected']}
-                    {' '}
-                    <button type="button" onClick={() => { setViewingReport(r); setView('reportView') }}>{t.repView}</button>
-                  </div>
-                ))
-              )}
-            </div>
+            <section className="shortcut-grid">
+              <button
+                type="button" className="panel"
+                style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem', textAlign: 'start' }}
+                onClick={() => setView('calculators')}
+              >
+                <span style={{ display: 'flex', width: 44, height: 44, flexShrink: 0, alignItems: 'center', justifyContent: 'center', borderRadius: 12, background: 'color-mix(in oklab, var(--brand) 15%, transparent)' }}>
+                  {I.calculator}
+                </span>
+                <span style={{ minWidth: 0 }}>
+                  <span style={{ display: 'block', fontWeight: 700 }}>{t.homeCalcTitle}</span>
+                  <span style={{ display: 'block', fontSize: '0.875rem', color: 'var(--muted)' }}>{t.homeCalcSub}</span>
+                </span>
+              </button>
+              <button
+                type="button" className="panel"
+                style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem', textAlign: 'start' }}
+                onClick={() => setView('stock')}
+              >
+                <span style={{ display: 'flex', width: 44, height: 44, flexShrink: 0, alignItems: 'center', justifyContent: 'center', borderRadius: 12, background: 'color-mix(in oklab, var(--brand) 15%, transparent)' }}>
+                  {I.table}
+                </span>
+                <span style={{ minWidth: 0 }}>
+                  <span style={{ display: 'block', fontWeight: 700 }}>{t.homeBoqTitle}</span>
+                  <span style={{ display: 'block', fontSize: '0.875rem', color: 'var(--muted)' }}>{t.homeBoqSub}</span>
+                </span>
+              </button>
+            </section>
           </section>
         )}
 
@@ -507,6 +659,78 @@ export default function App() {
         <span>{t.appName}</span>
         <p style={{ margin: '0.5rem auto 0', maxWidth: 720, fontSize: '0.8rem' }}>{t.disclaimer}</p>
       </footer>
+      </div>
+
+      {/* Phone bottom tabs */}
+      <nav className="bottom-nav" aria-label={t.navHome}>
+        <button type="button" className="tab" data-active={view === 'home'} onClick={goHome}>
+          {I.home}
+          <span>{t.navHome}</span>
+        </button>
+        <button type="button" className="tab" data-active={view === 'projects'} onClick={() => setView('projects')}>
+          {I.building}
+          <span>{t.navProjects}</span>
+        </button>
+        <div style={{ flex: 1, display: 'flex', alignItems: 'flex-start', justifyContent: 'center' }}>
+          <button
+            type="button" className="fab-plus" aria-label={t.homeCtaNewReport}
+            onClick={() => { setEditingReport(null); setView('reportForm') }}
+          >
+            {I.plus}
+          </button>
+        </div>
+        <button type="button" className="tab" data-active={view === 'reports'} onClick={() => setView('reports')}>
+          {I.clipboard}
+          <span>{t.navReportsShort}</span>
+        </button>
+        <button type="button" className="tab" data-active={false} onClick={() => setMoreOpen(true)}>
+          {I.menu}
+          <span>{t.navMore}</span>
+        </button>
+      </nav>
+
+      {moreOpen && (
+        <>
+          <div className="more-sheet-backdrop" onClick={() => setMoreOpen(false)} aria-hidden="true" />
+          <div className="more-sheet" role="dialog" aria-label={t.navAllSections}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
+              <h2 style={{ margin: 0, fontSize: '1.125rem' }}>{t.navAllSections}</h2>
+              <button type="button" className="icon-btn" aria-label={t.close} onClick={() => setMoreOpen(false)}>
+                {I.x}
+              </button>
+            </div>
+            <div style={{ paddingBottom: '0.75rem' }}>
+              {session.guest ? (
+                <button type="button" className="gold" style={{ width: '100%' }} onClick={() => { setMoreOpen(false); setView('auth') }}>
+                  {t.login}
+                </button>
+              ) : (
+                <p style={{ margin: 0, fontSize: '0.875rem', color: 'var(--muted)' }}>
+                  {session.email ?? ''}
+                  {' · '}
+                  <button type="button" onClick={handleLogout} style={{ background: 'none', border: 'none', padding: 0, textDecoration: 'underline', color: 'var(--muted)' }}>
+                    {t.logout}
+                  </button>
+                </p>
+              )}
+            </div>
+            <div className="grid">
+              {NAV.filter((item) => item.view !== 'home' && item.view !== 'projects' && item.view !== 'reports').map((item) => (
+                <button
+                  key={item.label}
+                  type="button"
+                  className="cell"
+                  data-active={view === item.view}
+                  onClick={() => { setMoreOpen(false); setView(item.view) }}
+                >
+                  {item.icon}
+                  <span style={{ minWidth: 0 }}>{item.label}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        </>
+      )}
 
       <SyncPanel t={t} accountId={session.accountId} open={syncOpen} onClose={() => setSyncOpen(false)} />
     </div>

@@ -34,6 +34,12 @@ delete, or read the Muse space `cvedr` or its data.
   switcher in header. Daily report renders in the chosen interface language.
 - Egyptian market language, EGP currency, ECP codes, feddan/qirat units.
 - Phone-first, mobile layout, works offline (IndexedDB outbox queue).
+- Design (2027-01-02, see `docs/MERGE-LOVABLE.md`): Lovable design system
+  ported into this SPA — five themes (navy default, concrete, olive, night,
+  graphite, `src/theme.ts`), IBM Plex Sans Arabic + Readex Pro fonts, desktop
+  sidebar + phone bottom nav (Home / Projects / + / Reports / More), dark-navy
+  blueprint hero, guided 3-step empty state, 7-day habit strip. Lovable's
+  TanStack shell, landing sections and AI gateway were NOT adopted.
 
 ## Architecture
 ```

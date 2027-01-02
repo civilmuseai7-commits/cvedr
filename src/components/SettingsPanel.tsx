@@ -9,6 +9,7 @@ import { COUNTRIES, countryDefaults } from '../data/countries.ts'
 import { kv } from '../data/idb.ts'
 import { auth, type Session } from '../auth/auth.ts'
 import { store } from '../data/store.ts'
+import { ThemeGrid } from './theme-ui.tsx'
 
 export interface Settings {
   country: CountryCode
@@ -56,6 +57,10 @@ export default function SettingsPanel({ t, session }: { t: Dict; session: Sessio
         {session.isAdmin ? ` · ${t.authAdminBadge}` : ''}
       </p>
       {session.guest && <p style={{ color: 'var(--muted)' }}>{t.setGuestData}</p>}
+
+      <h2 style={{ marginTop: '1.25rem' }}>{t.themeTitle}</h2>
+      <p style={{ color: 'var(--muted)', marginTop: 0 }}>{t.themeHint}</p>
+      <ThemeGrid t={t} />
 
       <label style={{ display: 'block', marginBottom: '0.75rem' }}>
         {t.setCountry}

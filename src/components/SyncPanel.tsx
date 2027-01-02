@@ -119,7 +119,7 @@ export function SyncBadge({ t, accountId, onOpen }: { t: Dict; accountId: string
       aria-label={t.syncPanelTitle}
       style={{
         background: count === 0 ? 'transparent' : 'var(--gold)',
-        color: count === 0 ? '#c9d4e3' : 'var(--navy-deep)',
+        color: count === 0 ? 'var(--foreground)' : 'var(--brand-foreground)',
         border: '1px solid var(--gold)',
         fontWeight: 700,
         padding: '0.3rem 0.75rem',

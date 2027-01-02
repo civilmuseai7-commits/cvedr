@@ -14,6 +14,8 @@ function resolveLang(p?: string): Lang {
   return ['ar', 'en', 'es', 'fr', 'hi'].includes(l) ? l : 'ar'
 }
 
+const LOCALES: Record<Lang, string> = { ar: 'ar-EG', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', hi: 'hi-IN' }
+
 const K_ENABLED = 'cvedr-reminder-enabled'
 const K_TIME = 'cvedr-reminder-time'
 const K_DISMISSED = 'cvedr-reminder-dismissed'
@@ -141,17 +143,56 @@ export function HabitCard(props: HabitCardProps) {
 
   const streak = habitStreak(days)
   const loggedToday = days.includes(todayKey())
+  const statusText = loggedToday ? t.habitToday : streak > 0 ? t.habitKeep : t.habitStart
+
+  // Last 7 days ending today, for the week strip.
+  const week = Array.from({ length: 7 }, (_, i) => {
+    const d = new Date()
+    d.setDate(d.getDate() - (6 - i))
+    const key = todayKey(d)
+    return {
+      key,
+      dayNum: d.getDate(),
+      weekday: new Intl.DateTimeFormat(LOCALES[lang] ?? 'ar-EG', { weekday: 'short' }).format(d),
+      done: days.includes(key),
+      isToday: key === todayKey(),
+    }
+  })
 
   return (
     <div className="card">
-      <h3 style={{ margin: '0 0 0.5rem' }}>{t.habitTitle}</h3>
-      <p style={{ margin: '0 0 0.5rem', fontSize: '1.5rem', fontWeight: 800 }} dir="ltr">
-        🔥 {streak} {t.habitDays}
-      </p>
-      <p style={{ margin: '0 0 0.75rem', color: 'var(--muted)' }}>
-        {loggedToday ? t.habitToday : t.habitNotToday}
-      </p>
-      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) auto', alignItems: 'center', gap: '1rem' }}>
+        <div style={{ minWidth: 0 }}>
+          <h3 style={{ margin: 0 }}>{t.habitTitle}</h3>
+          <p style={{ margin: '0.25rem 0 0', fontSize: '0.875rem', color: 'var(--muted)' }}>{statusText}</p>
+        </div>
+        <div style={{ display: 'flex', flexShrink: 0, alignItems: 'center', gap: '0.5rem', borderRadius: 16, background: 'var(--muted)', padding: '0.5rem 1rem' }}>
+          <span aria-hidden="true" style={{ fontSize: '1.5rem', color: streak > 0 ? 'var(--brand)' : 'var(--muted)' }}>🔥</span>
+          <div style={{ textAlign: 'center', lineHeight: 1.2 }}>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700 }} dir="ltr">{streak}</div>
+            <div style={{ fontSize: '11px', color: 'var(--muted)' }}>{t.habitStreakDays}</div>
+          </div>
+        </div>
+      </div>
+      <div style={{ marginTop: '1rem', display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 6 }}>
+        {week.map((d) => (
+          <div key={d.key} style={{ textAlign: 'center' }}>
+            <div
+              style={{
+                margin: '0 auto', display: 'flex', height: 36, alignItems: 'center', justifyContent: 'center',
+                borderRadius: 8, border: d.done ? '1px solid var(--brand)' : d.isToday ? '1px dashed var(--foreground)' : '1px solid var(--border)',
+                background: d.done ? 'var(--brand)' : 'var(--card)',
+                color: d.done ? 'var(--brand-foreground)' : 'var(--muted)',
+                fontSize: '0.75rem', fontWeight: 700,
+              }}
+            >
+              {d.done ? '✓' : d.dayNum}
+            </div>
+            <div style={{ marginTop: 4, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontSize: 10, color: 'var(--muted)' }}>{d.weekday}</div>
+          </div>
+        ))}
+      </div>
+      <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginTop: '1rem', marginBottom: '0.5rem' }}>
         <input type="checkbox" checked={enabled} onChange={(e) => toggle(e.target.checked)} />
         {t.habitReminder} — {enabled ? t.habitOn : t.habitOff}
       </label>
